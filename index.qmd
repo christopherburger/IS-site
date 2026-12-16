@@ -5,13 +5,24 @@ author: Christopher Burger
 ---
 
 :::: pe-index
-Use this independent guide alongside the [official practice exam](https://account.ncees.org/exam-prep/453) and the [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf). The exam questions are omitted. I have no affiliation with NCEES.
+Use this independent guide alongside the [official practice exam](https://account.ncees.org/exam-prep/453) and the [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf). Note that the exam questions are omitted. 
 
-[Open the complete PDF](PE_I_S_Guide.pdf) · [How to use the manual](#using) · [Preparation notes](#preparation)
+I have no affiliation with NCEES.
+
+<!-- [Open the complete PDF](PE_I_S_Guide.pdf) Mention about old PDF -->
+[How to use the manual](#using) · [Preparation notes](#preparation)
 
 ## Question index {#questions}
 
-Choose a number to open its solution in the PDF. **Adjacent answers may be visible.** Dashed numbers have no solution in this guide. A dagger (†) marks a number covered by the [errata](#versions).
+Choose a number to open its solution in the PDF. 
+
+**Adjacent answers may be visible.** 
+
+Dashed numbers have **no solution** in this guide. These questions were image or diagram focused and have offical solutions that I feel already offer a substantive explanation.
+
+A dagger (†) marks a number covered by the [errata](#versions).
+
+The grouping below is based off my personal interpretation of the question content. 
 
 ### Systems Engineering · 1–16
 
@@ -135,11 +146,11 @@ Choose a number to open its solution in the PDF. **Adjacent answers may be visib
 
 ## Using the manual {#using}
 
-Try the problem first. Write down which quantity you need and why your method should produce it. If the answers differ, find the first step where the assumptions, units or reasoning diverge. When two approaches are available, consider which one you could use with only the references available during your exam.
+<!-- Try the problem first. Write down which quantity you need and why your method should produce it. If the answers differ, find the first step where the assumptions, units or reasoning diverge. When two approaches are available, consider which one you could use with only the references available during your exam. -->
 
 The five groups follow the broad subjects in the [October 2020 exam specifications](https://ncees.org/wp-content/uploads/PE-Ind-Oct-2020.pdf). I grouped neighboring questions for navigation. Individual topics can overlap, and the groupings are my own.
 
-The guide has solutions for 82 of 85 numbers. Questions 2, 7 and 33 are omitted. If your PDF reader ignores page links, look for the question number in the document. Handbook page references may vary by edition.
+The guide has solutions for 82 of 85 numbers. Questions 2, 7 and 33 are omitted. Handbook page references may vary by edition.
 
 ## Corrections and versions {#versions}
 
@@ -167,5 +178,5 @@ For current requirements and permitted references, consult the [NCEES exam page]
 
 ## Report a correction
 
-Please [email Christopher Burger](mailto:cburger@olemiss.edu) with the question number, printing or errata version, and the step you would like me to check. Please leave out the exam text. This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.
+Please [email Christopher Burger](mailto:chris@pelicanqc.com) with the question number, printing or errata version, and the step you would like me to check. Please leave out the exam text. This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.
 ::::
