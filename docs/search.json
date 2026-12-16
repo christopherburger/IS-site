@@ -4,54 +4,87 @@
     "href": "conventions.html",
     "title": "Content Conventions",
     "section": "",
-    "text": "These labels indicate how to use the material in the course notes. They distinguish what you should study independently, what you may consult as a reference, and where you can explore or practice further.\nThe labels are a guide, not a substitute for the course learning objectives or instructions for a particular assessment.",
-    "crumbs": [
-      "Course Info",
-      "Content Conventions"
-    ]
+    "text": "These labels indicate how to use the material in the course notes. They distinguish what you should study independently, what you may consult as a reference, and where you can explore or practice further.\nThe labels are a guide, not a substitute for the course learning objectives or instructions for a particular assessment."
   },
   {
     "objectID": "conventions.html#learning-expectations",
     "href": "conventions.html#learning-expectations",
     "title": "Content Conventions",
     "section": "Learning expectations",
-    "text": "Learning expectations\n\nThe central concepts, definitions, and methods of the course. You should be able to explain and apply this material independently, including the reasoning behind a result rather than just its final form. Unless an assessment specifies otherwise, prepare to work with these ideas without consulting the notes.\n\n\nSupporting tools, formulas, syntax, and concepts that you should recognize, interpret, and know when to use. You are not generally expected to recall every detail from memory, but you should be able to find and use the relevant reference when needed.",
-    "crumbs": [
-      "Course Info",
-      "Content Conventions"
-    ]
+    "text": "Learning expectations\n\nThe central concepts, definitions, and methods of the course. You should be able to explain and apply this material independently, including the reasoning behind a result rather than just its final form. Unless an assessment specifies otherwise, prepare to work with these ideas without consulting the notes.\n\n\nSupporting tools, formulas, syntax, and concepts that you should recognize, interpret, and know when to use. You are not generally expected to recall every detail from memory, but you should be able to find and use the relevant reference when needed."
   },
   {
     "objectID": "conventions.html#context-and-additional-depth",
     "href": "conventions.html#context-and-additional-depth",
     "title": "Content Conventions",
     "section": "Context and additional depth",
-    "text": "Context and additional depth\n\nShort explanations of assumptions, terminology, exceptions, or common sources of confusion. A note may clarify core material, so do not assume that a note is optional simply because it appears in a separate box.\n\n\nOptional connections, deeper explanations, and applications beyond the course’s required scope. These sections are not assessed directly, but they may help you build intuition or explore a subject in greater depth.",
-    "crumbs": [
-      "Course Info",
-      "Content Conventions"
-    ]
+    "text": "Context and additional depth\n\nShort explanations of assumptions, terminology, exceptions, or common sources of confusion. A note may clarify core material, so do not assume that a note is optional simply because it appears in a separate box.\n\n\nOptional connections, deeper explanations, and applications beyond the course’s required scope. These sections are not assessed directly, but they may help you build intuition or explore a subject in greater depth."
   },
   {
     "objectID": "conventions.html#applying-what-you-learn",
     "href": "conventions.html#applying-what-you-learn",
     "title": "Content Conventions",
     "section": "Applying what you learn",
-    "text": "Applying what you learn\n\nQuestions and small tasks that let you check your understanding and apply the ideas from nearby sections. Some ask for calculations; others ask you to explain a choice, interpret a result, or examine an assumption.",
-    "crumbs": [
-      "Course Info",
-      "Content Conventions"
-    ]
+    "text": "Applying what you learn\n\nQuestions and small tasks that let you check your understanding and apply the ideas from nearby sections. Some ask for calculations; others ask you to explain a choice, interpret a result, or examine an assumption."
   },
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Course Template",
+    "title": "PE Industrial and Systems",
     "section": "",
-    "text": "This is the central repository for the lecture notes for COURSE.",
+    "text": "Use this independent guide alongside the official practice exam and the May 2023 errata. The exam questions are omitted. I have no affiliation with NCEES.\nOpen the complete PDF · How to use the manual · Preparation notes\n\n\nChoose a number to open its solution in the PDF. Adjacent answers may be visible. Dashed numbers have no solution in this guide. A dagger (†) marks a number covered by the errata.\n\n\n\n1\n2\n3\n4\n5\n6\n7\n8†\n9\n10\n11†\n12\n13\n14\n15†\n16\n\n\n\n\n\n17\n18\n19\n20\n21\n22†\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32†\n33\n34\n\n\n\n\n\n35\n36\n37\n38†\n39\n40\n41\n42†\n43\n44\n45\n46†\n47\n48\n49\n50\n51\n\n\n\n\n\n52†\n53\n54\n55†\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n\n\n\n\n\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79†\n80†\n81\n82\n83\n84\n85\n\n\n\n\n\nTry the problem first. Write down which quantity you need and why your method should produce it. If the answers differ, find the first step where the assumptions, units or reasoning diverge. When two approaches are available, consider which one you could use with only the references available during your exam.\nThe five groups follow the broad subjects in the October 2020 exam specifications. I grouped neighboring questions for navigation. Individual topics can overlap, and the groupings are my own.\nThe guide has solutions for 82 of 85 numbers. Questions 2, 7 and 33 are omitted. If your PDF reader ignores page links, look for the question number in the document. Handbook page references may vary by edition.\n\n\n\n\nQuestion 79 has two versions. The index opens the replacement on page 84. Use page 83 if you are working from the original printing. The replacement continues on page 85.\n\nThe NCEES correction sheet dated May 1, 2023 covers the April 2020 first printing, ISBN 978-1-947801-05-9. Check your copy before applying a correction.\n\n\n\nMaterial corrected by NCEES\nQuestions\n\n\n\n\nQuestion and official solution\n8, 22, 32, 42, 46, 79, 80\n\n\nQuestion only\n15, 52\n\n\nOfficial solution only\n11, 38, 55\n\n\n\nComments in this guide about the wording of a question or the merits of an official answer are my own. The dagger indicates an entry in the NCEES correction sheet. It does not certify that every change has been incorporated into this guide.\n\n\n\nI compiled these solutions while preparing for the 2025 exam. I had taken the FE in Other Disciplines and had no undergraduate major in Industrial and Systems Engineering. The practice exam was the foundation of my preparation, and I passed on my first attempt.\nI used Robert Wayne Atkins’s Introduction to Industrial and Systems Engineering for a broad overview and a PE practice guide from the Institute of Industrial and Systems Engineers for additional practice. Together with the NCEES practice exam, these resources cost me about $200 at the time. I finished the exam in roughly six hours and encountered few unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.\nFor current requirements and permitted references, consult the NCEES exam page.\n\n\n\nPlease email Christopher Burger with the question number, printing or errata version, and the step you would like me to check. Please leave out the exam text. This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.",
     "crumbs": [
-      "Course Info",
-      "Course Template"
+      "Question index"
+    ]
+  },
+  {
+    "objectID": "index.html#questions",
+    "href": "index.html#questions",
+    "title": "PE Industrial and Systems",
+    "section": "",
+    "text": "Choose a number to open its solution in the PDF. Adjacent answers may be visible. Dashed numbers have no solution in this guide. A dagger (†) marks a number covered by the errata.\n\n\n\n1\n2\n3\n4\n5\n6\n7\n8†\n9\n10\n11†\n12\n13\n14\n15†\n16\n\n\n\n\n\n17\n18\n19\n20\n21\n22†\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32†\n33\n34\n\n\n\n\n\n35\n36\n37\n38†\n39\n40\n41\n42†\n43\n44\n45\n46†\n47\n48\n49\n50\n51\n\n\n\n\n\n52†\n53\n54\n55†\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n\n\n\n\n\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79†\n80†\n81\n82\n83\n84\n85",
+    "crumbs": [
+      "Question index"
+    ]
+  },
+  {
+    "objectID": "index.html#using",
+    "href": "index.html#using",
+    "title": "PE Industrial and Systems",
+    "section": "",
+    "text": "Try the problem first. Write down which quantity you need and why your method should produce it. If the answers differ, find the first step where the assumptions, units or reasoning diverge. When two approaches are available, consider which one you could use with only the references available during your exam.\nThe five groups follow the broad subjects in the October 2020 exam specifications. I grouped neighboring questions for navigation. Individual topics can overlap, and the groupings are my own.\nThe guide has solutions for 82 of 85 numbers. Questions 2, 7 and 33 are omitted. If your PDF reader ignores page links, look for the question number in the document. Handbook page references may vary by edition.",
+    "crumbs": [
+      "Question index"
+    ]
+  },
+  {
+    "objectID": "index.html#versions",
+    "href": "index.html#versions",
+    "title": "PE Industrial and Systems",
+    "section": "",
+    "text": "Question 79 has two versions. The index opens the replacement on page 84. Use page 83 if you are working from the original printing. The replacement continues on page 85.\n\nThe NCEES correction sheet dated May 1, 2023 covers the April 2020 first printing, ISBN 978-1-947801-05-9. Check your copy before applying a correction.\n\n\n\nMaterial corrected by NCEES\nQuestions\n\n\n\n\nQuestion and official solution\n8, 22, 32, 42, 46, 79, 80\n\n\nQuestion only\n15, 52\n\n\nOfficial solution only\n11, 38, 55\n\n\n\nComments in this guide about the wording of a question or the merits of an official answer are my own. The dagger indicates an entry in the NCEES correction sheet. It does not certify that every change has been incorporated into this guide.",
+    "crumbs": [
+      "Question index"
+    ]
+  },
+  {
+    "objectID": "index.html#preparation",
+    "href": "index.html#preparation",
+    "title": "PE Industrial and Systems",
+    "section": "",
+    "text": "I compiled these solutions while preparing for the 2025 exam. I had taken the FE in Other Disciplines and had no undergraduate major in Industrial and Systems Engineering. The practice exam was the foundation of my preparation, and I passed on my first attempt.\nI used Robert Wayne Atkins’s Introduction to Industrial and Systems Engineering for a broad overview and a PE practice guide from the Institute of Industrial and Systems Engineers for additional practice. Together with the NCEES practice exam, these resources cost me about $200 at the time. I finished the exam in roughly six hours and encountered few unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.\nFor current requirements and permitted references, consult the NCEES exam page.",
+    "crumbs": [
+      "Question index"
+    ]
+  },
+  {
+    "objectID": "index.html#report-a-correction",
+    "href": "index.html#report-a-correction",
+    "title": "PE Industrial and Systems",
+    "section": "",
+    "text": "Please email Christopher Burger with the question number, printing or errata version, and the step you would like me to check. Please leave out the exam text. This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.",
+    "crumbs": [
+      "Question index"
     ]
   }
 ]

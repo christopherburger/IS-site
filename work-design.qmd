@@ -1,0 +1,525 @@
+---
+title: "Work Design"
+subtitle: "PE Industrial and Systems · Questions 52–68"
+author: "Christopher Burger"
+toc: true
+toc-title: "Questions"
+toc-depth: 2
+number-sections: false
+search: false
+---
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+
+Use the numbering in the 2020 NCEES practice exam. Try each question before opening its solution. For Questions 64 and 68, you can open either approach first or leave both open to compare them.
+
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q52">52</a>
+<a href="#q53">53</a>
+<a href="#q54">54</a>
+<a href="#q55">55</a>
+<a href="#q56">56</a>
+<a href="#q57">57</a>
+<a href="#q58">58</a>
+<a href="#q59">59</a>
+<a href="#q60">60</a>
+<a href="#q61">61</a>
+<a href="#q62">62</a>
+<a href="#q63">63</a>
+<a href="#q64">64</a>
+<a href="#q65">65</a>
+<a href="#q66">66</a>
+<a href="#q67">67</a>
+<a href="#q68">68</a>
+</nav>
+
+The [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf) affect Questions 52 and 55. Handbook page numbers refer to the edition used to prepare this guide. This is an independent study resource.
+
+## Question 52 {#q52}
+
+<details>
+<summary>Show solution</summary>
+
+We want to fit a straight line to transformed data. Start with the power model $y=ax^b$. For positive $x$, $y$ and $a$, take logarithms on both sides.
+
+$$
+\begin{aligned}
+\log y &= \log(ax^b)\\
+       &= \log a + \log(x^b)\\
+       &= \log a + b\log x.
+\end{aligned}
+$$
+
+Now set $Y=\log y$ and $X=\log x$. The equation has the familiar form $Y=A+bX$, where $A=\log a$. A regression of $Y$ on $X$ estimates the slope $b$ and the intercept $A$. If we use natural logarithms, we recover $a$ by computing $e^A$.
+
+::: {.wd-result}
+**Answer C** · $\log y=\log a+b\log x$.
+:::
+
+::: {.wd-rev}
+**Errata and interpretation.** The NCEES correction changes option D. My reason for choosing C over B is the intercept. Writing $a$ as the intercept would require redefining the original coefficient. For example, if $x=1$, the model gives $y=a$, so the transformed response must equal $\log a$.
+:::
+
+The distinction also matters in [Question 57](#q57). An exponential model $y=ab^x$ would instead give $\log y=\log a+x\log b$.
+
+</details>
+
+## Question 53 {#q53}
+
+<details>
+<summary>Show solution</summary>
+
+Both estimates concern the proportion of time spent in a particular state. We can estimate each proportion by observing the system at randomly selected times and recording what we find.
+
+| Observation unit | What to record |
+|---|---|
+| One worker at one instant | Whether the worker is performing direct maintenance |
+| One tank at one instant | Whether the tank is operational |
+
+Divide the number of observations in the state of interest by the total number of observations **for that population**. The two estimates have separate denominators. If we also need total direct labor hours, multiply the estimated labor fraction by total staff hours over the period.
+
+The observation schedule must cover relevant shifts, workers and locations. Sampling only equipment near the entrance could give a precise estimate for the wrong population.
+
+**Why the other methods are less useful here**
+
+- A time study follows a task closely to measure its duration. Continuous observation across a dispersed site would require substantial effort.
+- A predetermined time system estimates the duration of a specified sequence of motions. Those tables cannot tell us how often equipment is available.
+- Lean Six Sigma can incorporate this study into an improvement project. We still need a way to collect the observations.
+
+::: {.wd-result}
+**Answer C** · Use work sampling.
+:::
+
+</details>
+
+## Question 54 {#q54}
+
+<details>
+<summary>Show solution</summary>
+
+Imagine ranking controls by how frequently an operator uses them. An emergency control would rank near the bottom even though a delay in reaching it could have serious consequences.
+
+Sequence of use helps arrange controls for routine steps. Functional grouping helps an operator locate related controls. Neither explains why an infrequently used control deserves priority. The consequence of delayed access explains that priority.
+
+::: {.wd-result}
+**Answer B** · Importance governs the placement decision.
+:::
+
+</details>
+
+## Question 55 {#q55}
+
+<details>
+<summary>Show solution</summary>
+
+Write the revised NIOSH lifting equation as a product. The useful question is which inputs the proposed equipment can change.
+
+$$
+\mathrm{RWL}=LC\cdot HM\cdot VM\cdot DM
+             \cdot AM\cdot FM\cdot CM.
+$$
+
+| Factor | What it represents |
+|---|---|
+| $LC$ | Load constant, approximately 51 lb or 23 kg |
+| $HM$ | Horizontal reach from the midpoint between the ankles to the hands |
+| $VM$ | Vertical position of the hands |
+| $DM$ | Vertical distance through which the hands travel |
+| $AM$ | Asymmetry of the lift relative to the worker's forward direction |
+| $FM$ | Lifting frequency, duration and vertical position |
+| $CM$ | Quality of the grip and vertical position |
+
+Rotation can bring the next load closer, improving $HM$. Raising a low starting position toward the preferred height can improve $VM$. With a fixed higher destination, the same adjustment shortens the vertical trip and can improve $DM$.
+
+A useful distinction is that $VM$ depends on **where the hands are**, while $DM$ depends on **how far they travel**. Raising both endpoints equally would leave the travel distance unchanged.
+
+::: {.wd-result}
+**Answer A** · $HM$, $DM$ and $VM$ are the three directly targeted factors.
+:::
+
+::: {.wd-rev}
+**Errata.** NCEES removed a table from its published solution. The summary above explains the variables independently. See the [NIOSH applications manual](https://www.cdc.gov/niosh/media/pdfs/2026/06/94-110_2021-revision.pdf) and handbook p. 48.
+:::
+
+The equipment alone does not change the lift schedule or the box handles. A full reassessment would also check asymmetry and any height-dependent table entries. See [Question 68](#q68) for how individual multipliers affect the product.
+
+</details>
+
+## Question 56 {#q56}
+
+<details>
+<summary>Show solution</summary>
+
+Takt time is the production time available per unit of demand. A station with more work per unit than this interval cannot keep up at the required pace on its own.
+
+Use the chart in the practice exam to make two passes.
+
+1. **Check individual workloads.** The bars for processes 1 and 7 extend above the takt line. Split or redistribute work at each of those stations.
+2. **Check proposed combinations.** Add the times for processes 2 and 3, then do the same for 5 and 6. Both sums fit within the available interval while preserving the sequence shown.
+
+Adjacency alone does not establish feasibility. A combination must also respect precedence and the time available at the station.
+
+::: {.wd-result}
+**Answer D** · Pair 2 with 3 and 5 with 6. Split the work at 1 and at 7.
+:::
+
+</details>
+
+## Question 57 {#q57}
+
+<details>
+<summary>Show solution</summary>
+
+Suppose the average time per unit is initially 10 minutes. At the next doubling of output, an 80% learning curve gives an average of 8 minutes. We saved 2 minutes out of 10.
+
+$$
+\frac{10-8}{10}=1-0.80=0.20.
+$$
+
+::: {.wd-result}
+**Answer B** · Average time falls by 20% at each doubling.
+:::
+
+::: {.wd-note}
+**Why doubling matters.** Write the cumulative average as $\bar t(x)=cx^b$. The ratio of the new average to the previous average is
+
+$$
+\frac{\bar t(2x)}{\bar t(x)}
+=\frac{c(2x)^b}{cx^b}=2^b.
+$$
+
+Setting $2^b=0.80$ gives $b=\log(0.80)/\log 2\approx-0.322$. This is the exponent in [Question 52](#q52). Here the response is the cumulative average. A unit-time model would instead track the time for the individual unit at position $x$.
+:::
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 58 {#q58}
+
+<details>
+<summary>Show solution</summary>
+
+The Gilbreths decomposed manual work into basic motions called **therbligs**. In a motion study, we might separate the effort spent searching for a tool from the effort spent grasping it. Placing the tool in a fixed location could remove the search while leaving the grasp unchanged.
+
+A therblig describes an action. A time measurement unit quantifies duration, and takt time describes the production pace required by demand.
+
+::: {.wd-result}
+**Answer C** · Therbligs.
+:::
+
+See [Purdue's Gilbreth collection](https://archives.lib.purdue.edu/repositories/2/archival_objects/71503) and [Question 67](#q67).
+
+</details>
+
+## Question 59 {#q59}
+
+<details>
+<summary>Show solution</summary>
+
+Follow the time value from the stopwatch to the final standard. The analyst first records elapsed time. The performance rating $R$ adjusts that observation to a normal pace.
+
+$$t_{\mathrm{normal}}=t_{\mathrm{observed}}R.$$
+
+If the allowance $A$ is expressed as a fraction of normal time, we then obtain
+
+$$t_{\mathrm{standard}}=t_{\mathrm{normal}}(1+A).$$
+
+An allowance accounts for factors such as rest and unavoidable delays. The analyst applies it separately from the stopwatch reading.
+
+::: {.wd-result}
+**Answer D** · Observed time is the directly measured quantity.
+:::
+
+::: {.wd-note}
+**Check the denominator.** If an allowance is defined as a fraction of total standard time, the corresponding formula is $t_{\mathrm{normal}}/(1-A)$. The definition of the percentage determines which formula applies.
+:::
+
+</details>
+
+## Question 60 {#q60}
+
+<details>
+<summary>Show solution</summary>
+
+For a two-sided 99% confidence interval, each tail contains probability 0.005. The corresponding positive standard normal critical value is about 2.5758.
+
+Use the pilot standard deviation $s$ to estimate the unknown population standard deviation. The target margin of error $E$ is the half-width of the interval. Solving $z_{0.995}s/\sqrt n\le E$ gives
+
+$$
+n\ge\left(\frac{z_{0.995}s}{E}\right)^2
+=\left(\frac{2.5758(3)}{0.5}\right)^2
+\approx238.85.
+$$
+
+Round **up** to 239 observations. The sample mean locates the center of the interval and therefore drops out of the width calculation.
+
+::: {.wd-result}
+**Answer D** · The closest listed size is 240. The calculated minimum under this approximation is 239.
+:::
+
+::: {.wd-note}
+**Planning assumption.** The pilot estimate is uncertain. This is the normal approximation used for planning in the guide (handbook p. 81). The actual width of a future interval based on a new sample standard deviation can vary.
+:::
+
+</details>
+
+## Question 61 {#q61}
+
+<details>
+<summary>Show solution</summary>
+
+For a single lifting task, divide the load by the recommended weight limit from [Question 55](#q55).
+
+$$
+LI=\frac{\text{load}}{\mathrm{RWL}}
+=\frac{35}{25}=1.40.
+$$
+
+The load exceeds the calculated limit by 40%. [NIOSH recommends](https://www.cdc.gov/niosh/ergonomics/about/rnle.html) a lifting index at or below 1.0. An arbitrary tolerance would defeat the comparison. To lower the index, reduce the load or improve the task conditions and recalculate the limit.
+
+::: {.wd-result}
+**Answer B** · Recommend redesign before accepting the task as evaluated.
+:::
+
+The index describes relative physical demand. A value of 1.40 does not mean a 40% probability of injury, and 1.0 does not guarantee injury prevention.
+
+</details>
+
+## Question 62 {#q62}
+
+<details>
+<summary>Show solution</summary>
+
+The angle here is measured between the seat and the backrest. A right angle corresponds to an upright position with a horizontal seat. A slightly larger angle allows a supported recline while keeping the keyboard within easy reach.
+
+If the worker has to lean forward away from the backrest to type, the adjustment has defeated its purpose.
+
+::: {.wd-result}
+**Answer B** · The range centered on $100^\circ$ best represents a slight recline among the choices.
+:::
+
+[OSHA's workstation guidance](https://www.osha.gov/etools/computer-workstations/positions) describes several neutral working positions. The exam choice is a useful comparison, not a universal prescription for chair adjustment. Reach, support and changes of posture also matter.
+
+</details>
+
+## Question 63 {#q63}
+
+<details>
+<summary>Show solution</summary>
+
+Consider a fixture that permits a part to be inserted in only one orientation. The fixture prevents a specific assembly error. A sensor that stops the operation when the part is misaligned takes a second approach by making the error apparent immediately.
+
+These examples explain the three intended benefits.
+
+- **A.** A reliable check at the source can reduce the need for later inspection of that particular feature.
+- **B.** Preventing the error or catching it before the next operation can reduce scrap and rejected parts.
+- **C.** Immediate feedback lets the operator correct the problem where it occurs.
+
+The method alone tells us little about training hours, the location of a capacity constraint or the use of general measuring instruments.
+
+::: {.wd-result}
+**Answers A, B and C** · Prevention and prompt detection are the common mechanisms.
+:::
+
+A warning still requires a response. The device need not correct every fault automatically. See the [ASQ discussion of mistake-proofing](https://asq.org/quality-resources/mistake-proofing).
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 64 {#q64}
+
+<details>
+<summary>Approach 1</summary>
+
+**Use the OSHA reference duration.** Assume the sound level stays constant throughout the longer shift. In [29 CFR 1910.95, Appendix A](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA), Table G-16a gives a reference duration $T$ of 18.4 hours at 84 dBA.
+
+With actual exposure duration $C$, the percentage dose is
+
+$$D=100\frac{C}{T}=100\frac{12}{18.4}\approx65.22\%.$$
+
+Now convert that dose to the equivalent eight-hour time-weighted average.
+
+$$
+\begin{aligned}
+\mathrm{TWA}&=90+16.61\log_{10}(D/100)\\
+&=90+16.61\log_{10}(12/18.4)\\
+&\approx86.92\ \mathrm{dBA}.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer C** · Approximately 86.9 dBA.
+:::
+
+The dose is a percentage. The TWA is a sound level. The eight hours specify the comparison period, while the actual twelve hours belong in the numerator of the dose calculation.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Use the exchange rate.** Under the OSHA model, each 5 dBA increase halves the reference duration. Starting from eight hours at 90 dBA, we can recover the missing duration directly.
+
+$$
+T=8(2^{(90-84)/5})\approx18.38\ \mathrm{h}.
+$$
+
+Equivalently, extending a constant exposure from eight hours to twelve multiplies the dose by $12/8$. The equivalent change in level is $5\log_2(12/8)$.
+
+$$
+\mathrm{TWA}=84+5\log_2(12/8)
+\approx86.92\ \mathrm{dBA}.
+$$
+
+::: {.wd-result}
+**Answer C** · Approximately 86.9 dBA.
+:::
+
+::: {.wd-note}
+**If only the handbook table is available.** Straight-line interpolation from 32 hours at 80 dBA to 16 hours at 85 dBA gives $32-(4/5)(32-16)=19.2$ hours. Substituting this estimate gives $90+16.61\log_{10}(12/19.2)\approx86.6$ dBA. This still selects C. The discrepancy arises because reference duration changes exponentially with level.
+:::
+
+See handbook pp. 40–41 and [OSHA Appendix A](https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA). This calculation uses the OSHA convention throughout.
+
+</details>
+
+## Question 65 {#q65}
+
+<details>
+<summary>Show solution</summary>
+
+During each revolution, the cutting tool advances a distance $f$. If the spindle makes $N$ revolutions per minute, then the tool advances $Nf$ units of length per minute.
+
+For a cutting travel of length $\ell$ at constant feed and spindle speed,
+
+$$
+t=\frac{\text{cutting travel}}{\text{feed rate}}
+=\frac{\ell}{Nf}.
+$$
+
+Check the units. Revolutions cancel in the product $(\mathrm{rev/min})(\mathrm{in/rev})$, leaving inches per minute. Dividing inches by that rate gives minutes.
+
+::: {.wd-result}
+**Answer C** · $t=\ell/(Nf)$.
+:::
+
+This is cutting time for the specified travel. Setup, part handling and tool changes belong in a broader cycle-time calculation. See handbook p. 15.
+
+</details>
+
+## Question 66 {#q66}
+
+<details>
+<summary>Show solution</summary>
+
+Count cases involving days away, restricted work or transfer. Count a qualifying case once, even if the restriction lasts several days. Let $N$ be that count and $H$ the total hours worked.
+
+$$
+\begin{aligned}
+\mathrm{DART}&=\frac{N(200{,}000)}{H}\\
+&=\frac{4(200{,}000)}{56{,}800}\\
+&\approx14.08.
+\end{aligned}
+$$
+
+The reference exposure is $100\times40\times50=200{,}000$ labor hours. This puts establishments of different sizes on a common basis.
+
+::: {.wd-result}
+**Answer A** · About 14 cases per 200,000 hours worked.
+:::
+
+The standardized rate can exceed the four cases observed because the reference exposure is larger than the observed exposure. See handbook p. 52 and the [OSHA Field Operations Manual](https://www.osha.gov/fom/chapter-3).
+
+</details>
+
+## Question 67 {#q67}
+
+<details>
+<summary>Show solution</summary>
+
+Methods-Time Measurement assigns predetermined times to basic motions. MTM-1 expresses these times in **time measurement units** (TMUs). A quick conversion gives the scale.
+
+$$
+1\ \mathrm{TMU}=10^{-5}\ \mathrm{h}
+=0.036\ \mathrm{s}.
+$$
+
+For example, a sequence totaling 100 TMUs takes 3.6 seconds under the specified method.
+
+A therblig describes a motion, as in [Question 58](#q58). Work-Factor uses a different time system. A clo measures thermal insulation.
+
+::: {.wd-result}
+**Answer A** · The time measurement unit (TMU).
+:::
+
+</details>
+
+## Question 68 {#q68}
+
+<details>
+<summary>Approach 1</summary>
+
+**Check the direction of each change.** Bring the load closer so that the hands have less horizontal reach. Within the applicable range of the revised NIOSH equation, a shorter reach improves the horizontal multiplier.
+
+The other changes increase travel, increase lifting frequency or make the grip less favorable. None offers an improvement to the corresponding multiplier under the stated conditions.
+
+::: {.wd-result}
+**Answer A** · Reduce horizontal reach.
+:::
+
+This argument identifies the direction of improvement. The actual reach after the change determines whether the improvement is large enough. Open the second approach to quantify it.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Find the required multiplier.** In the product from [Question 55](#q55), hold all factors except $HM$ fixed. Dividing out the current multiplier gives the maximum limit attainable by changing that factor alone.
+
+$$
+K=\frac{16.9}{0.50}\approx33.8\ \mathrm{lb}.
+$$
+
+The new limit is $K\,HM_{\mathrm{new}}$. For it to exceed the load,
+
+$$
+HM_{\mathrm{new}}>\frac{24}{33.8}\approx0.7101.
+$$
+
+For example, $HM=0.75$ gives approximately 25.35 lb. Could any other single factor do as much? The next smallest multiplier is 0.80. Raising it all the way to 1 would give only $16.9/0.80\approx21.1$ lb.
+
+::: {.wd-result}
+**Answer A** · Only the horizontal multiplier has enough room to raise the limit above 24 lb on its own.
+:::
+
+These values use the rounded initial limit. In an actual assessment, measure the new geometry and recompute all affected factors before drawing a conclusion. See the [NIOSH lifting equation overview](https://www.cdc.gov/niosh/ergonomics/about/rnle.html).
+
+</details>
+
+[Back to question numbers](#choose)
+

@@ -1,28 +1,33 @@
 project:
   type: website
-  output-dir: docs 
-execute:
-  freeze: auto
+  output-dir: docs
+  #resources:
+    # - PE_I_S_Guide.pdf
 
 website:
-  title: "COURSE"
+  title: "PE Industrial and Systems Solutions Manual"
   sidebar:
-    style: "floating"
+    style: floating
     contents:
-      - section: "Course Info"
-        contents:
-          - index.qmd
-          - conventions.qmd
-          
-      - section: "Lectures"
-        contents:
+      - text: "Question index"
+        href: index.qmd
+      - text: "Using the manual"
+        href: index.qmd#using
+      - text: "Corrections and versions"
+        href: index.qmd#versions
+      - text: "Exam preparation"
+        href: index.qmd#preparation
+      # - text: "PDF manual"
+      #   href: PE_I_S_Guide.pdf
+      - text: "Work Design (52–68)"
+        href: work-design.qmd
 
 format:
   html:
     theme: cosmo
-    css: custom.css
+    css: manual.css
     toc: true
+    toc-depth: 2
+    toc-title: "On this page"
     html-math-method: katex
-    code-copy: true
-
-editor: visual
+    number-sections: false

@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Christopher Burger">
+
+<title>Work Design – PE Industrial and Systems Solutions Manual</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a14d652b86e00f03abd5043129e363d4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="manual.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./work-design.html">Work Design (52–68)</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">PE Industrial and Systems Solutions Manual</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Question index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#using" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the manual</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#versions" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Corrections and versions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#preparation" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Exam preparation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-design.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Work Design (52–68)</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Questions</h2>
+   
+  <ul class="collapse">
+  <li><a href="#q52" id="toc-q52" class="nav-link active" data-scroll-target="#q52">Question 52</a></li>
+  <li><a href="#q53" id="toc-q53" class="nav-link" data-scroll-target="#q53">Question 53</a></li>
+  <li><a href="#q54" id="toc-q54" class="nav-link" data-scroll-target="#q54">Question 54</a></li>
+  <li><a href="#q55" id="toc-q55" class="nav-link" data-scroll-target="#q55">Question 55</a></li>
+  <li><a href="#q56" id="toc-q56" class="nav-link" data-scroll-target="#q56">Question 56</a></li>
+  <li><a href="#q57" id="toc-q57" class="nav-link" data-scroll-target="#q57">Question 57</a></li>
+  <li><a href="#q58" id="toc-q58" class="nav-link" data-scroll-target="#q58">Question 58</a></li>
+  <li><a href="#q59" id="toc-q59" class="nav-link" data-scroll-target="#q59">Question 59</a></li>
+  <li><a href="#q60" id="toc-q60" class="nav-link" data-scroll-target="#q60">Question 60</a></li>
+  <li><a href="#q61" id="toc-q61" class="nav-link" data-scroll-target="#q61">Question 61</a></li>
+  <li><a href="#q62" id="toc-q62" class="nav-link" data-scroll-target="#q62">Question 62</a></li>
+  <li><a href="#q63" id="toc-q63" class="nav-link" data-scroll-target="#q63">Question 63</a></li>
+  <li><a href="#q64" id="toc-q64" class="nav-link" data-scroll-target="#q64">Question 64</a></li>
+  <li><a href="#q65" id="toc-q65" class="nav-link" data-scroll-target="#q65">Question 65</a></li>
+  <li><a href="#q66" id="toc-q66" class="nav-link" data-scroll-target="#q66">Question 66</a></li>
+  <li><a href="#q67" id="toc-q67" class="nav-link" data-scroll-target="#q67">Question 67</a></li>
+  <li><a href="#q68" id="toc-q68" class="nav-link" data-scroll-target="#q68">Question 68</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Work Design</h1>
+<p class="subtitle lead">PE Industrial and Systems · Questions 52–68</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Christopher Burger </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+<p>Use the numbering in the 2020 NCEES practice exam. Try each question before opening its solution. For Questions 64 and 68, you can open either approach first or leave both open to compare them.</p>
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q52">52</a> <a href="#q53">53</a> <a href="#q54">54</a> <a href="#q55">55</a> <a href="#q56">56</a> <a href="#q57">57</a> <a href="#q58">58</a> <a href="#q59">59</a> <a href="#q60">60</a> <a href="#q61">61</a> <a href="#q62">62</a> <a href="#q63">63</a> <a href="#q64">64</a> <a href="#q65">65</a> <a href="#q66">66</a> <a href="#q67">67</a> <a href="#q68">68</a>
+</nav>
+<p>The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf">May 2023 errata</a> affect Questions 52 and 55. Handbook page numbers refer to the edition used to prepare this guide. This is an independent study resource.</p>
+<section id="q52" class="level2">
+<h2 class="anchored" data-anchor-id="q52">Question 52</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>We want to fit a straight line to transformed data. Start with the power model <span class="math inline">y=ax^b</span>. For positive <span class="math inline">x</span>, <span class="math inline">y</span> and <span class="math inline">a</span>, take logarithms on both sides.</p>
+<p><span class="math display">
+\begin{aligned}
+\log y &amp;= \log(ax^b)\\
+       &amp;= \log a + \log(x^b)\\
+       &amp;= \log a + b\log x.
+\end{aligned}
+</span></p>
+<p>Now set <span class="math inline">Y=\log y</span> and <span class="math inline">X=\log x</span>. The equation has the familiar form <span class="math inline">Y=A+bX</span>, where <span class="math inline">A=\log a</span>. A regression of <span class="math inline">Y</span> on <span class="math inline">X</span> estimates the slope <span class="math inline">b</span> and the intercept <span class="math inline">A</span>. If we use natural logarithms, we recover <span class="math inline">a</span> by computing <span class="math inline">e^A</span>.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · <span class="math inline">\log y=\log a+b\log x</span>.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Errata and interpretation.</strong> The NCEES correction changes option D. My reason for choosing C over B is the intercept. Writing <span class="math inline">a</span> as the intercept would require redefining the original coefficient. For example, if <span class="math inline">x=1</span>, the model gives <span class="math inline">y=a</span>, so the transformed response must equal <span class="math inline">\log a</span>.</p>
+</div>
+<p>The distinction also matters in <a href="#q57">Question 57</a>. An exponential model <span class="math inline">y=ab^x</span> would instead give <span class="math inline">\log y=\log a+x\log b</span>.</p>
+</details>
+</section>
+<section id="q53" class="level2">
+<h2 class="anchored" data-anchor-id="q53">Question 53</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Both estimates concern the proportion of time spent in a particular state. We can estimate each proportion by observing the system at randomly selected times and recording what we find.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Observation unit</th>
+<th>What to record</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>One worker at one instant</td>
+<td>Whether the worker is performing direct maintenance</td>
+</tr>
+<tr class="even">
+<td>One tank at one instant</td>
+<td>Whether the tank is operational</td>
+</tr>
+</tbody>
+</table>
+<p>Divide the number of observations in the state of interest by the total number of observations <strong>for that population</strong>. The two estimates have separate denominators. If we also need total direct labor hours, multiply the estimated labor fraction by total staff hours over the period.</p>
+<p>The observation schedule must cover relevant shifts, workers and locations. Sampling only equipment near the entrance could give a precise estimate for the wrong population.</p>
+<p><strong>Why the other methods are less useful here</strong></p>
+<ul>
+<li>A time study follows a task closely to measure its duration. Continuous observation across a dispersed site would require substantial effort.</li>
+<li>A predetermined time system estimates the duration of a specified sequence of motions. Those tables cannot tell us how often equipment is available.</li>
+<li>Lean Six Sigma can incorporate this study into an improvement project. We still need a way to collect the observations.</li>
+</ul>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Use work sampling.</p>
+</div>
+</details>
+</section>
+<section id="q54" class="level2">
+<h2 class="anchored" data-anchor-id="q54">Question 54</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Imagine ranking controls by how frequently an operator uses them. An emergency control would rank near the bottom even though a delay in reaching it could have serious consequences.</p>
+<p>Sequence of use helps arrange controls for routine steps. Functional grouping helps an operator locate related controls. Neither explains why an infrequently used control deserves priority. The consequence of delayed access explains that priority.</p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · Importance governs the placement decision.</p>
+</div>
+</details>
+</section>
+<section id="q55" class="level2">
+<h2 class="anchored" data-anchor-id="q55">Question 55</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Write the revised NIOSH lifting equation as a product. The useful question is which inputs the proposed equipment can change.</p>
+<p><span class="math display">
+\mathrm{RWL}=LC\cdot HM\cdot VM\cdot DM
+             \cdot AM\cdot FM\cdot CM.
+</span></p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Factor</th>
+<th>What it represents</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">LC</span></td>
+<td>Load constant, approximately 51 lb or 23 kg</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">HM</span></td>
+<td>Horizontal reach from the midpoint between the ankles to the hands</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">VM</span></td>
+<td>Vertical position of the hands</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">DM</span></td>
+<td>Vertical distance through which the hands travel</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">AM</span></td>
+<td>Asymmetry of the lift relative to the worker’s forward direction</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">FM</span></td>
+<td>Lifting frequency, duration and vertical position</td>
+</tr>
+<tr class="odd">
+<td><span class="math inline">CM</span></td>
+<td>Quality of the grip and vertical position</td>
+</tr>
+</tbody>
+</table>
+<p>Rotation can bring the next load closer, improving <span class="math inline">HM</span>. Raising a low starting position toward the preferred height can improve <span class="math inline">VM</span>. With a fixed higher destination, the same adjustment shortens the vertical trip and can improve <span class="math inline">DM</span>.</p>
+<p>A useful distinction is that <span class="math inline">VM</span> depends on <strong>where the hands are</strong>, while <span class="math inline">DM</span> depends on <strong>how far they travel</strong>. Raising both endpoints equally would leave the travel distance unchanged.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · <span class="math inline">HM</span>, <span class="math inline">DM</span> and <span class="math inline">VM</span> are the three directly targeted factors.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Errata.</strong> NCEES removed a table from its published solution. The summary above explains the variables independently. See the <a href="https://www.cdc.gov/niosh/media/pdfs/2026/06/94-110_2021-revision.pdf">NIOSH applications manual</a> and handbook p.&nbsp;48.</p>
+</div>
+<p>The equipment alone does not change the lift schedule or the box handles. A full reassessment would also check asymmetry and any height-dependent table entries. See <a href="#q68">Question 68</a> for how individual multipliers affect the product.</p>
+</details>
+</section>
+<section id="q56" class="level2">
+<h2 class="anchored" data-anchor-id="q56">Question 56</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Takt time is the production time available per unit of demand. A station with more work per unit than this interval cannot keep up at the required pace on its own.</p>
+<p>Use the chart in the practice exam to make two passes.</p>
+<ol type="1">
+<li><strong>Check individual workloads.</strong> The bars for processes 1 and 7 extend above the takt line. Split or redistribute work at each of those stations.</li>
+<li><strong>Check proposed combinations.</strong> Add the times for processes 2 and 3, then do the same for 5 and 6. Both sums fit within the available interval while preserving the sequence shown.</li>
+</ol>
+<p>Adjacency alone does not establish feasibility. A combination must also respect precedence and the time available at the station.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Pair 2 with 3 and 5 with 6. Split the work at 1 and at 7.</p>
+</div>
+</details>
+</section>
+<section id="q57" class="level2">
+<h2 class="anchored" data-anchor-id="q57">Question 57</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Suppose the average time per unit is initially 10 minutes. At the next doubling of output, an 80% learning curve gives an average of 8 minutes. We saved 2 minutes out of 10.</p>
+<p><span class="math display">
+\frac{10-8}{10}=1-0.80=0.20.
+</span></p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · Average time falls by 20% at each doubling.</p>
+</div>
+<div class="wd-note">
+<p><strong>Why doubling matters.</strong> Write the cumulative average as <span class="math inline">\bar t(x)=cx^b</span>. The ratio of the new average to the previous average is</p>
+<p><span class="math display">
+\frac{\bar t(2x)}{\bar t(x)}
+=\frac{c(2x)^b}{cx^b}=2^b.
+</span></p>
+<p>Setting <span class="math inline">2^b=0.80</span> gives <span class="math inline">b=\log(0.80)/\log 2\approx-0.322</span>. This is the exponent in <a href="#q52">Question 52</a>. Here the response is the cumulative average. A unit-time model would instead track the time for the individual unit at position <span class="math inline">x</span>.</p>
+</div>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q58" class="level2">
+<h2 class="anchored" data-anchor-id="q58">Question 58</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>The Gilbreths decomposed manual work into basic motions called <strong>therbligs</strong>. In a motion study, we might separate the effort spent searching for a tool from the effort spent grasping it. Placing the tool in a fixed location could remove the search while leaving the grasp unchanged.</p>
+<p>A therblig describes an action. A time measurement unit quantifies duration, and takt time describes the production pace required by demand.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Therbligs.</p>
+</div>
+<p>See <a href="https://archives.lib.purdue.edu/repositories/2/archival_objects/71503">Purdue’s Gilbreth collection</a> and <a href="#q67">Question 67</a>.</p>
+</details>
+</section>
+<section id="q59" class="level2">
+<h2 class="anchored" data-anchor-id="q59">Question 59</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Follow the time value from the stopwatch to the final standard. The analyst first records elapsed time. The performance rating <span class="math inline">R</span> adjusts that observation to a normal pace.</p>
+<p><span class="math display">t_{\mathrm{normal}}=t_{\mathrm{observed}}R.</span></p>
+<p>If the allowance <span class="math inline">A</span> is expressed as a fraction of normal time, we then obtain</p>
+<p><span class="math display">t_{\mathrm{standard}}=t_{\mathrm{normal}}(1+A).</span></p>
+<p>An allowance accounts for factors such as rest and unavoidable delays. The analyst applies it separately from the stopwatch reading.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Observed time is the directly measured quantity.</p>
+</div>
+<div class="wd-note">
+<p><strong>Check the denominator.</strong> If an allowance is defined as a fraction of total standard time, the corresponding formula is <span class="math inline">t_{\mathrm{normal}}/(1-A)</span>. The definition of the percentage determines which formula applies.</p>
+</div>
+</details>
+</section>
+<section id="q60" class="level2">
+<h2 class="anchored" data-anchor-id="q60">Question 60</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>For a two-sided 99% confidence interval, each tail contains probability 0.005. The corresponding positive standard normal critical value is about 2.5758.</p>
+<p>Use the pilot standard deviation <span class="math inline">s</span> to estimate the unknown population standard deviation. The target margin of error <span class="math inline">E</span> is the half-width of the interval. Solving <span class="math inline">z_{0.995}s/\sqrt n\le E</span> gives</p>
+<p><span class="math display">
+n\ge\left(\frac{z_{0.995}s}{E}\right)^2
+=\left(\frac{2.5758(3)}{0.5}\right)^2
+\approx238.85.
+</span></p>
+<p>Round <strong>up</strong> to 239 observations. The sample mean locates the center of the interval and therefore drops out of the width calculation.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · The closest listed size is 240. The calculated minimum under this approximation is 239.</p>
+</div>
+<div class="wd-note">
+<p><strong>Planning assumption.</strong> The pilot estimate is uncertain. This is the normal approximation used for planning in the guide (handbook p.&nbsp;81). The actual width of a future interval based on a new sample standard deviation can vary.</p>
+</div>
+</details>
+</section>
+<section id="q61" class="level2">
+<h2 class="anchored" data-anchor-id="q61">Question 61</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>For a single lifting task, divide the load by the recommended weight limit from <a href="#q55">Question 55</a>.</p>
+<p><span class="math display">
+LI=\frac{\text{load}}{\mathrm{RWL}}
+=\frac{35}{25}=1.40.
+</span></p>
+<p>The load exceeds the calculated limit by 40%. <a href="https://www.cdc.gov/niosh/ergonomics/about/rnle.html">NIOSH recommends</a> a lifting index at or below 1.0. An arbitrary tolerance would defeat the comparison. To lower the index, reduce the load or improve the task conditions and recalculate the limit.</p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · Recommend redesign before accepting the task as evaluated.</p>
+</div>
+<p>The index describes relative physical demand. A value of 1.40 does not mean a 40% probability of injury, and 1.0 does not guarantee injury prevention.</p>
+</details>
+</section>
+<section id="q62" class="level2">
+<h2 class="anchored" data-anchor-id="q62">Question 62</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>The angle here is measured between the seat and the backrest. A right angle corresponds to an upright position with a horizontal seat. A slightly larger angle allows a supported recline while keeping the keyboard within easy reach.</p>
+<p>If the worker has to lean forward away from the backrest to type, the adjustment has defeated its purpose.</p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · The range centered on <span class="math inline">100^\circ</span> best represents a slight recline among the choices.</p>
+</div>
+<p><a href="https://www.osha.gov/etools/computer-workstations/positions">OSHA’s workstation guidance</a> describes several neutral working positions. The exam choice is a useful comparison, not a universal prescription for chair adjustment. Reach, support and changes of posture also matter.</p>
+</details>
+</section>
+<section id="q63" class="level2">
+<h2 class="anchored" data-anchor-id="q63">Question 63</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Consider a fixture that permits a part to be inserted in only one orientation. The fixture prevents a specific assembly error. A sensor that stops the operation when the part is misaligned takes a second approach by making the error apparent immediately.</p>
+<p>These examples explain the three intended benefits.</p>
+<ul>
+<li><strong>A.</strong> A reliable check at the source can reduce the need for later inspection of that particular feature.</li>
+<li><strong>B.</strong> Preventing the error or catching it before the next operation can reduce scrap and rejected parts.</li>
+<li><strong>C.</strong> Immediate feedback lets the operator correct the problem where it occurs.</li>
+</ul>
+<p>The method alone tells us little about training hours, the location of a capacity constraint or the use of general measuring instruments.</p>
+<div class="wd-result">
+<p><strong>Answers A, B and C</strong> · Prevention and prompt detection are the common mechanisms.</p>
+</div>
+<p>A warning still requires a response. The device need not correct every fault automatically. See the <a href="https://asq.org/quality-resources/mistake-proofing">ASQ discussion of mistake-proofing</a>.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q64" class="level2">
+<h2 class="anchored" data-anchor-id="q64">Question 64</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Use the OSHA reference duration.</strong> Assume the sound level stays constant throughout the longer shift. In <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA">29 CFR 1910.95, Appendix A</a>, Table G-16a gives a reference duration <span class="math inline">T</span> of 18.4 hours at 84 dBA.</p>
+<p>With actual exposure duration <span class="math inline">C</span>, the percentage dose is</p>
+<p><span class="math display">D=100\frac{C}{T}=100\frac{12}{18.4}\approx65.22\%.</span></p>
+<p>Now convert that dose to the equivalent eight-hour time-weighted average.</p>
+<p><span class="math display">
+\begin{aligned}
+\mathrm{TWA}&amp;=90+16.61\log_{10}(D/100)\\
+&amp;=90+16.61\log_{10}(12/18.4)\\
+&amp;\approx86.92\ \mathrm{dBA}.
+\end{aligned}
+</span></p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Approximately 86.9 dBA.</p>
+</div>
+<p>The dose is a percentage. The TWA is a sound level. The eight hours specify the comparison period, while the actual twelve hours belong in the numerator of the dose calculation.</p>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Use the exchange rate.</strong> Under the OSHA model, each 5 dBA increase halves the reference duration. Starting from eight hours at 90 dBA, we can recover the missing duration directly.</p>
+<p><span class="math display">
+T=8(2^{(90-84)/5})\approx18.38\ \mathrm{h}.
+</span></p>
+<p>Equivalently, extending a constant exposure from eight hours to twelve multiplies the dose by <span class="math inline">12/8</span>. The equivalent change in level is <span class="math inline">5\log_2(12/8)</span>.</p>
+<p><span class="math display">
+\mathrm{TWA}=84+5\log_2(12/8)
+\approx86.92\ \mathrm{dBA}.
+</span></p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Approximately 86.9 dBA.</p>
+</div>
+<div class="wd-note">
+<p><strong>If only the handbook table is available.</strong> Straight-line interpolation from 32 hours at 80 dBA to 16 hours at 85 dBA gives <span class="math inline">32-(4/5)(32-16)=19.2</span> hours. Substituting this estimate gives <span class="math inline">90+16.61\log_{10}(12/19.2)\approx86.6</span> dBA. This still selects C. The discrepancy arises because reference duration changes exponentially with level.</p>
+</div>
+<p>See handbook pp.&nbsp;40–41 and <a href="https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.95AppA">OSHA Appendix A</a>. This calculation uses the OSHA convention throughout.</p>
+</details>
+</section>
+<section id="q65" class="level2">
+<h2 class="anchored" data-anchor-id="q65">Question 65</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>During each revolution, the cutting tool advances a distance <span class="math inline">f</span>. If the spindle makes <span class="math inline">N</span> revolutions per minute, then the tool advances <span class="math inline">Nf</span> units of length per minute.</p>
+<p>For a cutting travel of length <span class="math inline">\ell</span> at constant feed and spindle speed,</p>
+<p><span class="math display">
+t=\frac{\text{cutting travel}}{\text{feed rate}}
+=\frac{\ell}{Nf}.
+</span></p>
+<p>Check the units. Revolutions cancel in the product <span class="math inline">(\mathrm{rev/min})(\mathrm{in/rev})</span>, leaving inches per minute. Dividing inches by that rate gives minutes.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · <span class="math inline">t=\ell/(Nf)</span>.</p>
+</div>
+<p>This is cutting time for the specified travel. Setup, part handling and tool changes belong in a broader cycle-time calculation. See handbook p.&nbsp;15.</p>
+</details>
+</section>
+<section id="q66" class="level2">
+<h2 class="anchored" data-anchor-id="q66">Question 66</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Count cases involving days away, restricted work or transfer. Count a qualifying case once, even if the restriction lasts several days. Let <span class="math inline">N</span> be that count and <span class="math inline">H</span> the total hours worked.</p>
+<p><span class="math display">
+\begin{aligned}
+\mathrm{DART}&amp;=\frac{N(200{,}000)}{H}\\
+&amp;=\frac{4(200{,}000)}{56{,}800}\\
+&amp;\approx14.08.
+\end{aligned}
+</span></p>
+<p>The reference exposure is <span class="math inline">100\times40\times50=200{,}000</span> labor hours. This puts establishments of different sizes on a common basis.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · About 14 cases per 200,000 hours worked.</p>
+</div>
+<p>The standardized rate can exceed the four cases observed because the reference exposure is larger than the observed exposure. See handbook p.&nbsp;52 and the <a href="https://www.osha.gov/fom/chapter-3">OSHA Field Operations Manual</a>.</p>
+</details>
+</section>
+<section id="q67" class="level2">
+<h2 class="anchored" data-anchor-id="q67">Question 67</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Methods-Time Measurement assigns predetermined times to basic motions. MTM-1 expresses these times in <strong>time measurement units</strong> (TMUs). A quick conversion gives the scale.</p>
+<p><span class="math display">
+1\ \mathrm{TMU}=10^{-5}\ \mathrm{h}
+=0.036\ \mathrm{s}.
+</span></p>
+<p>For example, a sequence totaling 100 TMUs takes 3.6 seconds under the specified method.</p>
+<p>A therblig describes a motion, as in <a href="#q58">Question 58</a>. Work-Factor uses a different time system. A clo measures thermal insulation.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · The time measurement unit (TMU).</p>
+</div>
+</details>
+</section>
+<section id="q68" class="level2">
+<h2 class="anchored" data-anchor-id="q68">Question 68</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Check the direction of each change.</strong> Bring the load closer so that the hands have less horizontal reach. Within the applicable range of the revised NIOSH equation, a shorter reach improves the horizontal multiplier.</p>
+<p>The other changes increase travel, increase lifting frequency or make the grip less favorable. None offers an improvement to the corresponding multiplier under the stated conditions.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · Reduce horizontal reach.</p>
+</div>
+<p>This argument identifies the direction of improvement. The actual reach after the change determines whether the improvement is large enough. Open the second approach to quantify it.</p>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Find the required multiplier.</strong> In the product from <a href="#q55">Question 55</a>, hold all factors except <span class="math inline">HM</span> fixed. Dividing out the current multiplier gives the maximum limit attainable by changing that factor alone.</p>
+<p><span class="math display">
+K=\frac{16.9}{0.50}\approx33.8\ \mathrm{lb}.
+</span></p>
+<p>The new limit is <span class="math inline">K\,HM_{\mathrm{new}}</span>. For it to exceed the load,</p>
+<p><span class="math display">
+HM_{\mathrm{new}}&gt;\frac{24}{33.8}\approx0.7101.
+</span></p>
+<p>For example, <span class="math inline">HM=0.75</span> gives approximately 25.35 lb. Could any other single factor do as much? The next smallest multiplier is 0.80. Raising it all the way to 1 would give only <span class="math inline">16.9/0.80\approx21.1</span> lb.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · Only the horizontal multiplier has enough room to raise the limit above 24 lb on its own.</p>
+</div>
+<p>These values use the rounded initial limit. In an actual assessment, measure the new geometry and recompute all affected factors before drawing a conclusion. See the <a href="https://www.cdc.gov/niosh/ergonomics/about/rnle.html">NIOSH lifting equation overview</a>.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
