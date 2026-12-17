@@ -1,0 +1,650 @@
+---
+title: "Quality Engineering"
+subtitle: "PE Industrial and Systems · Questions 69–85"
+author: "Christopher Burger"
+toc: true
+toc-title: "Questions"
+toc-depth: 2
+number-sections: false
+search: false
+---
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+
+Use the numbering in the 2020 NCEES practice exam. Try each question before opening its solution. Questions 79 and 80 have [May 2023 revisions](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf). For Question 79, choose the version that matches your copy.
+
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q69">69</a>
+<a href="#q70">70</a>
+<a href="#q71">71</a>
+<a href="#q72">72</a>
+<a href="#q73">73</a>
+<a href="#q74">74</a>
+<a href="#q75">75</a>
+<a href="#q76">76</a>
+<a href="#q77">77</a>
+<a href="#q78">78</a>
+<a href="#q79">79</a>
+<a href="#q80">80</a>
+<a href="#q81">81</a>
+<a href="#q82">82</a>
+<a href="#q83">83</a>
+<a href="#q84">84</a>
+<a href="#q85">85</a>
+</nav>
+
+This independent guide uses handbook page numbers from the edition consulted during preparation.
+
+## Question 69 {#q69}
+
+<details>
+<summary>Show solution</summary>
+
+Imagine sliding a process distribution toward the upper specification limit without changing its spread. The specification width remains fixed, so the potential capability index stays the same.
+
+$$C_p=\frac{USL-LSL}{6\sigma}.$$
+
+But the mean is now closer to one limit. To measure the remaining margin, compare the two distances and use the smaller one.
+
+$$C_{pk}=\frac{\min(USL-\mu,\ \mu-LSL)}{3\sigma}.$$
+
+For example, a centered process with limits four standard deviations from the mean has $C_p=C_{pk}=4/3$. Move its mean one standard deviation toward either limit and $C_{pk}$ drops to 1, while $C_p$ remains $4/3$.
+
+::: {.wd-result}
+**Answer B** · $C_{pk}$ accounts for both spread and centering.
+:::
+
+See handbook p. 56 and [NIST's discussion of process capability](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm).
+
+</details>
+
+## Question 70 {#q70}
+
+<details>
+<summary>Show solution</summary>
+
+The queue forms at inspection. Hiring another inspector or automating a gauge would increase inspection capacity. First ask how much protection that inspection adds.
+
+From [Question 69](#q69), $C_{pk}\ge 2$ puts the nearer specification limit at least six estimated standard deviations from the mean. The exercise also supplies a separate design constraint that prevents a nonconforming component from entering the assembly. Taken together, these explain why the guide favors moving inspection effort elsewhere.
+
+::: {.wd-result}
+**Answer C** · Reassign the inspector under the exercise's assumptions.
+:::
+
+::: {.wd-note}
+**What the calculation establishes.** A large $C_{pk}$ alone cannot demonstrate stability or perfect centering. A narrow distribution can lie off center and still have generous margins. Check the time history for stability and compare $C_{pk}$ with $C_p$ to assess centering.
+:::
+
+For a centered, stable normal process, the following values illustrate how rapidly the tails shrink. Each row counts both tails for one characteristic.
+
+| Distance to each limit | $C_p=C_{pk}$ | Expected nonconforming units per million |
+|---:|---:|---:|
+| $1\sigma$ | $1/3$ | 317,311 |
+| $2\sigma$ | $2/3$ | 45,500 |
+| $3\sigma$ | $1$ | 2,700 |
+| $4\sigma$ | $4/3$ | 63.34 |
+| $4.5\sigma$ | $1.5$ | 6.80 |
+| $5\sigma$ | $5/3$ | 0.573 |
+| $6\sigma$ | $2$ | 0.00197 |
+
+An empty reject bin gives little information about past performance. In practice, verify the measurement system, process history, failure modes covered by the design and inspection obligations before changing the control plan. The stated assembly constraint does not rule out every failure mode.
+
+</details>
+
+## Question 71 {#q71}
+
+<details>
+<summary>Show solution</summary>
+
+A normal model assigns some probability below any finite lower limit. For a quantity measured upward from a known lower bound $L$, consider two models for $Y=X-L$.
+
+- If $\log Y$ is normal, then $Y$ is lognormal. Its density rises to an interior peak and then tapers off.
+- If $Y$ is exponential, its density is highest at the boundary and decreases thereafter. As a waiting-time model it has a constant hazard rate.
+
+~~~{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="100%" role="img" aria-label="Exponential density decreases from zero while lognormal density peaks away from zero." style="background:#f7fafc;border-radius:8px;font:16px system-ui;color:#17334a">
+<path d="M40 207 L520 207" stroke="#9caebd" stroke-width="1.5"/>
+<text x="40" y="229" text-anchor="middle" fill="#17334a">0</text>
+<path d="M40 47 L40 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="160" y="229" text-anchor="middle" fill="#17334a">1</text>
+<path d="M160 47 L160 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="280" y="229" text-anchor="middle" fill="#17334a">2</text>
+<path d="M280 47 L280 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="400" y="229" text-anchor="middle" fill="#17334a">3</text>
+<path d="M400 47 L400 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="520" y="229" text-anchor="middle" fill="#17334a">4</text>
+<path d="M520 47 L520 207" stroke="#d3dee7" stroke-width="1.5"/>
+<polyline points="40,58.00 42,60.46 44,62.88 46,65.27 48,67.61 50,69.91 52,72.18 54,74.41 56,76.60 58,78.75 60,80.87 62,82.96 64,85.01 66,87.03 68,89.01 70,90.96 72,92.88 74,94.76 76,96.62 78,98.44 80,100.24 82,102.00 84,103.74 86,105.44 88,107.12 90,108.77 92,110.40 94,111.99 96,113.56 98,115.11 100,116.63 102,118.12 104,119.59 106,121.03 108,122.46 110,123.85 112,125.23 114,126.58 116,127.91 118,129.22 120,130.50 122,131.77 124,133.01 126,134.23 128,135.43 130,136.62 132,137.78 134,138.92 136,140.05 138,141.16 140,142.24 142,143.32 144,144.37 146,145.40 148,146.42 150,147.42 152,148.41 154,149.38 156,150.33 158,151.26 160,152.19 162,153.09 164,153.98 166,154.86 168,155.72 170,156.57 172,157.40 174,158.22 176,159.03 178,159.82 180,160.60 182,161.37 184,162.12 186,162.86 188,163.59 190,164.31 192,165.02 194,165.71 196,166.39 198,167.06 200,167.72 202,168.37 204,169.01 206,169.64 208,170.26 210,170.86 212,171.46 214,172.05 216,172.63 218,173.19 220,173.75 222,174.30 224,174.84 226,175.38 228,175.90 230,176.41 232,176.92 234,177.41 236,177.90 238,178.38 240,178.86 242,179.32 244,179.78 246,180.23 248,180.67 250,181.11 252,181.54 254,181.96 256,182.37 258,182.78 260,183.18 262,183.57 264,183.96 266,184.34 268,184.71 270,185.08 272,185.44 274,185.80 276,186.15 278,186.50 280,186.84 282,187.17 284,187.50 286,187.82 288,188.14 290,188.45 292,188.75 294,189.06 296,189.35 298,189.64 300,189.93 302,190.21 304,190.49 306,190.76 308,191.03 310,191.30 312,191.56 314,191.81 316,192.06 318,192.31 320,192.55 322,192.79 324,193.02 326,193.26 328,193.48 330,193.71 332,193.93 334,194.14 336,194.35 338,194.56 340,194.77 342,194.97 344,195.17 346,195.37 348,195.56 350,195.75 352,195.93 354,196.12 356,196.30 358,196.47 360,196.65 362,196.82 364,196.99 366,197.15 368,197.31 370,197.47 372,197.63 374,197.79 376,197.94 378,198.09 380,198.24 382,198.38 384,198.52 386,198.66 388,198.80 390,198.94 392,199.07 394,199.20 396,199.33 398,199.46 400,199.58 402,199.70 404,199.82 406,199.94 408,200.06 410,200.17 412,200.29 414,200.40 416,200.51 418,200.62 420,200.72 422,200.82 424,200.93 426,201.03 428,201.13 430,201.22 432,201.32 434,201.41 436,201.50 438,201.60 440,201.68 442,201.77 444,201.86 446,201.94 448,202.03 450,202.11 452,202.19 454,202.27 456,202.35 458,202.42 460,202.50 462,202.57 464,202.65 466,202.72 468,202.79 470,202.86 472,202.93 474,203.00 476,203.06 478,203.13 480,203.19 482,203.25 484,203.32 486,203.38 488,203.44 490,203.50 492,203.55 494,203.61 496,203.67 498,203.72 500,203.78 502,203.83 504,203.88 506,203.93 508,203.98 510,204.03 512,204.08 514,204.13 516,204.18 518,204.23 520,204.27" fill="none" stroke="#205c9e" stroke-width="3" />
+<text x="155" y="29" text-anchor="middle" fill="#205c9e">━━  Exponential</text>
+<polyline points="40,207.00 42,207.00 44,207.00 46,207.00 48,207.00 50,206.99 52,206.97 54,206.90 56,206.73 58,206.41 60,205.84 62,204.95 64,203.66 66,201.90 68,199.63 70,196.82 72,193.46 74,189.57 76,185.18 78,180.33 80,175.09 82,169.52 84,163.70 86,157.69 88,151.56 90,145.40 92,139.25 94,133.19 96,127.28 98,121.54 100,116.04 102,110.81 104,105.86 106,101.24 108,96.95 110,93.01 112,89.42 114,86.19 116,83.33 118,80.81 120,78.64 122,76.82 124,75.32 126,74.14 128,73.26 130,72.67 132,72.35 134,72.29 136,72.48 138,72.89 140,73.51 142,74.33 144,75.33 146,76.49 148,77.81 150,79.26 152,80.83 154,82.51 156,84.30 158,86.17 160,88.12 162,90.13 164,92.20 166,94.31 168,96.47 170,98.66 172,100.87 174,103.10 176,105.34 178,107.58 180,109.83 182,112.07 184,114.30 186,116.52 188,118.72 190,120.91 192,123.07 194,125.20 196,127.31 198,129.39 200,131.44 202,133.45 204,135.43 206,137.38 208,139.29 210,141.16 212,143.00 214,144.79 216,146.55 218,148.27 220,149.95 222,151.59 224,153.20 226,154.76 228,156.29 230,157.78 232,159.23 234,160.65 236,162.02 238,163.37 240,164.67 242,165.94 244,167.18 246,168.38 248,169.55 250,170.69 252,171.79 254,172.86 256,173.91 258,174.92 260,175.90 262,176.85 264,177.78 266,178.68 268,179.55 270,180.40 272,181.22 274,182.01 276,182.79 278,183.53 280,184.26 282,184.96 284,185.65 286,186.31 288,186.95 290,187.57 292,188.17 294,188.76 296,189.32 298,189.87 300,190.40 302,190.92 304,191.41 306,191.90 308,192.36 310,192.82 312,193.26 314,193.68 316,194.09 318,194.49 320,194.88 322,195.25 324,195.61 326,195.97 328,196.30 330,196.63 332,196.95 334,197.26 336,197.56 338,197.85 340,198.13 342,198.40 344,198.66 346,198.92 348,199.17 350,199.40 352,199.64 354,199.86 356,200.08 358,200.29 360,200.49 362,200.69 364,200.88 366,201.06 368,201.24 370,201.42 372,201.58 374,201.75 376,201.90 378,202.06 380,202.21 382,202.35 384,202.49 386,202.62 388,202.75 390,202.88 392,203.00 394,203.12 396,203.24 398,203.35 400,203.45 402,203.56 404,203.66 406,203.76 408,203.85 410,203.95 412,204.04 414,204.12 416,204.21 418,204.29 420,204.37 422,204.44 424,204.52 426,204.59 428,204.66 430,204.73 432,204.79 434,204.86 436,204.92 438,204.98 440,205.04 442,205.09 444,205.15 446,205.20 448,205.25 450,205.30 452,205.35 454,205.40 456,205.44 458,205.49 460,205.53 462,205.57 464,205.61 466,205.65 468,205.69 470,205.72 472,205.76 474,205.79 476,205.83 478,205.86 480,205.89 482,205.92 484,205.95 486,205.98 488,206.01 490,206.04 492,206.06 494,206.09 496,206.11 498,206.14 500,206.16 502,206.18 504,206.21 506,206.23 508,206.25 510,206.27 512,206.29 514,206.31 516,206.33 518,206.35 520,206.36" fill="none" stroke="#10665b" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="405" y="29" text-anchor="middle" fill="#10665b">┄┄  Lognormal</text>
+<text x="280" y="250" text-anchor="middle" fill="#17334a">Value</text>
+</svg>
+~~~
+
+*Illustrative densities.* The exponential rate is 1. The logarithm of the lognormal variable has mean 0 and standard deviation 0.5. The horizontal axis measures distance from the lower bound.
+
+::: {.wd-result}
+**Answer A in the guide** · The lognormal is a plausible choice when an interior peak is needed.
+:::
+
+::: {.wd-note}
+**Ambiguity.** The bounds alone do not determine the shape. D also satisfies the stated support, and the Johnson family includes a lognormal case. We would need additional information, such as the shape near the boundary or a model for the underlying mechanism, to select A uniquely.
+:::
+
+See NIST on the [lognormal](https://www.itl.nist.gov/div898/handbook/apr/section1/apr164.htm) and [exponential](https://www.itl.nist.gov/div898/handbook/apr/section1/apr161.htm) models.
+
+</details>
+
+## Question 72 {#q72}
+
+<details>
+<summary>Show solution</summary>
+
+Consider two processes centered at the same target. Under a normal model with fixed specification limits, the one with less spread produces fewer nonconforming units. Six Sigma projects identify sources of unwanted variation and work to reduce them.
+
+Centering matters as well. Tightening a process around the wrong value can make it consistently wrong.
+
+::: {.wd-result}
+**Answer C** · Reduce process variability.
+:::
+
+See [ASQ's overview of Six Sigma](https://asq.org/quality-resources/six-sigma).
+
+</details>
+
+## Question 73 {#q73}
+
+<details>
+<summary>Show solution</summary>
+
+The range measures the distance from the smallest observation to the largest. Divide that distance by the number of equal-width classes.
+
+$$w=\frac{x_{\max}-x_{\min}}{k}
+=\frac{14.8-6.1}{10}=0.87.$$
+
+As a check, ten intervals of width 0.87 cover 8.7 units. If the first interval starts at the minimum, include the right endpoint of the last interval so the maximum is counted.
+
+::: {.wd-result}
+**Answer C** · The class width is 0.87.
+:::
+
+</details>
+
+## Question 74 {#q74}
+
+<details>
+<summary>Show solution</summary>
+
+Overall equipment effectiveness (OEE) tracks how much planned production time translates into good output at the ideal rate.
+
+$$\mathrm{OEE}=A\times P\times Q.$$
+
+| Factor | Calculation | Relevant improvements |
+|---|---|---|
+| Availability | Run time / planned production time | More operating time and less downtime (A, E) |
+| Performance | Ideal time for all units / run time | Less idling and fewer short interruptions (C, F) |
+| Quality | Good units / total units | A higher fraction of conforming output (B) |
+
+A prolonged jam may count as downtime while a brief jam appears as a speed loss. The distinction depends on how the plant records stops. Count each loss once.
+
+::: {.wd-result}
+**Answers A, B, C, E and F** · Each corresponds to a loss that an OEE improvement effort can address.
+:::
+
+The product contains no direct measure of staffing effort or automation. Tracking the metric alone does not guarantee an improvement.
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 75 {#q75}
+
+<details>
+<summary>Show solution</summary>
+
+A diameter measurement tells us both the direction and size of a departure from target. A pass/fail classification discards that information.
+
+**Variables.** For repeated subgroups of measurements, an $\bar X$ chart tracks subgroup averages and an $R$ chart tracks within-subgroup ranges. Under a suitable distributional model, a variables acceptance plan can often achieve comparable discrimination with fewer observations.
+
+**Attributes.** An inspector may classify each unit and count the units that fail. MIL-STD-105E is a historical example of an attributes acceptance-sampling standard. An acceptance plan determines lot disposition, while a control chart monitors behavior over time.
+
+::: {.wd-result}
+**Answers A and C** · The measurement charts and the historical attributes standard match their respective data types.
+:::
+
+::: {.wd-note}
+**Two wording cautions.** Sample size comparisons require matched producer and consumer risks. Also, the fraction nonconforming can have a useful normal approximation even though the underlying count is discrete. Read the choices as asking for the usual underlying models. A literal reading of “can” allows exceptions.
+:::
+
+[Question 85](#q85) illustrates the distinction between a binomial model and approximate control limits.
+
+</details>
+
+## Question 76 {#q76}
+
+<details>
+<summary>Show solution</summary>
+
+The columns identify where the defects were recorded. To prioritize defect types across the whole operation, sum across each row first. There are 75 recorded defects. Sorting the resulting counts gives a Pareto ranking.
+
+| Code | Count | Share | Cumulative share |
+|---:|---:|---:|---:|
+| 113 | 17 | 22.7% | 22.7% |
+| 145 | 15 | 20.0% | 42.7% |
+| 111 | 12 | 16.0% | 58.7% |
+| 110 | 11 | 14.7% | 73.3% |
+| 115 | 7 | 9.3% | 82.7% |
+| 120 | 5 | 6.7% | 89.3% |
+| 130 | 3 | 4.0% | 93.3% |
+| 201 | 3 | 4.0% | 97.3% |
+| 301 | 2 | 2.7% | 100.0% |
+
+The first two categories account for $(17+15)/75\approx42.7\%$ of all recorded defects. Cumulative percentages use unrounded counts.
+
+::: {.wd-result}
+**Answer D** · Electrical failures lead, followed by variable-gain failures.
+:::
+
+This ranking measures frequency. Prioritizing by cost or severity could produce a different order.
+
+</details>
+
+## Question 77 {#q77}
+
+<details>
+<summary>Show solution</summary>
+
+Let $Q(z)=P(Z>z)$ for a standard normal variable. With a centered normal process and limits at $\pm6\sigma$, both tails contribute equally.
+
+$$10^6[2Q(6)]\approx0.00197.$$
+
+This is about two defects per **billion** opportunities. Now hold the limits fixed and shift the mean to the right by $1.5\sigma$ without changing the standard deviation.
+
+~~~{=html}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 260" width="100%" role="img" aria-label="Normal densities centered at zero and shifted right by 1.5 standard deviations between fixed limits at minus and plus six." style="background:#f7fafc;border-radius:8px;font:16px system-ui;color:#17334a">
+<path d="M40 207 L520 207" stroke="#9caebd" stroke-width="1.5"/>
+<text x="40" y="229" text-anchor="middle" fill="#17334a">-6</text>
+<path d="M40 47 L40 207" stroke="#a65823" stroke-width="1.5"/>
+<text x="160" y="229" text-anchor="middle" fill="#17334a">-3</text>
+<path d="M160 47 L160 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="280" y="229" text-anchor="middle" fill="#17334a">0</text>
+<path d="M280 47 L280 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="400" y="229" text-anchor="middle" fill="#17334a">3</text>
+<path d="M400 47 L400 207" stroke="#d3dee7" stroke-width="1.5"/>
+<text x="520" y="229" text-anchor="middle" fill="#17334a">6</text>
+<path d="M520 47 L520 207" stroke="#a65823" stroke-width="1.5"/>
+<polyline points="40,207.00 42,207.00 44,207.00 46,207.00 48,207.00 50,207.00 52,207.00 54,207.00 56,207.00 58,207.00 60,207.00 62,207.00 64,207.00 66,207.00 68,207.00 70,207.00 72,207.00 74,207.00 76,207.00 78,207.00 80,207.00 82,207.00 84,207.00 86,207.00 88,207.00 90,207.00 92,207.00 94,207.00 96,207.00 98,207.00 100,206.99 102,206.99 104,206.99 106,206.99 108,206.99 110,206.98 112,206.98 114,206.97 116,206.97 118,206.96 120,206.95 122,206.94 124,206.93 126,206.91 128,206.89 130,206.87 132,206.84 134,206.81 136,206.77 138,206.73 140,206.67 142,206.61 144,206.54 146,206.46 148,206.36 150,206.24 152,206.11 154,205.96 156,205.78 158,205.58 160,205.34 162,205.08 164,204.78 166,204.43 168,204.04 170,203.60 172,203.11 174,202.55 176,201.93 178,201.23 180,200.45 182,199.59 184,198.64 186,197.58 188,196.42 190,195.15 192,193.75 194,192.23 196,190.57 198,188.78 200,186.84 202,184.74 204,182.49 206,180.08 208,177.51 210,174.78 212,171.87 214,168.81 216,165.57 218,162.18 220,158.63 222,154.92 224,151.08 226,147.10 228,143.00 230,138.78 232,134.47 234,130.09 236,125.63 238,121.14 240,116.63 242,112.11 244,107.62 246,103.18 248,98.80 250,94.53 252,90.38 254,86.37 256,82.54 258,78.91 260,75.51 262,72.35 264,69.46 266,66.85 268,64.56 270,62.58 272,60.95 274,59.67 276,58.74 278,58.19 280,58.00 282,58.19 284,58.74 286,59.67 288,60.95 290,62.58 292,64.56 294,66.85 296,69.46 298,72.35 300,75.51 302,78.91 304,82.54 306,86.37 308,90.38 310,94.53 312,98.80 314,103.18 316,107.62 318,112.11 320,116.63 322,121.14 324,125.63 326,130.09 328,134.47 330,138.78 332,143.00 334,147.10 336,151.08 338,154.92 340,158.63 342,162.18 344,165.57 346,168.81 348,171.87 350,174.78 352,177.51 354,180.08 356,182.49 358,184.74 360,186.84 362,188.78 364,190.57 366,192.23 368,193.75 370,195.15 372,196.42 374,197.58 376,198.64 378,199.59 380,200.45 382,201.23 384,201.93 386,202.55 388,203.11 390,203.60 392,204.04 394,204.43 396,204.78 398,205.08 400,205.34 402,205.58 404,205.78 406,205.96 408,206.11 410,206.24 412,206.36 414,206.46 416,206.54 418,206.61 420,206.67 422,206.73 424,206.77 426,206.81 428,206.84 430,206.87 432,206.89 434,206.91 436,206.93 438,206.94 440,206.95 442,206.96 444,206.97 446,206.97 448,206.98 450,206.98 452,206.99 454,206.99 456,206.99 458,206.99 460,206.99 462,207.00 464,207.00 466,207.00 468,207.00 470,207.00 472,207.00 474,207.00 476,207.00 478,207.00 480,207.00 482,207.00 484,207.00 486,207.00 488,207.00 490,207.00 492,207.00 494,207.00 496,207.00 498,207.00 500,207.00 502,207.00 504,207.00 506,207.00 508,207.00 510,207.00 512,207.00 514,207.00 516,207.00 518,207.00 520,207.00" fill="none" stroke="#205c9e" stroke-width="3" />
+<text x="155" y="29" text-anchor="middle" fill="#205c9e">━━  Centered</text>
+<polyline points="40,207.00 42,207.00 44,207.00 46,207.00 48,207.00 50,207.00 52,207.00 54,207.00 56,207.00 58,207.00 60,207.00 62,207.00 64,207.00 66,207.00 68,207.00 70,207.00 72,207.00 74,207.00 76,207.00 78,207.00 80,207.00 82,207.00 84,207.00 86,207.00 88,207.00 90,207.00 92,207.00 94,207.00 96,207.00 98,207.00 100,207.00 102,207.00 104,207.00 106,207.00 108,207.00 110,207.00 112,207.00 114,207.00 116,207.00 118,207.00 120,207.00 122,207.00 124,207.00 126,207.00 128,207.00 130,207.00 132,207.00 134,207.00 136,207.00 138,207.00 140,207.00 142,207.00 144,207.00 146,207.00 148,207.00 150,207.00 152,207.00 154,207.00 156,207.00 158,207.00 160,206.99 162,206.99 164,206.99 166,206.99 168,206.99 170,206.98 172,206.98 174,206.97 176,206.97 178,206.96 180,206.95 182,206.94 184,206.93 186,206.91 188,206.89 190,206.87 192,206.84 194,206.81 196,206.77 198,206.73 200,206.67 202,206.61 204,206.54 206,206.46 208,206.36 210,206.24 212,206.11 214,205.96 216,205.78 218,205.58 220,205.34 222,205.08 224,204.78 226,204.43 228,204.04 230,203.60 232,203.11 234,202.55 236,201.93 238,201.23 240,200.45 242,199.59 244,198.64 246,197.58 248,196.42 250,195.15 252,193.75 254,192.23 256,190.57 258,188.78 260,186.84 262,184.74 264,182.49 266,180.08 268,177.51 270,174.78 272,171.87 274,168.81 276,165.57 278,162.18 280,158.63 282,154.92 284,151.08 286,147.10 288,143.00 290,138.78 292,134.47 294,130.09 296,125.63 298,121.14 300,116.63 302,112.11 304,107.62 306,103.18 308,98.80 310,94.53 312,90.38 314,86.37 316,82.54 318,78.91 320,75.51 322,72.35 324,69.46 326,66.85 328,64.56 330,62.58 332,60.95 334,59.67 336,58.74 338,58.19 340,58.00 342,58.19 344,58.74 346,59.67 348,60.95 350,62.58 352,64.56 354,66.85 356,69.46 358,72.35 360,75.51 362,78.91 364,82.54 366,86.37 368,90.38 370,94.53 372,98.80 374,103.18 376,107.62 378,112.11 380,116.63 382,121.14 384,125.63 386,130.09 388,134.47 390,138.78 392,143.00 394,147.10 396,151.08 398,154.92 400,158.63 402,162.18 404,165.57 406,168.81 408,171.87 410,174.78 412,177.51 414,180.08 416,182.49 418,184.74 420,186.84 422,188.78 424,190.57 426,192.23 428,193.75 430,195.15 432,196.42 434,197.58 436,198.64 438,199.59 440,200.45 442,201.23 444,201.93 446,202.55 448,203.11 450,203.60 452,204.04 454,204.43 456,204.78 458,205.08 460,205.34 462,205.58 464,205.78 466,205.96 468,206.11 470,206.24 472,206.36 474,206.46 476,206.54 478,206.61 480,206.67 482,206.73 484,206.77 486,206.81 488,206.84 490,206.87 492,206.89 494,206.91 496,206.93 498,206.94 500,206.95 502,206.96 504,206.97 506,206.97 508,206.98 510,206.98 512,206.99 514,206.99 516,206.99 518,206.99 520,206.99" fill="none" stroke="#10665b" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="405" y="29" text-anchor="middle" fill="#10665b">┄┄  Shifted</text>
+<text x="280" y="250" text-anchor="middle" fill="#17334a">Distance from original mean (σ)</text>
+<path d="M340 48 L520 48" stroke="#a65823" stroke-width="1.5"/>
+<text x="431" y="70" text-anchor="middle" fill="#91491c">4.5σ</text>
+</svg>
+~~~
+
+*The vertical lines mark the original limits.* The new mean is $4.5\sigma$ from the upper limit and $7.5\sigma$ from the lower limit. The tail areas are too small to see at this scale.
+
+$$
+\begin{aligned}
+\mathrm{DPMO}&=10^6[Q(4.5)+Q(7.5)]\\
+&\approx 3.3977.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer B** · About 3.4 defects per million opportunities under the conventional shift assumption.
+:::
+
+::: {.wd-note}
+**Why the table in Question 70 gives 6.8.** Two limits equally distant at $4.5\sigma$ contribute two tails of about 3.4 per million each. Here only one limit is that close. The $1.5\sigma$ shift is a modeling convention. Actual drift must be estimated from the process.
+:::
+
+For computation, use a normal survival function or $Q(z)=\tfrac12\operatorname{erfc}(z/\sqrt2)$. A short printed table may round the cumulative probability to 1 before subtraction.
+
+</details>
+
+## Question 78 {#q78}
+
+<details>
+<summary>Show solution</summary>
+
+A design decision influences production, field performance and the customer's experience. Feedback from use can then change the requirements for the next design. For example, repeated service calls about a difficult adjustment might lead to a redesigned control and a revised inspection procedure.
+
+The spiral captures both the return to earlier activities and the expectation that each pass incorporates what the organization has learned.
+
+::: {.wd-result}
+**Answer B** · The quality spiral depicts continuing improvement directed toward customer satisfaction.
+:::
+
+</details>
+
+## Question 79 {#q79}
+
+<details>
+<summary>2023 replacement · Official calculation</summary>
+
+The replacement gives a defect probability. Model the units as independently defective with probability $p=0.18$. If $X$ counts defectives in the sample, then $X\sim\mathrm{Binomial}(20,0.18)$.
+
+The lot passes when $X$ is zero or one. Add these disjoint probabilities.
+
+$$
+\begin{aligned}
+P_a&=P(X=0)+P(X=1)\\
+&=0.82^{20}+20(0.18)(0.82)^{19}\\
+&\approx0.101832.
+\end{aligned}
+$$
+
+Under rectifying inspection, defective units found during sampling are replaced and rejected lots are screened completely. Only the uninspected portion of an accepted lot can contribute outgoing defectives. Under independence, the expected defective fraction in that portion is still $p$.
+
+$$
+\begin{aligned}
+\mathrm{AOQ}&=P_a\,p\,\frac{N-n}{N}\\
+&\approx0.101832(0.18)\frac{100}{120}\\
+&\approx0.015275.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Official result** · Enter **0.0153** as a fraction, equivalent to about 1.53%.
+:::
+
+See [NCEES errata, p. 8](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=8) and the single-sample reduction of the formula on handbook p. 58.
+
+</details>
+
+<details>
+<summary>2023 replacement · Alternative model</summary>
+
+Suppose instead that we know exactly $D$ units in the lot are defective. Given that count, sampling without replacement makes the sample count hypergeometric. The distinction is what we condition on.
+
+The original guide rounds $120(0.18)=21.6$ up to 22. We can use $D=22$ to illustrate the fixed-count model. It is an additional assumption about the lot.
+
+$$P(X=x\mid D=22)=
+\frac{\binom{22}{x}\binom{98}{20-x}}{\binom{120}{20}}.$$
+
+Write $P_0$ and $P_1$ for the probabilities of zero and one defective, respectively. We obtain $P_0\approx0.011614$ and $P_1\approx0.064683$, so $P_a\approx0.076297$.
+
+Now count outgoing defectives directly. If we observe zero, all 22 defective units remain. If we observe one and replace it, 21 remain. A rejected lot contributes zero after screening.
+
+$$
+\mathrm{AOQ}_{D=22}
+=\frac{22P_0+21P_1}{120}
+\approx0.01345.
+$$
+
+::: {.wd-result}
+**Conditional result** · About 1.345% for a lot known to contain exactly 22 defectives.
+:::
+
+::: {.wd-note}
+**Why this differs from the PDF.** Substituting the hypergeometric acceptance probability into $P_a(0.18)(100/120)$ gives about 0.01144. That substitution overlooks the dependence between sample and remainder when the total count is fixed. Observing very few defectives in the sample leaves more in the remainder.
+:::
+
+</details>
+
+<details>
+<summary>2023 replacement · Which model applies?</summary>
+
+Under the independent-unit model, the total number of defectives varies from lot to lot. Randomly selecting distinct units does not by itself create dependence among their original defect indicators. The binomial calculation is exact under that model, even when the sample is a substantial part of the lot.
+
+Condition on a known total, and the situation changes. Once a defective unit has been selected, one fewer is available among those left. This is why the hypergeometric calculation also changes the expected quality of the remainder.
+
+::: {.wd-result}
+**For the exam** · Use 0.0153. The alternative illustrates a different assumption. The difference between the two answers does not measure approximation error.
+:::
+
+</details>
+
+<details>
+<summary>2020 original · Solution and data check</summary>
+
+Use this calculation only for the original printing. With a single sample, the second-stage term in the handbook's double-sampling formula drops out. Solving for the lot-to-sample ratio gives
+
+$$
+\mathrm{AOQ}=P_a p\left(1-\frac{n}{N}\right),
+\qquad
+\frac{N}{n}=\frac{1}{1-\mathrm{AOQ}/(P_a p)}.
+$$
+
+At the 5% point, we can read the acceptance probability directly.
+
+$$\frac{N}{n}=\frac{1}{1-0.006740/(0.15\cdot0.05)}
+\approx9.8684.$$
+
+The percentage by which the lot exceeds the sample is $100(N/n-1)\approx886.84\%$.
+
+::: {.wd-result}
+**Answer D using the 5% point** · This is the closest listed choice.
+:::
+
+::: {.wd-rev}
+**Consistency check.** At 3.5%, linear interpolation gives $P_a=(0.52+0.28)/2=0.40$. Substituting that value gives
+
+$$\frac{N}{n}=\frac{1}{1-0.001258/(0.40\cdot0.035)}
+\approx1.0987.$$
+
+That implies only a 9.87% increase. Even allowing the acceptance probability to lie anywhere between 0.28 and 0.52 cannot reconcile the two results for one sampling plan. The [2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=3) replace this item.
+:::
+
+</details>
+
+## Question 80 {#q80}
+
+<details>
+<summary>2023 revision · Show solution</summary>
+
+Separate three quantities. The load fraction $f$ determines the mechanical output while running. Utilization $u$ determines the hours of operation. Efficiency $\eta$ tells us how much electrical input is required to deliver the output.
+
+With rated power $P$ in horsepower, electricity price $r$ per kWh and annual maintenance cost $M$, the annual cost in dollars is
+
+$$C=\frac{P f}{1.341\,\eta}(8760u)r+M.$$
+
+We divide by efficiency because the electrical input must exceed the mechanical output. Compute the common factor once.
+
+$$K=\frac{250(0.55)}{1.341}(8760)(0.07).$$
+
+Then $C=Ku/\eta+M$. Keeping full precision through the calculation gives
+
+| Annual cost | Existing policy | Preventive policy |
+|---|---:|---:|
+| Electricity | \$55,477.69 | \$47,839.46 |
+| Maintenance | \$0.00 | \$7,741.17 |
+| Total | \$55,477.69 | \$55,580.63 |
+
+The electricity savings of about \$7,638.23 fall just short of covering the maintenance expense.
+
+::: {.wd-result}
+**Answer B** · Preventive maintenance increases annual cost by about \$102.94 under the stated assumptions.
+:::
+
+::: {.wd-rev}
+**Version check.** The [revised solution](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=8) uses the fraction of time the motor operates separately from load factor. Because the difference is small, round only after calculating both totals.
+:::
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 81 {#q81}
+
+<details>
+<summary>Show solution</summary>
+
+The edition matters. Section 0.2 of [ISO 9000:2000](https://webstore.ansi.org/preview-pages/ISO/preview_ISO%2B9000-2000.pdf#page=6) organizes quality management around eight principles. We can recognize three of them by asking what guides the organization, what supports its decisions and how it manages work.
+
+| Question to ask | Principle |
+|---|---|
+| Whose needs define value? | Customer focus (A) |
+| What evidence supports a decision? | Factual decision-making (C) |
+| How do inputs become outputs? | Process approach (E) |
+
+The other five concern leadership, people's involvement, managing processes as a system, continual improvement and relationships with suppliers that benefit both parties.
+
+::: {.wd-result}
+**Answers A, C and E** · These correspond to named principles in the 2000 edition.
+:::
+
+A design objective or a process-control requirement may support a quality system without being a named management principle.
+
+</details>
+
+## Question 82 {#q82}
+
+<details>
+<summary>Show solution</summary>
+
+Let $I_i$ be 1 if chip $i$ fails the test and 0 otherwise. The number of failures is $X=\sum_{i=1}^{1800} I_i$. Each indicator has expectation equal to its failure probability.
+
+$$
+E[X]=\sum_{i=1}^{1800}E[I_i]
+=1800(0.12750)=229.5.
+$$
+
+Production speed and heating expense would matter for a cost or scheduling calculation. Neither changes the given number tested or the failure probability.
+
+::: {.wd-result}
+**Answer B** · The nearest listed count is 230.
+:::
+
+::: {.wd-note}
+**Why a fractional count is meaningful.** Each test run produces an integer count. The average over many runs can lie between integers. Linearity of expectation gives this result even if failures are dependent.
+:::
+
+</details>
+
+## Question 83 {#q83}
+
+<details>
+<summary>Approach 1</summary>
+
+**Work backward one step.** The output from F is the input to T. If T retains 80% of its input, then the output after F must be larger than the final count.
+
+$$0.80N_F=89{,}148
+\quad\Longrightarrow\quad
+N_F=\frac{89{,}148}{0.80}=111{,}435.$$
+
+::: {.wd-result}
+**Answer B** · 111,435 dies leave F.
+:::
+
+The earlier yields are unnecessary for this calculation. The result assumes no other stream enters T and no output from F bypasses it.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Reconstruct the process.** Starting with $1{,}000(230)=230{,}000$ potential dies, multiply by the fraction retained at each stage. Let $y_F$ denote the unknown yield at F.
+
+| Stage | Output |
+|---|---:|
+| $S_1$ | $230{,}000(0.95)=218{,}500$ |
+| $S_2$ | $218{,}500(0.85)=185{,}725$ |
+| $P$ | $185{,}725(0.80)=148{,}580$ |
+| $F$ | $148{,}580y_F$ |
+| $T$ | $148{,}580y_F(0.80)$ |
+
+Equate the last expression to the observed final count.
+
+$$y_F=\frac{89{,}148}{148{,}580(0.80)}=0.75.$$
+
+Thus F delivers $148{,}580(0.75)=111{,}435$ dies. Sending these through T reproduces the final count.
+
+::: {.wd-result}
+**Answer B** · F yields 75% of its input, or 111,435 dies.
+:::
+
+</details>
+
+## Question 84 {#q84}
+
+<details>
+<summary>Show solution</summary>
+
+Ask what each tool records. Three of the tools organize explanations for a failure.
+
+- **Ishikawa diagram.** A fishbone diagram groups possible causes of an observed effect. The branches suggest hypotheses to investigate.
+- **Failure modes, mechanisms and effects analysis.** This connects ways a component can fail to the mechanisms involved and the consequences for the system.
+- **Fault tree.** Starting with an undesired event, work backward through combinations of conditions that could produce it.
+
+A worker–machine chart places activities and idle periods on a common time axis. It can reveal when waiting occurs, but the chart alone does not explain the cause of a failure.
+
+::: {.wd-result}
+**Answer C** · The worker–machine chart is primarily a work-analysis tool.
+:::
+
+::: {.wd-note}
+**Related terminology.** In traditional FMEA, a risk priority number may be calculated as $S\times O\times D$ for severity, occurrence and detection ratings. A high detection rating usually means a failure is **harder** to detect. The score helps prioritize investigation. It does not establish causality.
+:::
+
+</details>
+
+## Question 85 {#q85}
+
+<details>
+<summary>Show solution</summary>
+
+A $p$ chart tracks the fraction of inspected units that are nonconforming. The specification limits determine whether an individual unit conforms. The control limits describe the variation we expect in subgroup fractions when the process is stable.
+
+Let $d_i$ be the number of nonconforming units among $n_i$ inspected in subgroup $i$. Estimate the common fraction by pooling the counts.
+
+$$
+\hat p_i=\frac{d_i}{n_i},\qquad
+\bar p=\frac{\sum_i d_i}{\sum_i n_i}.
+$$
+
+Under a binomial model, the estimated standard deviation of the subgroup fraction is
+
+$$s_i=\sqrt{\frac{\bar p(1-\bar p)}{n_i}}.$$
+
+Place the usual limits three such standard deviations from the center line, keeping them within the possible range of a proportion.
+
+$$
+\begin{aligned}
+UCL_i&=\min(1,\bar p+3s_i),\\
+CL&=\bar p,\\
+LCL_i&=\max(0,\bar p-3s_i).
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer C is the closest choice** · Use three standard deviations **above the center line** for the upper limit. The quantity $3s_i$ alone is the distance from the center.
+:::
+
+::: {.wd-note}
+**Which sample size?** The number of preliminary subgroups is 30. Each $n_i$ is the number of units inspected within that subgroup. If the subgroup sizes differ, the control limits generally differ too.
+:::
+
+The shift convention in [Question 77](#q77) addresses a different question. A Six Sigma design target does not imply six-standard-deviation chart limits. With very rare defects, check whether a normal approximation is adequate. If no failures were observed, the formula gives zero estimated variation and more information is needed to set useful limits.
+
+See the [NIST guide to proportion charts](https://www.itl.nist.gov/div898/handbook/pmc/section3/pmc332.htm).
+
+</details>
+
+[Back to question numbers](#choose)

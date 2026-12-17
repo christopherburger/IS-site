@@ -5,9 +5,11 @@ author: Christopher Burger
 ---
 
 :::: pe-index
-Use this independent guide alongside the [official practice exam](https://account.ncees.org/exam-prep/453) and the [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf). Note that the exam questions are omitted. 
+Use this independent guide alongside the [official practice exam](https://account.ncees.org/exam-prep/453) and the [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf). Note that the exam questions are omitted; you will need a copy of the official practice exam. This site contains the most recent version of the guide. The PDF hosted on GitHub is not currently maintained.
 
 I have no affiliation with NCEES.
+
+This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.
 
 <!-- [Open the complete PDF](PE_I_S_Guide.pdf) Mention about old PDF -->
 [How to use the manual](#using) · [Preparation notes](#preparation)
@@ -67,7 +69,7 @@ The grouping below is based off my personal interpretation of the question conte
 <a href="PE_I_S_Guide.pdf#page=32" aria-label="Question 30, PDF page 32" title="PDF page 32">30</a>
 <a href="PE_I_S_Guide.pdf#page=34" aria-label="Question 31, PDF page 34" title="PDF page 34">31</a>
 <a href="PE_I_S_Guide.pdf#page=35" aria-label="Question 32, see errata, PDF page 35" title="PDF page 35">32<sup>†</sup></a>
-<span title="Omitted" role="img" aria-label="Question 33 omitted">33</span>
+<a href="PE_I_S_Guide.pdf#page=36" aria-label="Question 33, PDF page 36" title="PDF page 36">33</a>
 <a href="PE_I_S_Guide.pdf#page=37" aria-label="Question 34, PDF page 37" title="PDF page 37">34</a>
 </nav>
 ```
@@ -150,7 +152,7 @@ The grouping below is based off my personal interpretation of the question conte
 
 The five groups follow the broad subjects in the [October 2020 exam specifications](https://ncees.org/wp-content/uploads/PE-Ind-Oct-2020.pdf). I grouped neighboring questions for navigation. Individual topics can overlap, and the groupings are my own.
 
-The guide has solutions for 82 of 85 numbers. Questions 2, 7 and 33 are omitted. Handbook page references may vary by edition.
+The guide has solutions for 83 of 85 numbers. Questions 2 and 7 are omitted. Handbook page references may vary by edition.
 
 ## Corrections and versions {#versions}
 
@@ -166,17 +168,18 @@ The [NCEES correction sheet dated May 1, 2023](https://ncees.org/wp-content/uplo
 | Question only                  | 15, 52                    |
 | Official solution only         | 11, 38, 55                |
 
-Comments in this guide about the wording of a question or the merits of an official answer are my own. The dagger indicates an entry in the NCEES correction sheet. It does not certify that every change has been incorporated into this guide.
+Comments in this guide about the wording of a question or the merits of an official answer are my own. The dagger indicates an entry in the NCEES correction sheet. It does not guarantee that every change has been incorporated into this guide.
 
 ## Exam preparation {#preparation}
 
-I compiled these solutions while preparing for the 2025 exam. I had taken the FE in Other Disciplines and had no undergraduate major in Industrial and Systems Engineering. The practice exam was the foundation of my preparation, and I passed on my first attempt.
+I compiled these solutions while preparing for the 2025 exam. I had taken the FE in Other Disciplines and had no formal education in Industrial and Systems Engineering. The practice exam was the foundation of my preparation, and I passed on my first attempt.
 
-I used Robert Wayne Atkins’s *Introduction to Industrial and Systems Engineering* for a broad overview and a PE practice guide from the Institute of Industrial and Systems Engineers for additional practice. Together with the NCEES practice exam, these resources cost me about \$200 at the time. I finished the exam in roughly six hours and encountered few unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.
+I used Robert Wayne Atkins’s *Introduction to Industrial and Systems Engineering* for a broad overview and the PE practice guide from the Institute of Industrial and Systems Engineers. Together with the NCEES practice exam, these resources cost me about \$200 at the time. I finished the exam in approximately six hours and encountered veryfew unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.
 
 For current requirements and permitted references, consult the [NCEES exam page](https://ncees.org/exams/pe-exam/industrial-and-systems/).
 
 ## Report a correction
 
-Please [email Christopher Burger](mailto:chris@pelicanqc.com) with the question number, printing or errata version, and the step you would like me to check. Please leave out the exam text. This free educational guide may contain errors or omissions. Use it at your own risk. I assume no responsibility for errors or omissions.
+Please [email me](mailto:chris@pelicanqc.com) with the question number, printing or errata version, and a description of the issue.
+
 ::::

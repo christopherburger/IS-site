@@ -1,0 +1,624 @@
+---
+title: "Facilities Engineering and Planning"
+subtitle: "PE Industrial and Systems · Questions 17–34"
+author: "Christopher Burger"
+toc: true
+toc-title: "Questions"
+toc-depth: 2
+number-sections: false
+search: false
+---
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+
+Use the numbering in the 2020 NCEES practice exam. Try each problem before opening the explanation. Use your exam copy for the ratings in Question 19 and the layout in Question 23.
+
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q17">17</a>
+<a href="#q18">18</a>
+<a href="#q19">19</a>
+<a href="#q20">20</a>
+<a href="#q21">21</a>
+<a href="#q22">22</a>
+<a href="#q23">23</a>
+<a href="#q24">24</a>
+<a href="#q25">25</a>
+<a href="#q26">26</a>
+<a href="#q27">27</a>
+<a href="#q28">28</a>
+<a href="#q29">29</a>
+<a href="#q30">30</a>
+<a href="#q31">31</a>
+<a href="#q32">32</a>
+<a href="#q33">33</a>
+<a href="#q34">34</a>
+</nav>
+
+The [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf) affect Questions 22 and 32. This independent guide omits the original questions.
+
+## Question 17 {#q17}
+
+<details>
+<summary>Show solution</summary>
+
+Taylor's tool-life relation is $VT^n=C$. When the tool, work material and other cutting conditions stay the same, the two operating points share the same $C$ and $n$. This lets us eliminate the unknown starting speed and life.
+
+$$
+\begin{aligned}
+V_1T_1^n&=V_2T_2^n,\\
+\frac{V_2}{V_1}&=\left(\frac{T_1}{T_2}\right)^n
+=\frac{1}{1.5^{0.4}}\approx0.85028.
+\end{aligned}
+$$
+
+The new speed is about 85% of the old speed. Subtract the ratio from 1 to find the reduction.
+
+::: {.wd-result}
+**Answer C** · Reduce cutting speed by approximately 15%.
+:::
+
+The numerical value of $C$ cancels. We would need it to recover an absolute speed from a specified tool life. See [MIT's machining notes](https://web.mit.edu/2.810/www/files/lectures/lec5-machining-2019.pdf#page=41).
+
+</details>
+
+## Question 18 {#q18}
+
+<details>
+<summary>Show solution</summary>
+
+**Find the machine time per casting.** Allow for approach and exit on each pass. The travel is $60+5+5=70$ cm, or 700 mm. Converting the distance first lets us use the feed rates directly.
+
+| Operation | Minutes per part |
+|---|---:|
+| Load and unload | $(16+8)/60=0.4$ |
+| Two roughing passes | $2(700/250)=5.6$ |
+| Finishing pass | $700/175=4.0$ |
+| **Total** | **10.0** |
+
+**Find capacity per machine.** The annual operating time in hours is
+
+$$7.5(2)(5)(48)=3{,}600.$$
+
+Each machine can therefore produce $3{,}600(60)/10=21{,}600$ parts per year. Nine would produce only 194,400. We need
+
+$$\left\lceil\frac{200{,}000}{21{,}600}\right\rceil
+=\lceil9.2593\rceil=10.$$
+
+**Staff the shifts.** One operator can tend two machines without extending the cycle. Ten machines need five operators on duty. Two separately staffed shifts require ten operator assignments.
+
+::: {.wd-result}
+**Answer D** · Ten machining centers and ten operators across the two shifts.
+:::
+
+::: {.wd-note}
+**Capacity check.** The same machines serve both shifts. The two shifts have already been counted in the operating hours, so multiplying the equipment count by two would double-count that time.
+:::
+
+</details>
+
+## Question 19 {#q19}
+
+<details>
+<summary>Show solution</summary>
+
+Assume higher ratings are preferable on every factor, including those related to cost. The ratings already express desirability. The four weights sum to 1, so each weighted score is on the same scale as the original ratings.
+
+Multiply each rating by its weight and add across the row. The entries below are **weighted contributions** in the order of the columns in the practice exam.
+
+| Site | Labor | Utilities | Transport | Tax | Score |
+|---|---:|---:|---:|---:|---:|
+| 1 | 2.80 | 1.20 | 1.00 | 1.20 | 6.20 |
+| 2 | 3.20 | 0.90 | 1.50 | 1.80 | 7.40 |
+| 3 | 2.40 | 1.20 | 1.75 | 1.40 | 6.75 |
+| 4 | 3.60 | 0.75 | 1.75 | 1.60 | 7.70 |
+
+::: {.wd-result}
+**Answer D with the transcribed ratings** · Location 4 leads Location 2 by 0.30 point.
+:::
+
+::: {.wd-note}
+**Check your printing.** The earlier PDF solution used different ratings for Location 2. If the last two ratings in that row are 9 and 8, its score is $3.20+0.90+2.25+1.60=7.95$, making **B** the answer. The table above uses 6 and 9, as recorded in the preparation notes. Check those two cells in your exam before selecting a letter.
+:::
+
+</details>
+
+## Question 20 {#q20}
+
+<details>
+<summary>Show solution</summary>
+
+Resolve the move into perpendicular components. The horizontal separation is $|12-5|=7$ and the vertical separation is $|3-16|=13$.
+
+- A rectilinear path covers both distances separately, giving $7+13=20$.
+- The direct path is the hypotenuse, $\sqrt{7^2+13^2}=\sqrt{218}\approx14.765$.
+
+The question measures the saving relative to the longer route. Use the original distance as the denominator.
+
+$$\frac{20-\sqrt{218}}{20}\times100\%\approx26.18\%.$$
+
+::: {.wd-result}
+**Answer B** · The direct route is approximately 26.2% shorter.
+:::
+
+Dividing the same saving by $\sqrt{218}$ would tell us how much longer the rectilinear route is relative to the direct one. Percentage comparisons depend on which distance we take as the baseline.
+
+</details>
+
+## Question 21 {#q21}
+
+<details>
+<summary>Show solution</summary>
+
+A packing argument has two parts. First show that five cannot fit. Then show that four actually can.
+
+The area of one footprint is $18(24)=432$ square inches. The pallet provides $42^2=1{,}764$ square inches, so the number of packages cannot exceed
+
+$$\left\lfloor\frac{1{,}764}{432}\right\rfloor=4.$$
+
+Aligning every package the same way wastes a long strip of space. Instead, rotate each successive package a quarter turn around the center. Each side of the pallet then contains one long edge and one short edge, $24+18=42$ inches.
+
+~~~{=html}
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four packages in a pinwheel fill the pallet except for a six-inch square at the center." viewBox="0 0 360 360" width="100%" style="max-width:380px;display:block;margin:1rem auto;background:#f7fafc;border-radius:8px;font:600 17px system-ui">
+<rect x="12.0" y="12.0" width="192.0" height="144.0" fill="#1d527c" stroke="white" stroke-width="2"/>
+<text x="108.0" y="90.0" text-anchor="middle" fill="white">24 × 18</text>
+<rect x="204.0" y="12.0" width="144.0" height="192.0" fill="#14695f" stroke="white" stroke-width="2"/>
+<text x="276.0" y="114.0" text-anchor="middle" fill="white">18 × 24</text>
+<rect x="156.0" y="204.0" width="192.0" height="144.0" fill="#584876" stroke="white" stroke-width="2"/>
+<text x="252.0" y="282.0" text-anchor="middle" fill="white">24 × 18</text>
+<rect x="12.0" y="156.0" width="144.0" height="192.0" fill="#8b481f" stroke="white" stroke-width="2"/>
+<text x="84.0" y="258.0" text-anchor="middle" fill="white">18 × 24</text>
+<path d="M12 60.0H348 M60.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 108.0H348 M108.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 156.0H348 M156.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 204.0H348 M204.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 252.0H348 M252.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 300.0H348 M300.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+</svg>
+~~~
+
+*One feasible layer, viewed from above.* The central opening measures $6\times6$ inches. Its 36 square inches agree with $1{,}764-4(432)$.
+
+::: {.wd-result}
+**Answer B** · Four fit, and the area bound rules out a fifth.
+:::
+
+See [Question 33](#q33) for another example where a drawing establishes feasibility.
+
+</details>
+
+## Question 22 {#q22}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+The unit to track is the **machine-hour**. One clock hour with nine machines scheduled represents nine machine-hours. Over the production year, each machine is scheduled for $49(7)(24)=8{,}232$ hours.
+
+$$H_{\mathrm{scheduled}}=9(8{,}232)=74{,}088.$$
+
+Apply the retained fractions for staffing and maintenance successively.
+
+$$
+\begin{aligned}
+H_{\mathrm{staffed}} &=74{,}088(0.95)=70{,}383.6,\\
+H_{\mathrm{available}} &=70{,}383.6(0.92)\\
+&=64{,}752.912.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer B** · Approximately 64,753 machine-hours per year.
+:::
+
+::: {.wd-rev}
+**Errata.** The [corrected solution on page 6](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6) applies proportional losses in succession. The order of multiplication makes no difference if intermediate values are left unrounded.
+:::
+
+Adding the two loss percentages would give $74{,}088(0.87)\approx64{,}456$. That calculation assumes disjoint losses measured against the same scheduled hours. In [Question 30](#q30) the exercise supplies separate time totals instead.
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 23 {#q23}
+
+<details>
+<summary>Approach 1</summary>
+
+**Count distinct pairs.** Treat two departments as adjacent when they share a boundary segment. Count a pair once, regardless of which department we start from. A convenient way to avoid duplication is to record only neighbors later in the alphabet.
+
+| Department | Neighbors still to count | Count |
+|---|---|---:|
+| A | B, C, E | 3 |
+| B | D, E | 2 |
+| C | E | 1 |
+| D | E | 1 |
+
+Five departments have $\binom{5}{2}=10$ possible unordered pairs. Seven share a boundary. With equal positive flow between distinct departments and no self-flow, each pair has the same weight.
+
+::: {.wd-result}
+**Answer C** · The normalized score is $7/10=0.70$.
+:::
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Use the directed flow formula.** Count the neighbors of each department in the exam layout. The counts for A through E are $3,3,2,2,4$. Their sum is 14 because each shared edge is counted in both directions.
+
+If the common flow per ordered pair is $k$, the numerator includes $14k$. Each of five departments can send flow to four others, so the denominator is $20k$.
+
+$$z=\frac{\sum_{i\ne j}f_{ij}x_{ij}}{\sum_{i\ne j}f_{ij}}
+=\frac{14k}{20k}=0.70.$$
+
+::: {.wd-result}
+**Answer C** · Both counting conventions agree when used consistently.
+:::
+
+With unequal flows we must retain the weights. A heavily traveled pair can contribute more to the score than several lightly traveled pairs combined.
+
+</details>
+
+## Question 24 {#q24}
+
+<details>
+<summary>Show solution</summary>
+
+Let $F$ be fixed cost over the planning period and $v$ the variable cost per unit. Producing $q$ units adds $vq$ to the cost already committed.
+
+$$TC(q)=F+vq.$$
+
+Check the units. Multiplying dollars per unit by units gives dollars, which we can add to $F$. Setting $q=0$ leaves the fixed cost, as expected under the linear model.
+
+::: {.wd-result}
+**Answer D** · Add the total variable expense to the fixed expense.
+:::
+
+For $q>0$, dividing the entire expression by $q$ gives average cost $F/q+v$. This explains why average cost can fall as production rises even when the variable cost per unit is unchanged.
+
+</details>
+
+## Question 25 {#q25}
+
+<details>
+<summary>Show solution</summary>
+
+In systematic layout planning, first record **how desirable it is for each pair of activities to be close**. For example, a tool room might need to be near machining even when the material flow records omit tool pickups.
+
+| Planning aid | Information it conveys |
+|---|---|
+| Activity relationship chart | Desired closeness of each pair, often with reasons |
+| Space relationship diagram | How activities and their space requirements might fit together |
+| Flow diagram | Routes taken by people or materials |
+| From-to chart | Amount moving from each origin to each destination |
+
+The usual closeness scale runs from A for essential proximity through E, I, O and U for progressively less important proximity. X marks an undesirable pairing. This can capture noise, contamination or communication concerns that a movement count misses.
+
+::: {.wd-result}
+**Answer C** · Activity relationship chart. The A used for the strongest closeness rating is a separate convention from the answer letter.
+:::
+
+See [Richard Muther & Associates on activity relationships](https://richardmuther.com/wp-content/uploads/2021/06/SLP-On-line-Training-14-How-to-Diagram-Activity-Relationships.pdf).
+
+</details>
+
+## Question 26 {#q26}
+
+<details>
+<summary>Show solution</summary>
+
+Imagine changing the destination of a load while leaving the equipment installed. How much freedom do we have?
+
+| Equipment | Classification | Reason |
+|---|---|---|
+| Belt conveyor | Point-to-point | Its installed path fixes the route between transfer points. |
+| Overhead traveling crane | Limited area | The bridge and trolley can reach positions within the runway's coverage. |
+| Forklift truck | Wide area | It can travel among accessible destinations throughout the facility. |
+
+::: {.wd-result}
+**Matching rule** · A fixed route suggests point-to-point service. A bounded operating envelope suggests limited-area service. A mobile vehicle can provide wide-area service.
+:::
+
+“Wide area” still depends on aisle clearance, floor conditions and access. The classification compares flexibility of movement.
+
+</details>
+
+## Question 27 {#q27}
+
+<details>
+<summary>Approach 1</summary>
+
+**Work backward from good assemblies.** A yield of 0.91 means that $B$ assembly starts produce $0.91B$ good assemblies in the planning model. Therefore,
+
+$$B=\frac{5{,}000}{0.91}\approx5{,}494.505.$$
+
+All assembly starts consume components, including the starts that later fail. The two upstream processes must supply $2B$ and $3B$ usable components. Divide by the respective yields to find raw input.
+
+| Source | Raw input before rounding |
+|---|---:|
+| A | $2B/0.93\approx11{,}816.14$ |
+| C | $3B/0.97\approx16{,}993.32$ |
+
+::: {.wd-result}
+**Answer D** · The combined requirement is approximately 28,809.46 raw units, nearest to 28,809.
+:::
+
+::: {.wd-note}
+**Rounding.** Keep the intermediate estimates unrounded for this comparison. If a production plan requires whole counts at every stage, rounding up gives 5,495 starts and then 11,818 and 16,995 inputs. That is a different planning convention. Random scrap also means these counts cannot guarantee the final yield.
+:::
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Compute the expected input per good assembly.** One assembly attempt consumes two acceptable A parts and three acceptable C parts. Replacing upstream losses takes an average of $2/0.93+3/0.97$ raw inputs per attempt.
+
+Allow for the assembly loss by dividing the entire sum by the assembly yield.
+
+$$
+r=\frac{2/0.93+3/0.97}{0.91}\approx5.761891.
+$$
+
+Multiply by 5,000, retaining the unrounded value of $r$.
+
+::: {.wd-result}
+**Answer D** · Approximately 28,809 units in total.
+:::
+
+As a quick check, even with perfect yields we would need 25,000 components. Every scrap allowance should increase that requirement.
+
+</details>
+
+## Question 28 {#q28}
+
+<details>
+<summary>Approach 1</summary>
+
+**Discount the receipts.** A dollar received at the end of year $t$ has present value $(1.12)^{-t}$ dollars at the specified discount rate. The initial investment is already in present dollars.
+
+$$NPV=-I+\sum_{t=1}^{4}\frac{R}{(1.12)^t}.$$
+
+| Cash flow in present dollars | Project A | Project B |
+|---|---:|---:|
+| Initial investment | −30,000.00 | −52,000.00 |
+| Year 1 | 10,714.29 | 14,285.71 |
+| Year 2 | 9,566.33 | 12,755.10 |
+| Year 3 | 8,541.36 | 11,388.48 |
+| Year 4 | 7,626.22 | 10,168.29 |
+| **NPV** | **6,448.19** | **−3,402.41** |
+
+Totals use unrounded present values. Project A clears the required return and has the higher NPV. Its NPV also exceeds \$6,000.
+
+::: {.wd-result}
+**Answers A and C** · Select Project A.
+:::
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Use a common annuity factor.** Both projects have four equal year-end receipts, so discount a one-dollar annual payment stream once.
+
+$$F=\frac{1-(1.12)^{-4}}{0.12}\approx3.037349.$$
+
+Project A has present worth $12{,}000F-30{,}000\approx6{,}448.19$ dollars. Switching to B costs an additional \$22,000 today but adds only $4{,}000F\approx12{,}149.40$ dollars of present receipts.
+
+$$NPV_B-NPV_A\approx-9{,}850.60.$$
+
+::: {.wd-result}
+**Answers A and C** · The additional receipts from B fail to cover the incremental investment. Subtracting the difference from A's NPV gives B's NPV of approximately −\$3,402.41.
+:::
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 29 {#q29}
+
+<details>
+<summary>Show solution</summary>
+
+A unit load is a group of items handled as one entity, or one item large enough to be handled on its own. Think about what travels with the goods when they move from one handling device to another.
+
+A box or tote contains the items. A pallet provides a common base so that several packages can be picked up together. These can all help form the load.
+
+A conveyor transports the load, a forklift lifts and moves it, and an automated storage and retrieval system puts it away or retrieves it. Each of the other groups includes such a handling device or system.
+
+::: {.wd-result}
+**Answer C** · The box, pallet and tote can all be used to form the load.
+:::
+
+Compare [Question 26](#q26), which classifies the equipment used to move it.
+
+</details>
+
+## Question 30 {#q30}
+
+<details>
+<summary>Show solution</summary>
+
+First identify the level at which the comparison is made. Each station has parallel machines. The station rate is the sum of the individual effective rates.
+
+For machine $i$, let $H$ be scheduled hours, $b_i$ blocked hours, $d_i$ downtime and $r_i$ the rate while processing. Assuming the two lost-time categories do not overlap,
+
+$$r_{i,\mathrm{eff}}=\frac{H-b_i-d_i}{H}r_i.$$
+
+For example, each machine at Y has $144-4.2-19=120.8$ productive hours. Each completes $120.8(3)=362.4$ jobs per week on average. Together they complete 724.8 jobs per scheduled week.
+
+| Station | Productive hours per machine | Combined jobs per week | Jobs per scheduled hour |
+|---|---:|---:|---:|
+| X | 129.2 | $2(129.2)(3)=775.2$ | 5.3833 |
+| Y | 120.8 | $2(120.8)(3)=724.8$ | 5.0333 |
+| Z | 137.6 | $3(137.6)(1.9)=784.32$ | 5.4467 |
+
+Divide each weekly total by the same 144 scheduled hours. Using productive hours again would undo the loss adjustment.
+
+::: {.wd-result}
+**Answer C** · Station Y has the lowest effective rate, about 5.03 jobs per hour.
+:::
+
+Each Z machine is relatively slow, but three operate in parallel. Ranking the individual machines would therefore identify the wrong station.
+
+</details>
+
+## Question 31 {#q31}
+
+<details>
+<summary>Show solution</summary>
+
+A single cycle takes $60/40=1.5$ minutes. A dual cycle takes $60/25=2.4$ minutes and handles one inbound pallet and one outbound pallet in succession. Performing those two moves separately would take 3 minutes. Pairing saves 0.6 minute whenever both requests are available.
+
+Assume we can pair requests freely within each hour. For $I$ inbound and $O$ outbound requests, use $\min(I,O)$ dual cycles and $|I-O|$ single cycles.
+
+| Hour | Dual cycles | Singles | Busy minutes | Utilization |
+|---|---:|---:|---:|---:|
+| 1 | 20 | 0 | $20(2.4)=48$ | 80% |
+| 2 | 15 | 15 | $15(2.4)+15(1.5)=58.5$ | 97.5% |
+
+::: {.wd-result}
+**Answer D** · The peak occurs in hour 2, with utilization rounding to 98%.
+:::
+
+Only 1.5 minutes remain in that hour. Averaging over both hours would conceal the peak. Arrival sequencing could reduce the opportunities to pair requests, so the calculation assumes an efficient schedule.
+
+</details>
+
+## Question 32 {#q32}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+Start by deciding whose costs enter the calculation and which stages of the equipment's life are included. The corrected key emphasizes the cost of designing and building the equipment and the cost of disposing of it.
+
+::: {.wd-result}
+**Official answers A, B and C** · Design, build and disposal costs.
+:::
+
+::: {.wd-rev}
+**Check your printing.** The [May 2023 correction on page 2](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=2) changes option D to a product marketing expense. The [answer key on page 6](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6) gives A, B and C. If D in your copy refers to electricity, apply the revision first.
+:::
+
+</details>
+
+<details>
+<summary>Extended discussion · Choosing the cost boundary</summary>
+
+Suppose a plant can either build a custom fixture or buy one from a supplier. For the custom alternative, estimate design and fabrication separately. For the purchased alternative, begin with the purchase price. Adding the supplier's design and fabrication costs again would double-count costs already recovered through that price.
+
+A simple owner-side cost model, with all amounts converted to present value, is
+
+$$
+\begin{aligned}
+LCC={}&C_{\mathrm{acquisition}}+C_{\mathrm{installation}}\\
+&+PV(\mathrm{operation}+\mathrm{maintenance})\\
+&+PV(\mathrm{disposal}-\mathrm{salvage}).
+\end{aligned}
+$$
+
+Energy and incremental operator labor can affect the comparison. For example, a machine with a higher purchase price may require fewer operator hours over its service life. Marketing the finished product and valuing the output address a broader business decision.
+
+::: {.wd-note}
+**Author's note.** The official choices fit a particular cost boundary. The wording leaves room for a purchaser to include acquisition and operating costs. Treat the key as the response to this item, rather than a complete list of costs for every equipment study.
+:::
+
+See the [U.S. Department of Energy's example of life-cycle costing for acquisitions](https://www.energy.gov/sites/default/files/2024-12/femp-take-five-life-cycle-costs.pdf). The present-value method in [Question 28](#q28) applies to expenses as well as receipts.
+
+</details>
+
+## Question 33 {#q33}
+
+<details>
+<summary>Show solution</summary>
+
+Count the cost of delivering **one complete set**. An inexpensive pallet can become the expensive choice if several pallets are needed for each set.
+
+The combined footprint is
+
+$$3(2)+3(1)+2(2)+2(1)=15\ \mathrm{ft}^2.$$
+
+With one layer per pallet, a pallet of area $A$ requires at least $\lceil15/A\rceil$ pallets for a set. Check this bound against the permitted stack depth and then against the geometry.
+
+| Candidate | Minimum pallets by area | Comparison for one set |
+|---|---:|---|
+| A | 1 | \$200 if the pieces fit |
+| B | 2 | Infeasible under the one-layer restriction |
+| C | 2 | At least \$250 |
+| D | 3 | At least \$225 |
+
+A is the least expensive possible arrangement **if** we can pack it. Place W in the upper left and Y immediately below it. Rotate X so that it runs down the right edge. Put Z horizontally at the bottom right.
+
+~~~{=html}
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boxes W, X, Y and Z cover fifteen of sixteen square feet on one pallet." viewBox="0 0 360 360" width="100%" style="max-width:380px;display:block;margin:1rem auto;background:#f7fafc;border-radius:8px;font:600 17px system-ui">
+<rect x="12.0" y="12.0" width="252.0" height="168.0" fill="#1d527c" stroke="white" stroke-width="2"/>
+<text x="138.0" y="102.0" text-anchor="middle" fill="white">W</text>
+<rect x="264.0" y="12.0" width="84.0" height="252.0" fill="#14695f" stroke="white" stroke-width="2"/>
+<text x="306.0" y="144.0" text-anchor="middle" fill="white">X</text>
+<rect x="12.0" y="180.0" width="168.0" height="168.0" fill="#584876" stroke="white" stroke-width="2"/>
+<text x="96.0" y="270.0" text-anchor="middle" fill="white">Y</text>
+<rect x="180.0" y="264.0" width="168.0" height="84.0" fill="#8b481f" stroke="white" stroke-width="2"/>
+<text x="264.0" y="312.0" text-anchor="middle" fill="white">Z</text>
+<path d="M12 96.0H348 M96.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 180.0H348 M180.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+<path d="M12 264.0H348 M264.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"/>
+</svg>
+~~~
+
+*Feasible arrangement for A.* Each small square represents one square foot. The unused square lies between Y and X, immediately above the left half of Z.
+
+::: {.wd-result}
+**Answer A** · One 4 ft by 4 ft pallet carries the full set for \$200.
+:::
+
+This proves optimality without finding the best packings for C and D. Even their lower bounds cost more. The comparison assumes one complete set per unit load and charges each pallet in the stack at its listed price.
+
+</details>
+
+## Question 34 {#q34}
+
+<details>
+<summary>Show solution</summary>
+
+Imagine walking through a plant and asking why the next machine is located where it is. Three different answers identify the layouts.
+
+| Layout | Organizing principle | Typical production mix |
+|---|---|---|
+| Process | Similar operations share a department. Each job follows its own route. | Low volume, high variety |
+| Cellular | A group of different machines serves a family of similar parts. | Intermediate volume and variety |
+| Product | Equipment follows a repeated sequence of operations. | High volume, low variety |
+
+A shop that groups all drills together has a process layout. Moving a drill, mill and inspection bench together to serve a family of brackets creates a cell. Dedicating stations to one repeating sequence of assembly steps produces a line.
+
+::: {.wd-result}
+**Matching rule** · Match process to variety, cellular to part families and product to repetitive volume.
+:::
+
+These are typical operating conditions. A plant can use several layouts at once, such as production cells feeding a final assembly line.
+
+</details>
+
+[Back to question numbers](#choose)

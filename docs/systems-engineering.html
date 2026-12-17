@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Christopher Burger">
+
+<title>Systems Engineering – PE Industrial and Systems Solutions Manual</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a14d652b86e00f03abd5043129e363d4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="manual.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./systems-engineering.html">Solutions</a></li><li class="breadcrumb-item"><a href="./systems-engineering.html">Systems Engineering (1–16)</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">PE Industrial and Systems Solutions Manual</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Question index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#using" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the manual</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#versions" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Corrections and versions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#preparation" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Exam preparation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Solutions</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./systems-engineering.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Systems Engineering (1–16)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./facilities-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Facilities Engineering and Planning (17–34)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./operations-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Operations Engineering (35–51)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Work Design (52–68)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./quality-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quality Engineering (69-85)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Questions</h2>
+   
+  <ul class="collapse">
+  <li><a href="#q1" id="toc-q1" class="nav-link active" data-scroll-target="#q1">Question 1</a></li>
+  <li><a href="#q2" id="toc-q2" class="nav-link" data-scroll-target="#q2">Question 2</a></li>
+  <li><a href="#q3" id="toc-q3" class="nav-link" data-scroll-target="#q3">Question 3</a></li>
+  <li><a href="#q4" id="toc-q4" class="nav-link" data-scroll-target="#q4">Question 4</a></li>
+  <li><a href="#q5" id="toc-q5" class="nav-link" data-scroll-target="#q5">Question 5</a></li>
+  <li><a href="#q6" id="toc-q6" class="nav-link" data-scroll-target="#q6">Question 6</a></li>
+  <li><a href="#q7" id="toc-q7" class="nav-link" data-scroll-target="#q7">Question 7</a></li>
+  <li><a href="#q8" id="toc-q8" class="nav-link" data-scroll-target="#q8">Question 8</a></li>
+  <li><a href="#q9" id="toc-q9" class="nav-link" data-scroll-target="#q9">Question 9</a></li>
+  <li><a href="#q10" id="toc-q10" class="nav-link" data-scroll-target="#q10">Question 10</a></li>
+  <li><a href="#q11" id="toc-q11" class="nav-link" data-scroll-target="#q11">Question 11</a></li>
+  <li><a href="#q12" id="toc-q12" class="nav-link" data-scroll-target="#q12">Question 12</a></li>
+  <li><a href="#q13" id="toc-q13" class="nav-link" data-scroll-target="#q13">Question 13</a></li>
+  <li><a href="#q14" id="toc-q14" class="nav-link" data-scroll-target="#q14">Question 14</a></li>
+  <li><a href="#q15" id="toc-q15" class="nav-link" data-scroll-target="#q15">Question 15</a></li>
+  <li><a href="#q16" id="toc-q16" class="nav-link" data-scroll-target="#q16">Question 16</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./systems-engineering.html">Solutions</a></li><li class="breadcrumb-item"><a href="./systems-engineering.html">Systems Engineering (1–16)</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Systems Engineering</h1>
+<p class="subtitle lead">PE Industrial and Systems · Questions 1–16</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Christopher Burger </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+<p>Use the numbering in the 2020 NCEES practice exam. Try each problem before opening the explanation. For Questions 2, 7 and 12, keep the diagrams in your copy at hand. These entries give guidance for reading the figures.</p>
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q1">1</a> <a href="#q2">2</a> <a href="#q3">3</a> <a href="#q4">4</a> <a href="#q5">5</a> <a href="#q6">6</a> <a href="#q7">7</a> <a href="#q8">8</a> <a href="#q9">9</a> <a href="#q10">10</a> <a href="#q11">11</a> <a href="#q12">12</a> <a href="#q13">13</a> <a href="#q14">14</a> <a href="#q15">15</a> <a href="#q16">16</a>
+</nav>
+<p>The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf">May 2023 errata</a> affect Questions 8, 11 and 15. This independent guide omits the original questions.</p>
+<section id="q1" class="level2">
+<h2 class="anchored" data-anchor-id="q1">Question 1</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>A subsystem can work perfectly on its own and still fail when installed. Imagine a temperature sensor that reports degrees Celsius to a controller expecting degrees Fahrenheit. Both devices may pass their individual tests. The combined system will act on the wrong temperature.</p>
+<p>The missing requirement lies at the boundary. The two devices must agree on units, message format, timing and the meaning of the data exchanged.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Interoperability requirements specify how the constituent systems must work together.</p>
+</div>
+<p>The mission describes the purpose of the larger system. A preliminary design suggests an implementation, and market share measures commercial performance. None of those establishes what the receiving device can do with the sensor’s output.</p>
+</details>
+</section>
+<section id="q2" class="level2">
+<h2 class="anchored" data-anchor-id="q2">Question 2</h2>
+<details>
+<summary>
+Capacity check and diagram guidance
+</summary>
+<p>Start by separating <strong>processing time</strong> from <strong>changeover time</strong>. A fast machine can still fall behind if it must change setups frequently. Suppose a run contains <span class="math inline">B</span> identical parts and incurs one setup. If processing takes <span class="math inline">t</span> seconds per part and setup takes <span class="math inline">S</span> seconds, then the average machine time per part is</p>
+<p><span class="math display">t_{\mathrm{eff}}=\frac{S+Bt}{B}=t+\frac{S}{B}.</span></p>
+<p>As a first check, assume each resource is available full time and there are no other losses. Compare each station separately with the 45-second takt.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 27%">
+<col style="width: 36%">
+<col style="width: 36%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Operation</th>
+<th style="text-align: right;">Seconds per part including setup</th>
+<th style="text-align: right;">Smallest run meeting takt</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stamping</td>
+<td style="text-align: right;"><span class="math inline">5+3600/B</span></td>
+<td style="text-align: right;"><span class="math inline">3600/(45-5)=90</span></td>
+</tr>
+<tr class="even">
+<td>Welding</td>
+<td style="text-align: right;"><span class="math inline">30+600/B</span></td>
+<td style="text-align: right;"><span class="math inline">600/(45-30)=40</span></td>
+</tr>
+</tbody>
+</table>
+<p>At 90 parts, stamping consumes every available second. That leaves no time for the other work on the shared machine. If a fraction <span class="math inline">f</span> of its time is available to this family, the capacity constraint becomes</p>
+<p><span class="math display">5+\frac{3600}{B}\le 45f.</span></p>
+<p>For example, at <span class="math inline">f=0.5</span> the minimum whole run rises to <span class="math inline">\lceil3600/17.5\rceil=206</span> parts. This example illustrates the effect of sharing. The actual allocation must come from the production schedule.</p>
+<p><strong>Applying this to the map.</strong> Locate the shared operation and the downstream point that sets the production pace. Consider a replenishment supermarket between them if stamping must run in batches while welding draws by variant. Look for a material path toward welding and a signal back to stamping when stock is withdrawn. Check that every variant can be replenished before its stock runs out.</p>
+<div class="wd-note">
+<p><strong>Scope of the check.</strong> These are capacity bounds under one changeover per run. They do not determine the required buffer sizes or a unique arrangement of symbols. The original manual omitted this item, and the diagram and symbol bank were unavailable for verification.</p>
+</div>
+</details>
+</section>
+<section id="q3" class="level2">
+<h2 class="anchored" data-anchor-id="q3">Question 3</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Trace a requirement from the complete system to its parts. Suppose a monitoring system must alert an operator within two seconds. The design team allocates part of that time to sensing, part to communication and the remainder to display. We now have two levels of technical requirements.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Level</th>
+<th>What the specification records</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Business</td>
+<td>Why the organization needs the capability</td>
+</tr>
+<tr class="even">
+<td>Stakeholder</td>
+<td>What users and other interested parties need to accomplish</td>
+</tr>
+<tr class="odd">
+<td>System</td>
+<td>Required behavior, performance and external interfaces of the integrated system</td>
+</tr>
+<tr class="even">
+<td>System element</td>
+<td>Constraints, interfaces and performance allocated to individual elements</td>
+</tr>
+</tbody>
+</table>
+<p>The whole-system requirement provides the budget. The element requirements explain what each part must contribute. Reading them together makes the allocation visible.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Use the system and system element requirements specifications together.</p>
+</div>
+<div class="wd-note">
+<p><strong>Terminology.</strong> Requirements can record architectural constraints and allocations. A full architecture description also shows the elements, relationships and design decisions that explain those allocations. The distinction matters when interpreting what a requirements document should contain.</p>
+</div>
+</details>
+</section>
+<section id="q4" class="level2">
+<h2 class="anchored" data-anchor-id="q4">Question 4</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Compare capacities.</strong> If <span class="math inline">m</span> workers can each process a unit independently in <span class="math inline">t</span> minutes, the workstation can complete <span class="math inline">60m/t</span> units per hour. The parallel workers add capacity within a station. Each unit must still pass through all three stations.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Station</th>
+<th style="text-align: right;">Capacity per hour</th>
+<th style="text-align: right;">Utilization at 8 units/hour</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;"><span class="math inline">60(2)/10=12</span></td>
+<td style="text-align: right;">66.7%</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;"><span class="math inline">60(1)/6=10</span></td>
+<td style="text-align: right;">80.0%</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td style="text-align: right;"><span class="math inline">60(3)/16=11.25</span></td>
+<td style="text-align: right;">71.1%</td>
+</tr>
+</tbody>
+</table>
+<p>Station 2 limits the line to 10 units per hour. At the stated demand, we use <span class="math inline">8/10=0.80</span> of that capacity.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Station 2 operates at 80% utilization.</p>
+</div>
+<p>The largest processing time belongs to station 3. Its parallel workers explain why it has more capacity than station 2.</p>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Compare time budgets.</strong> At eight units per hour, the line must deliver one unit every <span class="math inline">60/8=7.5</span> minutes on average. Divide the processing time at each station by its number of independent workers to get the average interval between completions at capacity.</p>
+<p><span class="math display">\frac{10}{2}=5,\qquad\frac{6}{1}=6,\qquad\frac{16}{3}\approx5.33.</span></p>
+<p>The longest interval is six minutes. That station uses six of the available 7.5 minutes per unit.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · <span class="math inline">6/7.5=0.80</span>, or 80%.</p>
+</div>
+<p>This compares long-run rates. An individual unit still spends 16 minutes in processing at station 3.</p>
+</details>
+</section>
+<section id="q5" class="level2">
+<h2 class="anchored" data-anchor-id="q5">Question 5</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Imagine verifying several requirements for a portable instrument. Ask what evidence would establish compliance in each case.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>Example evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Analysis</td>
+<td>A calculation shows that the battery can supply the required energy.</td>
+</tr>
+<tr class="even">
+<td>Demonstration</td>
+<td>An operator completes the required startup sequence.</td>
+</tr>
+<tr class="odd">
+<td>Inspection</td>
+<td>An examiner confirms the correct connector is installed.</td>
+</tr>
+<tr class="even">
+<td>Test</td>
+<td>A controlled trial measures operating time under a prescribed load.</td>
+</tr>
+</tbody>
+</table>
+<p>A simulation of the battery under a range of loads can supply evidence for an analysis. A model can also help design a test. The question uses the four conventional verification categories.</p>
+<div class="wd-result">
+<p><strong>Answers A, B, C and F</strong> · Analysis, demonstration, inspection and test.</p>
+</div>
+<p>See the <a href="https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf">NASA Systems Engineering Handbook</a>, §5.3, for the verification framework.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q6" class="level2">
+<h2 class="anchored" data-anchor-id="q6">Question 6</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Keep the units in view. The specified measure is <strong>units produced per dollar spent on electricity</strong>. Annual electricity expense equals energy consumed times price per unit of energy.</p>
+<p>Let <span class="math inline">X</span> be initial output, <span class="math inline">M</span> initial consumption and <span class="math inline">P</span> the initial price per kWh. Write each percentage change as a multiplier.</p>
+<p><span class="math display">
+\begin{aligned}
+R_{2016}&amp;=\frac{X}{MP},\\
+R_{2017}&amp;=\frac{1.1672X}{(1.2273M)(0.9277P)}.
+\end{aligned}
+</span></p>
+<p>Taking the ratio cancels all three unknown baseline values.</p>
+<p><span class="math display">
+\frac{R_{2017}}{R_{2016}}
+=\frac{1.1672}{1.2273(0.9277)}
+\approx1.025149.
+</span></p>
+<p>Subtract 1 and multiply by 100 to report the percentage change.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · Output per electricity dollar increased by approximately 2.51%.</p>
+</div>
+<div class="wd-note">
+<p><strong>A different denominator changes the conclusion.</strong> Output per kWh changed by a factor of <span class="math inline">1.1672/1.2273\approx0.9510</span>, a decrease of about 4.90%. A lower price can improve the cost measure even when physical energy efficiency declines.</p>
+</div>
+</details>
+</section>
+<section id="q7" class="level2">
+<h2 class="anchored" data-anchor-id="q7">Question 7</h2>
+<details>
+<summary>
+How to evaluate the evidence
+</summary>
+<p>Start with the outcome the team is trying to improve. For each display in the exam, identify the unit being counted and the comparison it supports. A chart of incident counts and a chart of incidents per order can point in different directions.</p>
+<p>For example, suppose one shift records 12 errors in 600 orders and another records 6 in 100. The first contributes more errors, while the second has the higher rate, 6% versus 2%. Which comparison matters depends on the improvement goal.</p>
+<p>Then trace the proposed countermeasure back to the observations.</p>
+<ol type="1">
+<li>Identify where the problem concentrates. Look for a particular operation, period or group.</li>
+<li>Check whether the data account for differences in workload or opportunity.</li>
+<li>Ask which proposed change directly addresses the supported cause. Decide what you would measure afterward to see whether it worked.</li>
+</ol>
+<p>A pattern tied to one preparation step could motivate a targeted training trial. A pattern that follows a particular machine across operators would call for a different investigation.</p>
+<div class="wd-note">
+<p><strong>Evidence needed.</strong> The original manual omitted this solution. The source has placeholders for the charts. Without them, there is no basis for selecting a particular countermeasure. The numerical example above is illustrative.</p>
+</div>
+</details>
+</section>
+<section id="q8" class="level2">
+<h2 class="anchored" data-anchor-id="q8">Question 8</h2>
+<details>
+<summary>
+2023 replacement · Show solution
+</summary>
+<p>The two ratios use separate variables, and their constraints are independent. This means we can maximize the two contributions separately and attain both maxima at the same time.</p>
+<p><strong>First term.</strong> Both quantities are positive. Choose the largest numerator and the smallest denominator.</p>
+<p><span class="math display">5\frac{C_1}{C_2}\le 5\frac{12}{15}=4.</span></p>
+<p><strong>Second term.</strong> The denominator is negative throughout its allowed interval. Replace <span class="math inline">C_4</span> by <span class="math inline">-d</span> with <span class="math inline">d&gt;0</span>. Then</p>
+<p><span class="math display">-3\frac{C_3}{C_4}=3\frac{C_3}{d}.</span></p>
+<p>Now the same reasoning applies. The smallest possible magnitude of the denominator is 3, attained at <span class="math inline">C_4=-3</span>. The largest numerator is 4. The second contribution is therefore at most <span class="math inline">3(4/3)=4</span>.</p>
+<div class="wd-result">
+<p><strong>Maximum <span class="math inline">Y=8</span></strong> · Use <span class="math inline">(C_1,C_2,C_3,C_4)=(12,15,4,-3)</span>.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Version check.</strong> The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=1">revised item</a> asks for the inputs as well as the maximum. Each term is bounded above by 4, and the displayed inputs attain both bounds. This proves optimality.</p>
+</div>
+</details>
+</section>
+<section id="q9" class="level2">
+<h2 class="anchored" data-anchor-id="q9">Question 9</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>In a process layout, similar equipment is grouped together. Different jobs may need different sequences of departments. A job can therefore arrive at the next department while several unrelated jobs are already waiting for the same machine.</p>
+<p>Those queues, transfers and setup delays add to the time a job spends in the system. Little’s law makes the inventory consequence explicit. For a stable operation,</p>
+<p><span class="math display">\text{average WIP}=\text{throughput}\times\text{average flow time}.</span></p>
+<p>At ten jobs per hour, an extra two hours of average waiting corresponds to twenty additional jobs in process if throughput stays fixed.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · Relatively high work-in-process inventory is the expected tendency.</p>
+</div>
+<p>Flexible routing helps accommodate variety. It does not by itself ensure low variable cost or high throughput. Release controls and scheduling can change the amount of inventory substantially.</p>
+</details>
+</section>
+<section id="q10" class="level2">
+<h2 class="anchored" data-anchor-id="q10">Question 10</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Work backward through the tree.</strong> Add cash flows along a path. At a chance node, weight each continuation by its conditional probability. Finally, weight the value of each branch by the probability of reaching it.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Branch</th>
+<th style="text-align: right;">Expected net amount given branch</th>
+<th style="text-align: right;">Contribution at A</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Upper</td>
+<td style="text-align: right;"><span class="math inline">5{,}000-1{,}000=4{,}000</span></td>
+<td style="text-align: right;"><span class="math inline">0.25(4{,}000)=1{,}000</span></td>
+</tr>
+<tr class="even">
+<td>Middle</td>
+<td style="text-align: right;"><span class="math inline">20{,}000-2{,}000=18{,}000</span></td>
+<td style="text-align: right;"><span class="math inline">0.30(18{,}000)=5{,}400</span></td>
+</tr>
+<tr class="odd">
+<td>Lower</td>
+<td style="text-align: right;"><span class="math inline">-10{,}000</span></td>
+<td style="text-align: right;"><span class="math inline">0.45(-10{,}000)=-4{,}500</span></td>
+</tr>
+</tbody>
+</table>
+<p>The middle continuation has expected value <span class="math inline">0.5(-5{,}000)+0.5(1{,}000)=-2{,}000</span>. The upper continuation is a certain loss once the upper branch is reached. Only that later cash flow carries a minus sign.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · The expected value is <span class="math inline">1{,}000+5{,}400-4{,}500=1{,}900</span> dollars.</p>
+</div>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>List the terminal outcomes.</strong> Multiply probabilities along each path and add the payments on that path. The two possible middle paths each have probability <span class="math inline">0.30(0.50)=0.15</span>.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: right;">Net amount in dollars</th>
+<th style="text-align: right;">Path probability</th>
+<th style="text-align: right;">Weighted amount</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: right;">4,000</td>
+<td style="text-align: right;">0.25</td>
+<td style="text-align: right;">1,000</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">15,000</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">2,250</td>
+</tr>
+<tr class="odd">
+<td style="text-align: right;">21,000</td>
+<td style="text-align: right;">0.15</td>
+<td style="text-align: right;">3,150</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">−10,000</td>
+<td style="text-align: right;">0.45</td>
+<td style="text-align: right;">−4,500</td>
+</tr>
+</tbody>
+</table>
+<p>The path probabilities sum to 1. Adding the final column gives the expectation directly.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · $1,900. None of the individual paths has to pay exactly this amount.</p>
+</div>
+</details>
+</section>
+<section id="q11" class="level2">
+<h2 class="anchored" data-anchor-id="q11">Question 11</h2>
+<details>
+<summary>
+2023 correction · Show solution
+</summary>
+<p>The three-point PERT estimate gives the most likely duration four times the weight of either endpoint. Let <span class="math inline">a</span>, <span class="math inline">m</span> and <span class="math inline">b</span> denote the optimistic, most likely and pessimistic estimates.</p>
+<p><span class="math display">\widehat{t}=\frac{a+4m+b}{6}.</span></p>
+<p>For example, activity C has estimated duration <span class="math inline">(2+4\cdot3+5)/6=19/6</span> days. Keep the fractions until the path totals are known.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Activity</th>
+<th style="text-align: right;">Estimated duration in days</th>
+<th style="text-align: right;">Earliest finish in days</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>B</td>
+<td style="text-align: right;"><span class="math inline">3</span></td>
+<td style="text-align: right;"><span class="math inline">3</span></td>
+</tr>
+<tr class="even">
+<td>C</td>
+<td style="text-align: right;"><span class="math inline">19/6</span></td>
+<td style="text-align: right;"><span class="math inline">19/6</span></td>
+</tr>
+<tr class="odd">
+<td>D</td>
+<td style="text-align: right;"><span class="math inline">13/6</span></td>
+<td style="text-align: right;"><span class="math inline">3+13/6=31/6</span></td>
+</tr>
+<tr class="even">
+<td>E</td>
+<td style="text-align: right;"><span class="math inline">4</span></td>
+<td style="text-align: right;"><span class="math inline">3+4=7</span></td>
+</tr>
+</tbody>
+</table>
+<p>Both D and E can start when B finishes. C proceeds independently. A project that requires all three terminal activities must wait for the last one.</p>
+<p><span class="math display">\max\left\{\frac{19}{6},\frac{31}{6},7\right\}=7.</span></p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · The estimated duration is 7 days along B → E.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Errata.</strong> The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6">corrected NCEES solution</a> identifies B → E as the critical path. Adding all four durations would incorrectly serialize work that can proceed in parallel.</p>
+</div>
+</details>
+<details>
+<summary>
+Extension · Estimating deadline probability
+</summary>
+<p>The exam calculation uses estimated durations. To see what uncertainty adds, consider a separate planning question. How likely is the project to finish within ten days?</p>
+<p>Under the usual PERT approximation, an activity’s standard deviation is <span class="math inline">(b-a)/6</span>. Along B → E these estimates are <span class="math inline">2/3</span> and <span class="math inline">1/3</span> day. If the durations are independent, <strong>add the variances</strong> and take the square root.</p>
+<p><span class="math display">
+\begin{aligned}
+\operatorname{Var}(T_B+T_E)&amp;\approx(2/3)^2+(1/3)^2=5/9,\\
+\sigma_{B+E}&amp;\approx\sqrt5/3=0.7454\ \text{day}.
+\end{aligned}
+</span></p>
+<p>A normal approximation for that path gives <span class="math inline">z=(10-7)/(\sqrt5/3)\approx4.02</span> and <span class="math inline">\Phi(z)\approx0.99997</span>.</p>
+<div class="wd-result">
+<p><strong>Interpretation</strong> · About 99.997% for the selected path under the normal approximation. This is an illustrative model calculation, not a precise project forecast.</p>
+</div>
+<p>There are two useful checks.</p>
+<ul>
+<li><strong>Bounds.</strong> If the upper estimates are hard maxima, B and E together cannot exceed ten days. Neither of the other paths can exceed ten days either. Under those bounds the probability is exactly 1. The normal approximation assigns a tiny probability to impossible durations.</li>
+<li><strong>Path changes.</strong> With random durations, a different path may finish last. In general, the expected maximum of path times can exceed the maximum of their expectations. Seven days is the conventional PERT estimate.</li>
+</ul>
+<p>If activities share delays, add <span class="math inline">2\operatorname{Cov}(T_B,T_E)</span> to the variance sum. Adding their standard deviations directly corresponds to perfect positive correlation.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q12" class="level2">
+<h2 class="anchored" data-anchor-id="q12">Question 12</h2>
+<details>
+<summary>
+Diagram identification guide
+</summary>
+<p>Start with the meaning of a line or arrow. Several project tools use boxes connected by lines, but the relationship between boxes can be quite different.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>What the figure emphasizes</th>
+<th>Tool to consider</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Horizontal bars against calendar dates or elapsed time</td>
+<td>Gantt chart</td>
+</tr>
+<tr class="even">
+<td>A project divided into progressively smaller pieces of scope</td>
+<td>Work breakdown structure (WBS)</td>
+</tr>
+<tr class="odd">
+<td>Activities in boxes, with arrows showing prerequisites</td>
+<td>Activity-on-node (AON) network</td>
+</tr>
+<tr class="even">
+<td>Durations, float or a highlighted sequence that controls completion</td>
+<td>Critical path method (CPM) applied to a schedule network</td>
+</tr>
+<tr class="odd">
+<td>Process steps and decisions, often with a diamond for a branch</td>
+<td>Flowchart</td>
+</tr>
+<tr class="even">
+<td>Actions, guarded transitions, forks and joins in a behavioral model</td>
+<td>UML activity diagram</td>
+</tr>
+</tbody>
+</table>
+<p><strong>An example using the same project three ways.</strong> Suppose we are preparing a small exhibit. We spend two days drafting the text. Editing then takes one day while layout takes two days. Both must finish before release.</p>
+<svg viewbox="0 0 590 414" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three exhibit plans. A work breakdown groups scope, a network shows editing and layout after drafting, and a Gantt chart shows their overlap on day three." style="background:#f5f8fb;border-radius:8px;font:16px system-ui;fill:#183450">
+<defs><marker id="se-tip" markerwidth="7" markerheight="7" refx="6" refy="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#355976"></path></marker></defs>
+<g font-weight="bold"><text x="18" y="25">Scope · What belongs to the project?</text><text x="18" y="157">Dependencies · What must finish first?</text><text x="18" y="289">Schedule · When does each activity run?</text></g>
+<g stroke="#355976" stroke-width="1.8" fill="none"><path d="M295 65V78H105V89M295 78V89M295 78H485V89"></path>
+<g marker-end="url(#se-tip)"><path d="M150 215H192V190H225"></path><path d="M150 215H192V240H225"></path><path d="M365 190H404V215H449"></path><path d="M365 240H404V215H449"></path></g></g>
+<g fill="#deecef" stroke="#8eb3bf"><rect x="215" y="35" width="160" height="30" rx="5"></rect><rect x="20" y="89" width="170" height="30" rx="5"></rect><rect x="210" y="89" width="170" height="30" rx="5"></rect><rect x="400" y="89" width="170" height="30" rx="5"></rect><rect x="20" y="200" width="130" height="30" rx="5"></rect><rect x="226" y="175" width="138" height="30" rx="5"></rect><rect x="226" y="225" width="138" height="30" rx="5"></rect><rect x="450" y="200" width="120" height="30" rx="5"></rect></g>
+<g text-anchor="middle"><text x="295" y="56">Exhibit</text><text x="105" y="110">Draft text</text><text x="295" y="110">Editorial review</text><text x="485" y="110">Page layout</text>
+<text x="85" y="221">Draft</text><text x="295" y="196">Edit</text><text x="295" y="246">Lay out</text><text x="510" y="221">Release</text>
+<text x="185" y="317">Day 1</text><text x="295" y="317">Day 2</text><text x="405" y="317">Day 3</text><text x="515" y="317">Day 4</text></g>
+<path stroke="#a8bdcd" d="M130 323V405M240 323V405M350 323V405M460 323V405M570 323V405"></path>
+<text x="20" y="343">Draft</text><text x="20" y="370">Edit</text><text x="20" y="397">Lay out</text>
+<path stroke="#205c9e" stroke-width="16" d="M130 337H350M350 391H570"></path><path stroke="#126b67" stroke-width="16" d="M350 364H460"></path>
+</svg>
+<p>The top view groups the work. The middle view explains why editing and layout must wait for the draft. The bottom view shows that editing can slip by one day without changing the release date. Drafting and layout form the critical path.</p>
+<div class="wd-result">
+<p><strong>Matching rule</strong> · Look for decomposition, precedence or elapsed time before relying on the shapes. The exam figures were unavailable, so the illustration is an independent example and the exact matching order remains unverified.</p>
+</div>
+<div class="wd-note">
+<p><strong>Overlapping labels.</strong> AON describes the network notation. CPM is an analysis we can perform on that network. The same diagram may legitimately show both. Use duration or float annotations and the available labels to decide how specific the match should be.</p>
+</div>
+</details>
+</section>
+<section id="q13" class="level2">
+<h2 class="anchored" data-anchor-id="q13">Question 13</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>At concept definition, there may still be several plausible ways to meet the need. The team has limited evidence about performance, interfaces, cost and schedule. Even a small change in the assumed need can eliminate an entire design direction.</p>
+<p>As requirements are refined, prototypes tested and interfaces verified, some of that uncertainty can be retired. This is the basis for choosing the earliest phase in the conventional project life-cycle model.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Concept definition.</p>
+</div>
+<div class="wd-note">
+<p><strong>Risk and cost of change.</strong> The greatest uncertainty and the most expensive correction can occur at different times. A change to a sketch may take minutes, while the same change after tooling and installation may require extensive rework. Individual risks can still emerge late.</p>
+</div>
+</details>
+</section>
+<section id="q14" class="level2">
+<h2 class="anchored" data-anchor-id="q14">Question 14</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Value engineering asks what function must be delivered and what it costs to provide that function over the life of the product or process. A useful shorthand is</p>
+<p><span class="math display">\text{Value}=\frac{\text{required function delivered}}{\text{life-cycle cost}}.</span></p>
+<p>Suppose a fixture locates a part without requiring the operator to hold and reposition it repeatedly. The revised method preserves the required alignment, removes handling steps and can reduce awkward reaches. That is a plausible improvement in both job design and safety.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Simplifying how a required function is performed can improve the work itself.</p>
+</div>
+<p>A proposal that saves money by sacrificing required performance fails the functional test. Added complexity and longer development are possible costs of a change. Eliminating every emission would require a separate environmental objective and evidence that the design meets it.</p>
+</details>
+</section>
+<section id="q15" class="level2">
+<h2 class="anchored" data-anchor-id="q15">Question 15</h2>
+<details>
+<summary>
+2023 revision · Show solution
+</summary>
+<p>Read the likelihood and impact axes independently. The marked cell in the <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=2">revised risk matrix</a> gives probability 0.30 and a high cost impact of $50,000.</p>
+<p>If the event does not occur, its incremental cost is zero. Let <span class="math inline">L</span> be the additional cost due to this risk. Its expected monetary value is</p>
+<p><span class="math display">
+E[L]=0.30(50{,}000)+0.70(0)=15{,}000.
+</span></p>
+<div class="wd-result">
+<p><strong>Cost contingency</strong> · $15,000 using the expected-value convention.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Version check.</strong> The 2023 correction revises the item. Use the amount calculated from the revised matrix even if the choices in an earlier printing do not include it.</p>
+</div>
+<p>If the event would delay the critical path by the full six weeks, the same calculation gives an expected delay of <span class="math inline">0.30(6)=1.8</span> weeks. This is a mean over possible outcomes. In this two-outcome model a two-week buffer covers only the 70% of cases in which the event never happens. A reserve chosen for a specified confidence level answers a different question.</p>
+<p>Compare <a href="#q10">Question 10</a>, where each path contributes its net amount weighted by its probability.</p>
+</details>
+</section>
+<section id="q16" class="level2">
+<h2 class="anchored" data-anchor-id="q16">Question 16</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Look for activities that require both a technical plan and a plan for managing the work. Consider a project to replace a sensor while keeping an existing controller.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Shared activity</th>
+<th>Systems engineering contribution</th>
+<th>Project management contribution</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Project planning</td>
+<td>Sequence interface design, integration and verification</td>
+<td>Coordinate resources, dates and dependencies</td>
+</tr>
+<tr class="even">
+<td>Risk management</td>
+<td>Identify incompatible signals and test a proposed remedy</td>
+<td>Assign ownership, budget the response and track progress</td>
+</tr>
+<tr class="odd">
+<td>Task definition</td>
+<td>Specify the work and evidence needed to demonstrate compatibility</td>
+<td>Define assignments, estimates and completion criteria</td>
+</tr>
+</tbody>
+</table>
+<p>The same interface test can appear in an engineering verification plan and in a project schedule. The engineer specifies what the test must demonstrate. The project manager makes sure the people, equipment and time are available.</p>
+<div class="wd-result">
+<p><strong>Answers C, D and G</strong> · Project planning, risk management and task definition.</p>
+</div>
+<p>Customer contact can involve both groups too. The intended distinction is between formal shared management activities and broader interactions. Architecture and technical integration are primarily engineering responsibilities even when project management coordinates their delivery.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

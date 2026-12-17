@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.20">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Christopher Burger">
+
+<title>Facilities Engineering and Planning – PE Industrial and Systems Solutions Manual</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-a14d652b86e00f03abd5043129e363d4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script><script src="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js"></script>
+  <script>document.addEventListener("DOMContentLoaded", function () {
+ var mathElements = document.getElementsByClassName("math");
+ var macros = [];
+ for (var i = 0; i < mathElements.length; i++) {
+  var texText = mathElements[i].firstChild;
+  if (mathElements[i].tagName == "SPAN") {
+   katex.render(texText.data, mathElements[i], {
+    displayMode: mathElements[i].classList.contains('display'),
+    throwOnError: false,
+    macros: macros,
+    fleqn: false
+   });
+}}});
+  </script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.css">
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="manual.css">
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./systems-engineering.html">Solutions</a></li><li class="breadcrumb-item"><a href="./facilities-engineering.html">Facilities Engineering and Planning (17–34)</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">PE Industrial and Systems Solutions Manual</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Question index</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#using" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Using the manual</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#versions" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Corrections and versions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html#preparation" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Exam preparation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Solutions</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./systems-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Systems Engineering (1–16)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./facilities-engineering.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Facilities Engineering and Planning (17–34)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./operations-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Operations Engineering (35–51)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./work-design.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Work Design (52–68)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./quality-engineering.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quality Engineering (69-85)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Questions</h2>
+   
+  <ul class="collapse">
+  <li><a href="#q17" id="toc-q17" class="nav-link active" data-scroll-target="#q17">Question 17</a></li>
+  <li><a href="#q18" id="toc-q18" class="nav-link" data-scroll-target="#q18">Question 18</a></li>
+  <li><a href="#q19" id="toc-q19" class="nav-link" data-scroll-target="#q19">Question 19</a></li>
+  <li><a href="#q20" id="toc-q20" class="nav-link" data-scroll-target="#q20">Question 20</a></li>
+  <li><a href="#q21" id="toc-q21" class="nav-link" data-scroll-target="#q21">Question 21</a></li>
+  <li><a href="#q22" id="toc-q22" class="nav-link" data-scroll-target="#q22">Question 22</a></li>
+  <li><a href="#q23" id="toc-q23" class="nav-link" data-scroll-target="#q23">Question 23</a></li>
+  <li><a href="#q24" id="toc-q24" class="nav-link" data-scroll-target="#q24">Question 24</a></li>
+  <li><a href="#q25" id="toc-q25" class="nav-link" data-scroll-target="#q25">Question 25</a></li>
+  <li><a href="#q26" id="toc-q26" class="nav-link" data-scroll-target="#q26">Question 26</a></li>
+  <li><a href="#q27" id="toc-q27" class="nav-link" data-scroll-target="#q27">Question 27</a></li>
+  <li><a href="#q28" id="toc-q28" class="nav-link" data-scroll-target="#q28">Question 28</a></li>
+  <li><a href="#q29" id="toc-q29" class="nav-link" data-scroll-target="#q29">Question 29</a></li>
+  <li><a href="#q30" id="toc-q30" class="nav-link" data-scroll-target="#q30">Question 30</a></li>
+  <li><a href="#q31" id="toc-q31" class="nav-link" data-scroll-target="#q31">Question 31</a></li>
+  <li><a href="#q32" id="toc-q32" class="nav-link" data-scroll-target="#q32">Question 32</a></li>
+  <li><a href="#q33" id="toc-q33" class="nav-link" data-scroll-target="#q33">Question 33</a></li>
+  <li><a href="#q34" id="toc-q34" class="nav-link" data-scroll-target="#q34">Question 34</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./systems-engineering.html">Solutions</a></li><li class="breadcrumb-item"><a href="./facilities-engineering.html">Facilities Engineering and Planning (17–34)</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Facilities Engineering and Planning</h1>
+<p class="subtitle lead">PE Industrial and Systems · Questions 17–34</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Christopher Burger </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+<p>Use the numbering in the 2020 NCEES practice exam. Try each problem before opening the explanation. Use your exam copy for the ratings in Question 19 and the layout in Question 23.</p>
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q17">17</a> <a href="#q18">18</a> <a href="#q19">19</a> <a href="#q20">20</a> <a href="#q21">21</a> <a href="#q22">22</a> <a href="#q23">23</a> <a href="#q24">24</a> <a href="#q25">25</a> <a href="#q26">26</a> <a href="#q27">27</a> <a href="#q28">28</a> <a href="#q29">29</a> <a href="#q30">30</a> <a href="#q31">31</a> <a href="#q32">32</a> <a href="#q33">33</a> <a href="#q34">34</a>
+</nav>
+<p>The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf">May 2023 errata</a> affect Questions 22 and 32. This independent guide omits the original questions.</p>
+<section id="q17" class="level2">
+<h2 class="anchored" data-anchor-id="q17">Question 17</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Taylor’s tool-life relation is <span class="math inline">VT^n=C</span>. When the tool, work material and other cutting conditions stay the same, the two operating points share the same <span class="math inline">C</span> and <span class="math inline">n</span>. This lets us eliminate the unknown starting speed and life.</p>
+<p><span class="math display">
+\begin{aligned}
+V_1T_1^n&amp;=V_2T_2^n,\\
+\frac{V_2}{V_1}&amp;=\left(\frac{T_1}{T_2}\right)^n
+=\frac{1}{1.5^{0.4}}\approx0.85028.
+\end{aligned}
+</span></p>
+<p>The new speed is about 85% of the old speed. Subtract the ratio from 1 to find the reduction.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Reduce cutting speed by approximately 15%.</p>
+</div>
+<p>The numerical value of <span class="math inline">C</span> cancels. We would need it to recover an absolute speed from a specified tool life. See <a href="https://web.mit.edu/2.810/www/files/lectures/lec5-machining-2019.pdf#page=41">MIT’s machining notes</a>.</p>
+</details>
+</section>
+<section id="q18" class="level2">
+<h2 class="anchored" data-anchor-id="q18">Question 18</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p><strong>Find the machine time per casting.</strong> Allow for approach and exit on each pass. The travel is <span class="math inline">60+5+5=70</span> cm, or 700 mm. Converting the distance first lets us use the feed rates directly.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Operation</th>
+<th style="text-align: right;">Minutes per part</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Load and unload</td>
+<td style="text-align: right;"><span class="math inline">(16+8)/60=0.4</span></td>
+</tr>
+<tr class="even">
+<td>Two roughing passes</td>
+<td style="text-align: right;"><span class="math inline">2(700/250)=5.6</span></td>
+</tr>
+<tr class="odd">
+<td>Finishing pass</td>
+<td style="text-align: right;"><span class="math inline">700/175=4.0</span></td>
+</tr>
+<tr class="even">
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>10.0</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Find capacity per machine.</strong> The annual operating time in hours is</p>
+<p><span class="math display">7.5(2)(5)(48)=3{,}600.</span></p>
+<p>Each machine can therefore produce <span class="math inline">3{,}600(60)/10=21{,}600</span> parts per year. Nine would produce only 194,400. We need</p>
+<p><span class="math display">\left\lceil\frac{200{,}000}{21{,}600}\right\rceil
+=\lceil9.2593\rceil=10.</span></p>
+<p><strong>Staff the shifts.</strong> One operator can tend two machines without extending the cycle. Ten machines need five operators on duty. Two separately staffed shifts require ten operator assignments.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Ten machining centers and ten operators across the two shifts.</p>
+</div>
+<div class="wd-note">
+<p><strong>Capacity check.</strong> The same machines serve both shifts. The two shifts have already been counted in the operating hours, so multiplying the equipment count by two would double-count that time.</p>
+</div>
+</details>
+</section>
+<section id="q19" class="level2">
+<h2 class="anchored" data-anchor-id="q19">Question 19</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Assume higher ratings are preferable on every factor, including those related to cost. The ratings already express desirability. The four weights sum to 1, so each weighted score is on the same scale as the original ratings.</p>
+<p>Multiply each rating by its weight and add across the row. The entries below are <strong>weighted contributions</strong> in the order of the columns in the practice exam.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Site</th>
+<th style="text-align: right;">Labor</th>
+<th style="text-align: right;">Utilities</th>
+<th style="text-align: right;">Transport</th>
+<th style="text-align: right;">Tax</th>
+<th style="text-align: right;">Score</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">2.80</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">1.00</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">6.20</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">3.20</td>
+<td style="text-align: right;">0.90</td>
+<td style="text-align: right;">1.50</td>
+<td style="text-align: right;">1.80</td>
+<td style="text-align: right;">7.40</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td style="text-align: right;">2.40</td>
+<td style="text-align: right;">1.20</td>
+<td style="text-align: right;">1.75</td>
+<td style="text-align: right;">1.40</td>
+<td style="text-align: right;">6.75</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td style="text-align: right;">3.60</td>
+<td style="text-align: right;">0.75</td>
+<td style="text-align: right;">1.75</td>
+<td style="text-align: right;">1.60</td>
+<td style="text-align: right;">7.70</td>
+</tr>
+</tbody>
+</table>
+<div class="wd-result">
+<p><strong>Answer D with the transcribed ratings</strong> · Location 4 leads Location 2 by 0.30 point.</p>
+</div>
+<div class="wd-note">
+<p><strong>Check your printing.</strong> The earlier PDF solution used different ratings for Location 2. If the last two ratings in that row are 9 and 8, its score is <span class="math inline">3.20+0.90+2.25+1.60=7.95</span>, making <strong>B</strong> the answer. The table above uses 6 and 9, as recorded in the preparation notes. Check those two cells in your exam before selecting a letter.</p>
+</div>
+</details>
+</section>
+<section id="q20" class="level2">
+<h2 class="anchored" data-anchor-id="q20">Question 20</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Resolve the move into perpendicular components. The horizontal separation is <span class="math inline">|12-5|=7</span> and the vertical separation is <span class="math inline">|3-16|=13</span>.</p>
+<ul>
+<li>A rectilinear path covers both distances separately, giving <span class="math inline">7+13=20</span>.</li>
+<li>The direct path is the hypotenuse, <span class="math inline">\sqrt{7^2+13^2}=\sqrt{218}\approx14.765</span>.</li>
+</ul>
+<p>The question measures the saving relative to the longer route. Use the original distance as the denominator.</p>
+<p><span class="math display">\frac{20-\sqrt{218}}{20}\times100\%\approx26.18\%.</span></p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · The direct route is approximately 26.2% shorter.</p>
+</div>
+<p>Dividing the same saving by <span class="math inline">\sqrt{218}</span> would tell us how much longer the rectilinear route is relative to the direct one. Percentage comparisons depend on which distance we take as the baseline.</p>
+</details>
+</section>
+<section id="q21" class="level2">
+<h2 class="anchored" data-anchor-id="q21">Question 21</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>A packing argument has two parts. First show that five cannot fit. Then show that four actually can.</p>
+<p>The area of one footprint is <span class="math inline">18(24)=432</span> square inches. The pallet provides <span class="math inline">42^2=1{,}764</span> square inches, so the number of packages cannot exceed</p>
+<p><span class="math display">\left\lfloor\frac{1{,}764}{432}\right\rfloor=4.</span></p>
+<p>Aligning every package the same way wastes a long strip of space. Instead, rotate each successive package a quarter turn around the center. Each side of the pallet then contains one long edge and one short edge, <span class="math inline">24+18=42</span> inches.</p>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four packages in a pinwheel fill the pallet except for a six-inch square at the center." viewbox="0 0 360 360" width="100%" style="max-width:380px;display:block;margin:1rem auto;background:#f7fafc;border-radius:8px;font:600 17px system-ui">
+<rect x="12.0" y="12.0" width="192.0" height="144.0" fill="#1d527c" stroke="white" stroke-width="2"></rect>
+<text x="108.0" y="90.0" text-anchor="middle" fill="white">24 × 18</text>
+<rect x="204.0" y="12.0" width="144.0" height="192.0" fill="#14695f" stroke="white" stroke-width="2"></rect>
+<text x="276.0" y="114.0" text-anchor="middle" fill="white">18 × 24</text>
+<rect x="156.0" y="204.0" width="192.0" height="144.0" fill="#584876" stroke="white" stroke-width="2"></rect>
+<text x="252.0" y="282.0" text-anchor="middle" fill="white">24 × 18</text>
+<rect x="12.0" y="156.0" width="144.0" height="192.0" fill="#8b481f" stroke="white" stroke-width="2"></rect>
+<text x="84.0" y="258.0" text-anchor="middle" fill="white">18 × 24</text>
+<path d="M12 60.0H348 M60.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 108.0H348 M108.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 156.0H348 M156.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 204.0H348 M204.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 252.0H348 M252.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 300.0H348 M300.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+</svg>
+<p><em>One feasible layer, viewed from above.</em> The central opening measures <span class="math inline">6\times6</span> inches. Its 36 square inches agree with <span class="math inline">1{,}764-4(432)</span>.</p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · Four fit, and the area bound rules out a fifth.</p>
+</div>
+<p>See <a href="#q33">Question 33</a> for another example where a drawing establishes feasibility.</p>
+</details>
+</section>
+<section id="q22" class="level2">
+<h2 class="anchored" data-anchor-id="q22">Question 22</h2>
+<details>
+<summary>
+2023 correction · Show solution
+</summary>
+<p>The unit to track is the <strong>machine-hour</strong>. One clock hour with nine machines scheduled represents nine machine-hours. Over the production year, each machine is scheduled for <span class="math inline">49(7)(24)=8{,}232</span> hours.</p>
+<p><span class="math display">H_{\mathrm{scheduled}}=9(8{,}232)=74{,}088.</span></p>
+<p>Apply the retained fractions for staffing and maintenance successively.</p>
+<p><span class="math display">
+\begin{aligned}
+H_{\mathrm{staffed}} &amp;=74{,}088(0.95)=70{,}383.6,\\
+H_{\mathrm{available}} &amp;=70{,}383.6(0.92)\\
+&amp;=64{,}752.912.
+\end{aligned}
+</span></p>
+<div class="wd-result">
+<p><strong>Answer B</strong> · Approximately 64,753 machine-hours per year.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Errata.</strong> The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6">corrected solution on page 6</a> applies proportional losses in succession. The order of multiplication makes no difference if intermediate values are left unrounded.</p>
+</div>
+<p>Adding the two loss percentages would give <span class="math inline">74{,}088(0.87)\approx64{,}456</span>. That calculation assumes disjoint losses measured against the same scheduled hours. In <a href="#q30">Question 30</a> the exercise supplies separate time totals instead.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q23" class="level2">
+<h2 class="anchored" data-anchor-id="q23">Question 23</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Count distinct pairs.</strong> Treat two departments as adjacent when they share a boundary segment. Count a pair once, regardless of which department we start from. A convenient way to avoid duplication is to record only neighbors later in the alphabet.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Department</th>
+<th>Neighbors still to count</th>
+<th style="text-align: right;">Count</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td>B, C, E</td>
+<td style="text-align: right;">3</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td>D, E</td>
+<td style="text-align: right;">2</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td>E</td>
+<td style="text-align: right;">1</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td>E</td>
+<td style="text-align: right;">1</td>
+</tr>
+</tbody>
+</table>
+<p>Five departments have <span class="math inline">\binom{5}{2}=10</span> possible unordered pairs. Seven share a boundary. With equal positive flow between distinct departments and no self-flow, each pair has the same weight.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · The normalized score is <span class="math inline">7/10=0.70</span>.</p>
+</div>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Use the directed flow formula.</strong> Count the neighbors of each department in the exam layout. The counts for A through E are <span class="math inline">3,3,2,2,4</span>. Their sum is 14 because each shared edge is counted in both directions.</p>
+<p>If the common flow per ordered pair is <span class="math inline">k</span>, the numerator includes <span class="math inline">14k</span>. Each of five departments can send flow to four others, so the denominator is <span class="math inline">20k</span>.</p>
+<p><span class="math display">z=\frac{\sum_{i\ne j}f_{ij}x_{ij}}{\sum_{i\ne j}f_{ij}}
+=\frac{14k}{20k}=0.70.</span></p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Both counting conventions agree when used consistently.</p>
+</div>
+<p>With unequal flows we must retain the weights. A heavily traveled pair can contribute more to the score than several lightly traveled pairs combined.</p>
+</details>
+</section>
+<section id="q24" class="level2">
+<h2 class="anchored" data-anchor-id="q24">Question 24</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Let <span class="math inline">F</span> be fixed cost over the planning period and <span class="math inline">v</span> the variable cost per unit. Producing <span class="math inline">q</span> units adds <span class="math inline">vq</span> to the cost already committed.</p>
+<p><span class="math display">TC(q)=F+vq.</span></p>
+<p>Check the units. Multiplying dollars per unit by units gives dollars, which we can add to <span class="math inline">F</span>. Setting <span class="math inline">q=0</span> leaves the fixed cost, as expected under the linear model.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Add the total variable expense to the fixed expense.</p>
+</div>
+<p>For <span class="math inline">q&gt;0</span>, dividing the entire expression by <span class="math inline">q</span> gives average cost <span class="math inline">F/q+v</span>. This explains why average cost can fall as production rises even when the variable cost per unit is unchanged.</p>
+</details>
+</section>
+<section id="q25" class="level2">
+<h2 class="anchored" data-anchor-id="q25">Question 25</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>In systematic layout planning, first record <strong>how desirable it is for each pair of activities to be close</strong>. For example, a tool room might need to be near machining even when the material flow records omit tool pickups.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Planning aid</th>
+<th>Information it conveys</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Activity relationship chart</td>
+<td>Desired closeness of each pair, often with reasons</td>
+</tr>
+<tr class="even">
+<td>Space relationship diagram</td>
+<td>How activities and their space requirements might fit together</td>
+</tr>
+<tr class="odd">
+<td>Flow diagram</td>
+<td>Routes taken by people or materials</td>
+</tr>
+<tr class="even">
+<td>From-to chart</td>
+<td>Amount moving from each origin to each destination</td>
+</tr>
+</tbody>
+</table>
+<p>The usual closeness scale runs from A for essential proximity through E, I, O and U for progressively less important proximity. X marks an undesirable pairing. This can capture noise, contamination or communication concerns that a movement count misses.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Activity relationship chart. The A used for the strongest closeness rating is a separate convention from the answer letter.</p>
+</div>
+<p>See <a href="https://richardmuther.com/wp-content/uploads/2021/06/SLP-On-line-Training-14-How-to-Diagram-Activity-Relationships.pdf">Richard Muther &amp; Associates on activity relationships</a>.</p>
+</details>
+</section>
+<section id="q26" class="level2">
+<h2 class="anchored" data-anchor-id="q26">Question 26</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Imagine changing the destination of a load while leaving the equipment installed. How much freedom do we have?</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Equipment</th>
+<th>Classification</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Belt conveyor</td>
+<td>Point-to-point</td>
+<td>Its installed path fixes the route between transfer points.</td>
+</tr>
+<tr class="even">
+<td>Overhead traveling crane</td>
+<td>Limited area</td>
+<td>The bridge and trolley can reach positions within the runway’s coverage.</td>
+</tr>
+<tr class="odd">
+<td>Forklift truck</td>
+<td>Wide area</td>
+<td>It can travel among accessible destinations throughout the facility.</td>
+</tr>
+</tbody>
+</table>
+<div class="wd-result">
+<p><strong>Matching rule</strong> · A fixed route suggests point-to-point service. A bounded operating envelope suggests limited-area service. A mobile vehicle can provide wide-area service.</p>
+</div>
+<p>“Wide area” still depends on aisle clearance, floor conditions and access. The classification compares flexibility of movement.</p>
+</details>
+</section>
+<section id="q27" class="level2">
+<h2 class="anchored" data-anchor-id="q27">Question 27</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Work backward from good assemblies.</strong> A yield of 0.91 means that <span class="math inline">B</span> assembly starts produce <span class="math inline">0.91B</span> good assemblies in the planning model. Therefore,</p>
+<p><span class="math display">B=\frac{5{,}000}{0.91}\approx5{,}494.505.</span></p>
+<p>All assembly starts consume components, including the starts that later fail. The two upstream processes must supply <span class="math inline">2B</span> and <span class="math inline">3B</span> usable components. Divide by the respective yields to find raw input.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Source</th>
+<th style="text-align: right;">Raw input before rounding</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td style="text-align: right;"><span class="math inline">2B/0.93\approx11{,}816.14</span></td>
+</tr>
+<tr class="even">
+<td>C</td>
+<td style="text-align: right;"><span class="math inline">3B/0.97\approx16{,}993.32</span></td>
+</tr>
+</tbody>
+</table>
+<div class="wd-result">
+<p><strong>Answer D</strong> · The combined requirement is approximately 28,809.46 raw units, nearest to 28,809.</p>
+</div>
+<div class="wd-note">
+<p><strong>Rounding.</strong> Keep the intermediate estimates unrounded for this comparison. If a production plan requires whole counts at every stage, rounding up gives 5,495 starts and then 11,818 and 16,995 inputs. That is a different planning convention. Random scrap also means these counts cannot guarantee the final yield.</p>
+</div>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Compute the expected input per good assembly.</strong> One assembly attempt consumes two acceptable A parts and three acceptable C parts. Replacing upstream losses takes an average of <span class="math inline">2/0.93+3/0.97</span> raw inputs per attempt.</p>
+<p>Allow for the assembly loss by dividing the entire sum by the assembly yield.</p>
+<p><span class="math display">
+r=\frac{2/0.93+3/0.97}{0.91}\approx5.761891.
+</span></p>
+<p>Multiply by 5,000, retaining the unrounded value of <span class="math inline">r</span>.</p>
+<div class="wd-result">
+<p><strong>Answer D</strong> · Approximately 28,809 units in total.</p>
+</div>
+<p>As a quick check, even with perfect yields we would need 25,000 components. Every scrap allowance should increase that requirement.</p>
+</details>
+</section>
+<section id="q28" class="level2">
+<h2 class="anchored" data-anchor-id="q28">Question 28</h2>
+<details>
+<summary>
+Approach 1
+</summary>
+<p><strong>Discount the receipts.</strong> A dollar received at the end of year <span class="math inline">t</span> has present value <span class="math inline">(1.12)^{-t}</span> dollars at the specified discount rate. The initial investment is already in present dollars.</p>
+<p><span class="math display">NPV=-I+\sum_{t=1}^{4}\frac{R}{(1.12)^t}.</span></p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Cash flow in present dollars</th>
+<th style="text-align: right;">Project A</th>
+<th style="text-align: right;">Project B</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Initial investment</td>
+<td style="text-align: right;">−30,000.00</td>
+<td style="text-align: right;">−52,000.00</td>
+</tr>
+<tr class="even">
+<td>Year 1</td>
+<td style="text-align: right;">10,714.29</td>
+<td style="text-align: right;">14,285.71</td>
+</tr>
+<tr class="odd">
+<td>Year 2</td>
+<td style="text-align: right;">9,566.33</td>
+<td style="text-align: right;">12,755.10</td>
+</tr>
+<tr class="even">
+<td>Year 3</td>
+<td style="text-align: right;">8,541.36</td>
+<td style="text-align: right;">11,388.48</td>
+</tr>
+<tr class="odd">
+<td>Year 4</td>
+<td style="text-align: right;">7,626.22</td>
+<td style="text-align: right;">10,168.29</td>
+</tr>
+<tr class="even">
+<td><strong>NPV</strong></td>
+<td style="text-align: right;"><strong>6,448.19</strong></td>
+<td style="text-align: right;"><strong>−3,402.41</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Totals use unrounded present values. Project A clears the required return and has the higher NPV. Its NPV also exceeds $6,000.</p>
+<div class="wd-result">
+<p><strong>Answers A and C</strong> · Select Project A.</p>
+</div>
+</details>
+<details>
+<summary>
+Approach 2
+</summary>
+<p><strong>Use a common annuity factor.</strong> Both projects have four equal year-end receipts, so discount a one-dollar annual payment stream once.</p>
+<p><span class="math display">F=\frac{1-(1.12)^{-4}}{0.12}\approx3.037349.</span></p>
+<p>Project A has present worth <span class="math inline">12{,}000F-30{,}000\approx6{,}448.19</span> dollars. Switching to B costs an additional $22,000 today but adds only <span class="math inline">4{,}000F\approx12{,}149.40</span> dollars of present receipts.</p>
+<p><span class="math display">NPV_B-NPV_A\approx-9{,}850.60.</span></p>
+<div class="wd-result">
+<p><strong>Answers A and C</strong> · The additional receipts from B fail to cover the incremental investment. Subtracting the difference from A’s NPV gives B’s NPV of approximately −$3,402.41.</p>
+</div>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+</section>
+<section id="q29" class="level2">
+<h2 class="anchored" data-anchor-id="q29">Question 29</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>A unit load is a group of items handled as one entity, or one item large enough to be handled on its own. Think about what travels with the goods when they move from one handling device to another.</p>
+<p>A box or tote contains the items. A pallet provides a common base so that several packages can be picked up together. These can all help form the load.</p>
+<p>A conveyor transports the load, a forklift lifts and moves it, and an automated storage and retrieval system puts it away or retrieves it. Each of the other groups includes such a handling device or system.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · The box, pallet and tote can all be used to form the load.</p>
+</div>
+<p>Compare <a href="#q26">Question 26</a>, which classifies the equipment used to move it.</p>
+</details>
+</section>
+<section id="q30" class="level2">
+<h2 class="anchored" data-anchor-id="q30">Question 30</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>First identify the level at which the comparison is made. Each station has parallel machines. The station rate is the sum of the individual effective rates.</p>
+<p>For machine <span class="math inline">i</span>, let <span class="math inline">H</span> be scheduled hours, <span class="math inline">b_i</span> blocked hours, <span class="math inline">d_i</span> downtime and <span class="math inline">r_i</span> the rate while processing. Assuming the two lost-time categories do not overlap,</p>
+<p><span class="math display">r_{i,\mathrm{eff}}=\frac{H-b_i-d_i}{H}r_i.</span></p>
+<p>For example, each machine at Y has <span class="math inline">144-4.2-19=120.8</span> productive hours. Each completes <span class="math inline">120.8(3)=362.4</span> jobs per week on average. Together they complete 724.8 jobs per scheduled week.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Station</th>
+<th style="text-align: right;">Productive hours per machine</th>
+<th style="text-align: right;">Combined jobs per week</th>
+<th style="text-align: right;">Jobs per scheduled hour</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>X</td>
+<td style="text-align: right;">129.2</td>
+<td style="text-align: right;"><span class="math inline">2(129.2)(3)=775.2</span></td>
+<td style="text-align: right;">5.3833</td>
+</tr>
+<tr class="even">
+<td>Y</td>
+<td style="text-align: right;">120.8</td>
+<td style="text-align: right;"><span class="math inline">2(120.8)(3)=724.8</span></td>
+<td style="text-align: right;">5.0333</td>
+</tr>
+<tr class="odd">
+<td>Z</td>
+<td style="text-align: right;">137.6</td>
+<td style="text-align: right;"><span class="math inline">3(137.6)(1.9)=784.32</span></td>
+<td style="text-align: right;">5.4467</td>
+</tr>
+</tbody>
+</table>
+<p>Divide each weekly total by the same 144 scheduled hours. Using productive hours again would undo the loss adjustment.</p>
+<div class="wd-result">
+<p><strong>Answer C</strong> · Station Y has the lowest effective rate, about 5.03 jobs per hour.</p>
+</div>
+<p>Each Z machine is relatively slow, but three operate in parallel. Ranking the individual machines would therefore identify the wrong station.</p>
+</details>
+</section>
+<section id="q31" class="level2">
+<h2 class="anchored" data-anchor-id="q31">Question 31</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>A single cycle takes <span class="math inline">60/40=1.5</span> minutes. A dual cycle takes <span class="math inline">60/25=2.4</span> minutes and handles one inbound pallet and one outbound pallet in succession. Performing those two moves separately would take 3 minutes. Pairing saves 0.6 minute whenever both requests are available.</p>
+<p>Assume we can pair requests freely within each hour. For <span class="math inline">I</span> inbound and <span class="math inline">O</span> outbound requests, use <span class="math inline">\min(I,O)</span> dual cycles and <span class="math inline">|I-O|</span> single cycles.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Hour</th>
+<th style="text-align: right;">Dual cycles</th>
+<th style="text-align: right;">Singles</th>
+<th style="text-align: right;">Busy minutes</th>
+<th style="text-align: right;">Utilization</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;"><span class="math inline">20(2.4)=48</span></td>
+<td style="text-align: right;">80%</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;"><span class="math inline">15(2.4)+15(1.5)=58.5</span></td>
+<td style="text-align: right;">97.5%</td>
+</tr>
+</tbody>
+</table>
+<div class="wd-result">
+<p><strong>Answer D</strong> · The peak occurs in hour 2, with utilization rounding to 98%.</p>
+</div>
+<p>Only 1.5 minutes remain in that hour. Averaging over both hours would conceal the peak. Arrival sequencing could reduce the opportunities to pair requests, so the calculation assumes an efficient schedule.</p>
+</details>
+</section>
+<section id="q32" class="level2">
+<h2 class="anchored" data-anchor-id="q32">Question 32</h2>
+<details>
+<summary>
+2023 correction · Show solution
+</summary>
+<p>Start by deciding whose costs enter the calculation and which stages of the equipment’s life are included. The corrected key emphasizes the cost of designing and building the equipment and the cost of disposing of it.</p>
+<div class="wd-result">
+<p><strong>Official answers A, B and C</strong> · Design, build and disposal costs.</p>
+</div>
+<div class="wd-rev">
+<p><strong>Check your printing.</strong> The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=2">May 2023 correction on page 2</a> changes option D to a product marketing expense. The <a href="https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6">answer key on page 6</a> gives A, B and C. If D in your copy refers to electricity, apply the revision first.</p>
+</div>
+</details>
+<details>
+<summary>
+Extended discussion · Choosing the cost boundary
+</summary>
+<p>Suppose a plant can either build a custom fixture or buy one from a supplier. For the custom alternative, estimate design and fabrication separately. For the purchased alternative, begin with the purchase price. Adding the supplier’s design and fabrication costs again would double-count costs already recovered through that price.</p>
+<p>A simple owner-side cost model, with all amounts converted to present value, is</p>
+<p><span class="math display">
+\begin{aligned}
+LCC={}&amp;C_{\mathrm{acquisition}}+C_{\mathrm{installation}}\\
+&amp;+PV(\mathrm{operation}+\mathrm{maintenance})\\
+&amp;+PV(\mathrm{disposal}-\mathrm{salvage}).
+\end{aligned}
+</span></p>
+<p>Energy and incremental operator labor can affect the comparison. For example, a machine with a higher purchase price may require fewer operator hours over its service life. Marketing the finished product and valuing the output address a broader business decision.</p>
+<div class="wd-note">
+<p><strong>Author’s note.</strong> The official choices fit a particular cost boundary. The wording leaves room for a purchaser to include acquisition and operating costs. Treat the key as the response to this item, rather than a complete list of costs for every equipment study.</p>
+</div>
+<p>See the <a href="https://www.energy.gov/sites/default/files/2024-12/femp-take-five-life-cycle-costs.pdf">U.S. Department of Energy’s example of life-cycle costing for acquisitions</a>. The present-value method in <a href="#q28">Question 28</a> applies to expenses as well as receipts.</p>
+</details>
+</section>
+<section id="q33" class="level2">
+<h2 class="anchored" data-anchor-id="q33">Question 33</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Count the cost of delivering <strong>one complete set</strong>. An inexpensive pallet can become the expensive choice if several pallets are needed for each set.</p>
+<p>The combined footprint is</p>
+<p><span class="math display">3(2)+3(1)+2(2)+2(1)=15\ \mathrm{ft}^2.</span></p>
+<p>With one layer per pallet, a pallet of area <span class="math inline">A</span> requires at least <span class="math inline">\lceil15/A\rceil</span> pallets for a set. Check this bound against the permitted stack depth and then against the geometry.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Candidate</th>
+<th style="text-align: right;">Minimum pallets by area</th>
+<th>Comparison for one set</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td style="text-align: right;">1</td>
+<td>$200 if the pieces fit</td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td style="text-align: right;">2</td>
+<td>Infeasible under the one-layer restriction</td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td style="text-align: right;">2</td>
+<td>At least $250</td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td style="text-align: right;">3</td>
+<td>At least $225</td>
+</tr>
+</tbody>
+</table>
+<p>A is the least expensive possible arrangement <strong>if</strong> we can pack it. Place W in the upper left and Y immediately below it. Rotate X so that it runs down the right edge. Put Z horizontally at the bottom right.</p>
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Boxes W, X, Y and Z cover fifteen of sixteen square feet on one pallet." viewbox="0 0 360 360" width="100%" style="max-width:380px;display:block;margin:1rem auto;background:#f7fafc;border-radius:8px;font:600 17px system-ui">
+<rect x="12.0" y="12.0" width="252.0" height="168.0" fill="#1d527c" stroke="white" stroke-width="2"></rect>
+<text x="138.0" y="102.0" text-anchor="middle" fill="white">W</text>
+<rect x="264.0" y="12.0" width="84.0" height="252.0" fill="#14695f" stroke="white" stroke-width="2"></rect>
+<text x="306.0" y="144.0" text-anchor="middle" fill="white">X</text>
+<rect x="12.0" y="180.0" width="168.0" height="168.0" fill="#584876" stroke="white" stroke-width="2"></rect>
+<text x="96.0" y="270.0" text-anchor="middle" fill="white">Y</text>
+<rect x="180.0" y="264.0" width="168.0" height="84.0" fill="#8b481f" stroke="white" stroke-width="2"></rect>
+<text x="264.0" y="312.0" text-anchor="middle" fill="white">Z</text>
+<path d="M12 96.0H348 M96.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 180.0H348 M180.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+<path d="M12 264.0H348 M264.0 12V348" stroke="white" stroke-opacity=".32" stroke-dasharray="3 4"></path>
+</svg>
+<p><em>Feasible arrangement for A.</em> Each small square represents one square foot. The unused square lies between Y and X, immediately above the left half of Z.</p>
+<div class="wd-result">
+<p><strong>Answer A</strong> · One 4 ft by 4 ft pallet carries the full set for $200.</p>
+</div>
+<p>This proves optimality without finding the best packings for C and D. Even their lower bounds cost more. The comparison assumes one complete set per unit load and charges each pallet in the stack at its listed price.</p>
+</details>
+</section>
+<section id="q34" class="level2">
+<h2 class="anchored" data-anchor-id="q34">Question 34</h2>
+<details>
+<summary>
+Show solution
+</summary>
+<p>Imagine walking through a plant and asking why the next machine is located where it is. Three different answers identify the layouts.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Layout</th>
+<th>Organizing principle</th>
+<th>Typical production mix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Process</td>
+<td>Similar operations share a department. Each job follows its own route.</td>
+<td>Low volume, high variety</td>
+</tr>
+<tr class="even">
+<td>Cellular</td>
+<td>A group of different machines serves a family of similar parts.</td>
+<td>Intermediate volume and variety</td>
+</tr>
+<tr class="odd">
+<td>Product</td>
+<td>Equipment follows a repeated sequence of operations.</td>
+<td>High volume, low variety</td>
+</tr>
+</tbody>
+</table>
+<p>A shop that groups all drills together has a process layout. Moving a drill, mill and inspection bench together to serve a family of brackets creates a cell. Dedicating stations to one repeating sequence of assembly steps produces a line.</p>
+<div class="wd-result">
+<p><strong>Matching rule</strong> · Match process to variety, cellular to part families and product to repetitive volume.</p>
+</div>
+<p>These are typical operating conditions. A plant can use several layouts at once, such as production cells feeding a final assembly line.</p>
+</details>
+<p><a href="#choose">Back to question numbers</a></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

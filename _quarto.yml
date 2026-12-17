@@ -19,8 +19,19 @@ website:
         href: index.qmd#preparation
       # - text: "PDF manual"
       #   href: PE_I_S_Guide.pdf
-      - text: "Work Design (52–68)"
-        href: work-design.qmd
+      - section: "Solutions"
+        contents:
+        - text: "Systems Engineering (1–16)"
+          href: systems-engineering.qmd
+        - text: "Facilities Engineering and Planning (17–34)"
+          href: facilities-engineering.qmd
+        - text: "Operations Engineering (35–51)"
+          href: operations-engineering.qmd
+        - text: "Work Design (52–68)"
+          href: work-design.qmd
+        - text: "Quality Engineering (69-85)"
+          href: quality-engineering.qmd
+        
 
 format:
   html:

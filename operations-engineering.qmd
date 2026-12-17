@@ -1,0 +1,599 @@
+---
+title: "Operations Engineering"
+subtitle: "PE Industrial and Systems · Questions 35–51"
+author: "Christopher Burger"
+toc: true
+toc-title: "Questions"
+toc-depth: 2
+number-sections: false
+search: false
+---
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+
+Use the numbering in the 2020 NCEES practice exam. Try each problem before opening the explanation. Keep the charts in your copy at hand for Questions 40 and 42.
+
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q35">35</a>
+<a href="#q36">36</a>
+<a href="#q37">37</a>
+<a href="#q38">38</a>
+<a href="#q39">39</a>
+<a href="#q40">40</a>
+<a href="#q41">41</a>
+<a href="#q42">42</a>
+<a href="#q43">43</a>
+<a href="#q44">44</a>
+<a href="#q45">45</a>
+<a href="#q46">46</a>
+<a href="#q47">47</a>
+<a href="#q48">48</a>
+<a href="#q49">49</a>
+<a href="#q50">50</a>
+<a href="#q51">51</a>
+</nav>
+
+The [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf) affect Questions 38, 42 and 46. This independent guide omits the original questions.
+
+## Question 35 {#q35}
+
+<details>
+<summary>Show solution</summary>
+
+Three different features of a shipment can help identify the intended distribution model. Ask how long the goods wait, where the routes meet and whether the goods change carriers or vehicles.
+
+| Model | Distinguishing feature | Entries in the order printed |
+|---|---|---|
+| Cross-docking | Sort incoming goods directly into outbound loads with little storage. | 1, 4, 7 |
+| Hub and spoke | Connect outlying destinations through a common transfer point. | 2, 5 |
+| Transshipment | Transfer cargo between legs of a journey at an intermediate location. | 3, 6 |
+
+A short shelf life makes rapid transfer attractive. An airline can serve many city pairs by connecting flights at a hub. A container can pass from one vessel to another without unpacking its contents.
+
+::: {.wd-result}
+**Matches in order** · Cross-docking, hub and spoke, transshipment, cross-docking, hub and spoke, transshipment, cross-docking.
+:::
+
+::: {.wd-note}
+**Why the categories overlap.** A hub can operate a cross-dock. Breaking a large shipment into smaller ones is called break-bulk handling. For entry 7, cross-docking is the closest of the three choices when the smaller loads leave promptly. Splitting a shipment alone tells us little about storage time.
+:::
+
+</details>
+
+## Question 36 {#q36}
+
+<details>
+<summary>Show solution</summary>
+
+Write annual demand as $D$, the cost of placing an order as $K$ and the annual holding cost per unit as $h$. The economic order quantity is
+
+$$Q^*=\sqrt{\frac{2KD}{h}}.$$
+
+When demand changes and the two costs remain fixed, take a ratio to eliminate both unknown costs.
+
+$$
+\frac{Q^*_{\mathrm{new}}}{Q^*_{\mathrm{old}}}
+=\sqrt{\frac{1.28D}{D}}=\sqrt{1.28}\approx1.13137.
+$$
+
+Subtract 1 before converting the multiplier to a percentage increase.
+
+::: {.wd-result}
+**Answer B** · The optimal order size increases by approximately 13.14%.
+:::
+
+Why does the order size grow more slowly than demand? The firm can order larger quantities **and** place orders more frequently. In this model the optimal order frequency $D/Q^*$ also grows by a factor of $\sqrt{1.28}$. The two factors multiply to 1.28.
+
+See handbook p. 35 and [Question 50](#q50) for the costs being balanced.
+
+</details>
+
+## Question 37 {#q37}
+
+<details>
+<summary>Show solution</summary>
+
+Add labor contributions before dividing by output. A worker on a four-hour shift contributes half as many hours as a worker on an eight-hour shift.
+
+$$
+\begin{aligned}
+\text{Daily labor hours}&=7(8)+2(4)=64,\\
+\text{Monthly labor hours}&=20(64)=1{,}280.
+\end{aligned}
+$$
+
+Assuming those hours produce the month's required output, the labor content per unit is $1{,}280/1{,}600=0.80$ hour.
+
+::: {.wd-result}
+**Answer C** · 0.80 labor-hour per unit, or 48 labor-minutes.
+:::
+
+The reciprocal, 1.25 units per labor-hour, measures productivity. The 48 minutes represent combined labor input. Several people may contribute that time concurrently.
+
+</details>
+
+## Question 38 {#q38}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+For each class, divide the population by the number of working days allowed for a complete count. The different counting intervals matter because each class starts a new cycle at a different time.
+
+| Class | Average daily workload | Whole-item daily capacity |
+|---|---:|---:|
+| A | $500/20=25$ | 25 |
+| B | $1{,}750/60\approx29.167$ | 30 |
+| C | $2{,}750/120\approx22.917$ | 23 |
+
+The average workload is $77.0833$ counts per working day. The corrected solution rounds **up** within each class, then adds the capacities.
+
+::: {.wd-result}
+**Official answer** · Plan for $25+30+23=78$ counts per working day.
+:::
+
+::: {.wd-rev}
+**Errata.** The [revised calculation on page 7](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=7) uses 120 working days for C. Using 60 would double that class's workload.
+:::
+
+</details>
+
+<details>
+<summary>Alternative check · One common planning period</summary>
+
+Over 120 working days the three classes complete six, two and one counting cycles, respectively. The total number of counts is
+
+$$6(500)+2(1{,}750)+2{,}750=9{,}250.$$
+
+At 77 counts every day, we could perform only $120(77)=9{,}240$ counts. That leaves ten outstanding.
+
+::: {.wd-result}
+**Capacity check** · A ceiling of 78 per day is sufficient, with some lighter days.
+:::
+
+For example, count 25 A items daily. In each 60-day period count 30 B items on ten days and 29 on the other fifty. Count 22 C items on ten of the twenty heavier B days and 23 on the remaining 110 days. This meets all three targets with 78 counts on ten days and 77 on the others.
+
+</details>
+
+## Question 39 {#q39}
+
+<details>
+<summary>Approach 1</summary>
+
+The three-point PERT estimate assigns four times as much weight to the most likely cost as to either endpoint. For optimistic, most likely and pessimistic costs $a,m,b$, use
+
+$$\widehat C=\frac{a+4m+b}{6}.$$
+
+Keep all entries in millions of dollars.
+
+| Cost component | Calculation | Estimate |
+|---|---:|---:|
+| Direct labor | $(92+4(98)+110)/6$ | 99.00 |
+| Direct material | $(62+4(69)+73)/6$ | 68.50 |
+| Indirect expenses | $(83+4(87)+93)/6$ | 87.33 |
+| Fixed expenses | $(57+4(62)+68)/6$ | 62.17 |
+
+All four expenses contribute to the total, even if the work takes place concurrently. A critical path matters for elapsed project time. It would leave out costs here.
+
+::: {.wd-result}
+**Answer C** · The estimated project cost is \$317 million.
+:::
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+The estimate is a weighted sum, so we can total the columns first. The optimistic estimates sum to 294, the most likely estimates to 316 and the pessimistic estimates to 344, all in millions.
+
+$$\frac{294+4(316)+344}{6}=\frac{1{,}902}{6}=317.$$
+
+::: {.wd-result}
+**Answer C** · \$317 million.
+:::
+
+This shortcut works because every component uses the same weights. Adding the individual expected costs requires no independence assumption. The sum of the individual modes need not itself be the mode of total cost.
+
+</details>
+
+## Question 40 {#q40}
+
+<details>
+<summary>Show solution</summary>
+
+Use the required quantity at **event 18** as a horizontal reference. Reading the chart gives a target of approximately 20,200 completed units. Compare earlier stages with that same target to see where additional units can enter the sequence.
+
+- Event 15 already has more than the target quantity.
+- Events 16, 17 and 18 each have 20,100 completed units under the stated condition.
+- Event 17 therefore has no additional completed units available from 16. The same limitation applies between 17 and 18.
+
+To move the next increment through event 18, start by replenishing the output of event 16. Output from 15 is available for that step.
+
+::: {.wd-result}
+**Answer B** · Complete additional units at event 16 first.
+:::
+
+::: {.wd-note}
+**Reading the chart.** Looking for the first bar below its own target line answers a different question. An earlier event can be behind its own schedule and still have enough completed units to support the lower target at 18. This reasoning assumes the successive events shown feed one another.
+:::
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 41 {#q41}
+
+<details>
+<summary>Show solution</summary>
+
+Inventory turnover compares the annual cost of goods sold with the average amount invested in inventory. Use the same valuation basis on both sides of the ratio.
+
+The inventory categories add to $0.74+0.11+0.84=1.69$ million dollars. This equals the stated total. Adding the total to those components would count the inventory twice.
+
+$$\text{Annual turnover}=\frac{14.20}{1.69}\approx8.402.$$
+
+::: {.wd-result}
+**Answer C** · Approximately 8.40 inventory turns per year.
+:::
+
+The calculation treats the supplied investment as representative of average inventory. If it were only a year-end balance in a seasonal business, we would want observations from throughout the year. Using sales revenue would also introduce the selling margin into a cost-based comparison.
+
+</details>
+
+## Question 42 {#q42}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+Apply Johnson's rule to the two-machine flow shop. Find the shortest processing time among all jobs still unassigned. A minimum on the first machine places the job in the earliest open position. A minimum on the second places it in the latest open position.
+
+The three successive minima are 3 minutes for A, 4 for C and 5 for D, all on the second machine. Fill from the right, leaving B at the front. The resulting sequence is **B → D → C → A**.
+
+Each job on Machine 2 must wait for both its own completion on Machine 1 and the previous job's completion on Machine 2. Use the later of those two times.
+
+| Job | Machine 1 interval | Machine 2 start | Machine 2 finish |
+|---|---:|---:|---:|
+| B | 0–6 | 6 | 14 |
+| D | 6–13 | $\max(13,14)=14$ | 19 |
+| C | 13–26 | $\max(26,19)=26$ | 30 |
+| A | 26–33 | $\max(33,30)=33$ | 36 |
+
+~~~{=html}
+<svg viewBox="0 0 630 186" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Johnson schedule. Machine one finishes at 33 minutes. Machine two runs job A from 33 to 36 minutes." style="background:#f5f8fb;border-radius:8px;font:17px system-ui;fill:#19344a">
+<text x="106" y="159" text-anchor="middle">0</text><path d="M106 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="190" y="159" text-anchor="middle">6</text><path d="M190 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="274" y="159" text-anchor="middle">12</text><path d="M274 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="358" y="159" text-anchor="middle">18</text><path d="M358 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="442" y="159" text-anchor="middle">24</text><path d="M442 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="526" y="159" text-anchor="middle">30</text><path d="M526 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="568" y="159" text-anchor="middle">33</text><path d="M568 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="610" y="159" text-anchor="middle">36</text><path d="M610 27V140" stroke="#99abba" stroke-dasharray="3 3"/>
+<text x="10" y="59">Machine 1</text>
+<rect x="106" y="31" width="84" height="43" fill="#225786" stroke="white"/><text x="148" text-anchor="middle" y="59" fill="white" font-weight="bold">B</text>
+<rect x="190" y="31" width="98" height="43" fill="#14695f" stroke="white"/><text x="239" text-anchor="middle" y="59" fill="white" font-weight="bold">D</text>
+<rect x="288" y="31" width="182" height="43" fill="#644f86" stroke="white"/><text x="379" text-anchor="middle" y="59" fill="white" font-weight="bold">C</text>
+<rect x="470" y="31" width="98" height="43" fill="#943f26" stroke="white"/><text x="519" text-anchor="middle" y="59" fill="white" font-weight="bold">A</text>
+<text x="10" y="116">Machine 2</text>
+<rect x="190" y="88" width="112" height="43" fill="#225786" stroke="white"/><text x="246" text-anchor="middle" y="116" fill="white" font-weight="bold">B</text>
+<rect x="302" y="88" width="70" height="43" fill="#14695f" stroke="white"/><text x="337" text-anchor="middle" y="116" fill="white" font-weight="bold">D</text>
+<rect x="470" y="88" width="56" height="43" fill="#644f86" stroke="white"/><text x="498" text-anchor="middle" y="116" fill="white" font-weight="bold">C</text>
+<rect x="568" y="88" width="42" height="43" fill="#943f26" stroke="white"/><text x="589" text-anchor="middle" y="116" fill="white" font-weight="bold">A</text>
+<text x="358" y="180" text-anchor="middle" font-size="15">Elapsed minutes</text></svg>
+~~~
+
+*Optimized schedule, in minutes.* Blank intervals indicate idle time. The last job leaves the first machine at minute 33 and requires three more minutes on the second.
+
+The makespan measures elapsed time until all work is complete. Using the original 38-minute schedule as the baseline gives
+
+$$\frac{38-36}{38}\times100\%\approx5.26\%.$$
+
+::: {.wd-result}
+**Answer C in the revised choices** · The makespan falls by two minutes, or 5.26%.
+:::
+
+::: {.wd-rev}
+**Errata.** The [revised choices on page 3](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=3) and [solution on page 7](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=7) supersede the earlier choices. Use the percentage to match your printing.
+:::
+
+</details>
+
+<details>
+<summary>Independent check · Can any sequence finish sooner?</summary>
+
+The first machine must perform $6+7+13+7=33$ minutes of work. Whichever job leaves it last still needs at least three minutes on the second machine, since that is the shortest second-stage time.
+
+$$\text{Makespan}\ge 33+3=36\text{ minutes}.$$
+
+The sequence B → D → C → A attains this lower bound. This establishes optimality without testing every permutation.
+
+::: {.wd-result}
+**Check** · No feasible schedule can finish in 33 minutes. The best possible reduction from 38 minutes is 5.26%.
+:::
+
+</details>
+
+## Question 43 {#q43}
+
+<details>
+<summary>Show solution</summary>
+
+Let $F_t$ be the forecast for period $t$, and let $e_{t-1}=d_{t-1}-F_{t-1}$ denote the preceding forecast error. The two ratios are defined only when this error is nonzero.
+
+Write simple exponential smoothing in error-correction form.
+
+$$
+\begin{aligned}
+F_t&=\alpha d_{t-1}+(1-\alpha)F_{t-1}\\
+&=F_{t-1}+\alpha e_{t-1}.
+\end{aligned}
+$$
+
+Subtract the ratios before deciding which is larger.
+
+$$X-Y=\frac{F_t-F_{t-1}}{e_{t-1}}
+=\frac{\alpha e_{t-1}}{e_{t-1}}=\alpha.$$
+
+The error cancels, so its sign cannot change this conclusion.
+
+::: {.wd-result}
+**Intended answer A** · $X>Y$ whenever $\alpha>0$.
+:::
+
+::: {.wd-note}
+**What if zero is allowed?** If $\alpha=0$, the forecast remains unchanged. For example, a previous forecast of 100 and an actual demand of 110 give $X=Y=10$. Both ratios are positive, so the example meets the positivity conditions.
+
+Under the inclusive convention $0\le\alpha\le1$, the strongest general statement is $X\ge Y$. **D is defensible** if the task requires a strict ordering and no positive lower bound is assumed.
+:::
+
+See [Forecasting: Principles and Practice, §8.1](https://otexts.com/fpp3/ses.html) and [Question 47](#q47) for a numerical update.
+
+</details>
+
+## Question 44 {#q44}
+
+<details>
+<summary>Show solution</summary>
+
+The two axes move simultaneously. If horizontal travel takes ten seconds and vertical travel takes six, both motions finish after ten seconds. The slower axis determines the elapsed time.
+
+With the pickup point at the origin and speed one location per second on each axis, a single-command round trip takes $2\max(x,y)$ seconds. Use the listed average positions as representative locations for each class.
+
+| Class | Round trip (s) | Weighted contribution (s) |
+|---|---:|---:|
+| A | 20 | $0.60(20)=12$ |
+| B | 40 | $0.30(40)=12$ |
+| C | 60 | $0.10(60)=6$ |
+
+::: {.wd-result}
+**Answer B** · Expected round-trip travel time is $12+12+6=30$ seconds under the representative-location model.
+:::
+
+::: {.wd-note}
+**Averages and maxima.** If the coordinates are only separate means, the exact expectation need not follow. Two equally likely positions $(5,15)$ and $(15,5)$ have average position $(10,10)$ but both require 15 seconds one way. The exact calculation would average the individual travel times. The listed coordinates alone support the exam's representative-location estimate.
+:::
+
+</details>
+
+## Question 45 {#q45}
+
+<details>
+<summary>Show solution</summary>
+
+Profit equals revenue less variable and fixed costs. Let $q$ be sales volume, $P$ the price per unit, $V$ the variable cost per unit and $F$ fixed cost.
+
+$$\pi=(P-V)q-F,\qquad q=\frac{\pi+F}{P-V}.$$
+
+With a constant selling price, revenue $Pq$ changes in the same proportion as $q$. The contribution per unit $P-V$ cancels in the ratio.
+
+$$
+\begin{aligned}
+\frac{R_2-R_1}{R_1}
+&=\frac{\pi_2-\pi_1}{\pi_1+F}\\
+&=\frac{0.13(1{,}832)}{1{,}832+9{,}877}\\
+&=\frac{238.16}{11{,}709}\approx0.02034.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer A** · Revenue increases by about 2.03%.
+:::
+
+The monthly contribution needed to cover fixed costs and profit rises from \$11,709 to \$11,947.16. The entire additional contribution goes to profit because the fixed cost stays the same. This explains how a modest percentage increase in sales produces a larger percentage increase in profit.
+
+</details>
+
+## Question 46 {#q46}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+Freight density requires the weight and occupied volume of the **same load**. The dimensions describe the complete load. Its volume in cubic inches is $48(40)(45.5)=87{,}360$.
+
+There are $12^3=1{,}728$ cubic inches in a cubic foot. Convert the volume before dividing.
+
+$$
+\begin{aligned}
+V&=\frac{87{,}360}{1{,}728}\approx50.556\ \mathrm{ft}^3,\\
+\rho&=\frac{243.2}{50.556}\approx4.81\ \mathrm{lb/ft}^3.
+\end{aligned}
+$$
+
+::: {.wd-result}
+**Answer A** · Approximately 4.8 pounds per cubic foot.
+:::
+
+::: {.wd-rev}
+**Errata.** The [NCEES clarification on page 7](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=7) treats the stacking detail as extraneous. Doubling only the volume would combine the space of two loads with the weight of one. Doubling both would leave density unchanged.
+:::
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 47 {#q47}
+
+<details>
+<summary>Approach 1</summary>
+
+Use the forecast error to update the earlier prediction. Actual demand exceeds the forecast by $1{,}072-1{,}000=72$ units. A smoothing constant of 0.7 incorporates 70% of that discrepancy.
+
+$$F_{t+1}=1{,}000+0.7(72)=1{,}050.4.$$
+
+::: {.wd-result}
+**Answer C** · Approximately 1,050 units.
+:::
+
+The positive error raises the forecast. With a smoothing constant strictly between zero and one, the new forecast lies between the old forecast and the latest observation.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+Use the weighted-average form from [Question 43](#q43). Give the latest observation a weight of 0.7 and the old forecast the remaining 0.3.
+
+$$F_{t+1}=0.7(1{,}072)+0.3(1{,}000)=1{,}050.4.$$
+
+::: {.wd-result}
+**Answer C** · The updated forecast is closer to the observation because it receives the greater weight.
+:::
+
+</details>
+
+## Question 48 {#q48}
+
+<details>
+<summary>Show solution</summary>
+
+At a cross-dock, receiving personnel sort incoming goods by outbound destination. A shipment might wait for the correct trailer or for the rest of its outbound load to arrive. The facility is designed to keep that interval short.
+
+::: {.wd-result}
+**Answer A** · A holding period measured in hours best fits the operating model among the listed choices.
+:::
+
+The time is a typical operating expectation. A delayed departure can extend the wait. The distinguishing feature is that goods are routed toward dispatch without a planned period in inventory. Compare the models in [Question 35](#q35).
+
+</details>
+
+## Question 49 {#q49}
+
+<details>
+<summary>Show solution</summary>
+
+Use the exchange rates supplied in the exercise. They express local currency units per U.S. dollar, so divide the local bid by the rate to convert it to dollars. Then divide by the lot size.
+
+$$
+\frac{\text{local currency}}{\text{lot}}
+\cdot\frac{\text{USD}}{\text{local currency}}
+\cdot\frac{\text{lot}}{\text{disks}}
+=\frac{\text{USD}}{\text{disk}}.
+$$
+
+| Supplier | Calculation | USD per disk |
+|---|---:|---:|
+| Thailand Polishing | $2{,}000/(10\cdot200)$ | 1.0000 |
+| India Shine | $2{,}000/(8\cdot200)$ | 1.2500 |
+| Japan Panel | $21{,}850/(112.55\cdot200)$ | 0.9707 |
+| Sacramento Glow | $200/200$ | 1.0000 |
+
+::: {.wd-result}
+**Answer C** · Japan Panel offers the lowest quoted piece cost, approximately \$0.97 per disk.
+:::
+
+The difference from the two dollar-per-disk bids is about \$5.86 for the entire order. Freight or other landed costs could change the ranking if included in the decision.
+
+</details>
+
+## Question 50 {#q50}
+
+<details>
+<summary>Show solution</summary>
+
+The ordering policy is already specified. Calculate its annual cost using the stated order size $Q$. There is no need to find a new optimal quantity.
+
+**Ordering.** Annual demand $D$ requires $D/Q=15{,}000/3{,}000=5$ orders. At \$15 per order, this costs \$75 per year.
+
+**Holding.** With uniform consumption, immediate replenishment and no safety stock, inventory falls linearly from 3,000 to zero. Its average is 1,500 units. Carrying those units costs $1{,}500(0.25)=375$ dollars per year.
+
+$$C(Q)=K\frac{D}{Q}+h\frac{Q}{2}=75+375=450.$$
+
+::: {.wd-result}
+**Answer C** · Annual ordering and holding costs total \$450.
+:::
+
+::: {.wd-note}
+**What is included?** The unit purchase price is unspecified. If it were constant, the annual purchase expense would be the same at every order size for fixed demand. [Question 36](#q36) concerns the order size that minimizes the two variable terms above.
+:::
+
+</details>
+
+## Question 51 {#q51}
+
+<details>
+<summary>Approach 1</summary>
+
+**Expand the bill of materials one level at a time.** Begin with 25 finished assemblies. Each requires six B units, so production needs $25(6)=150$ units of B. Each B also requires a C. Add those indirect requirements to the C units installed directly.
+
+$$N_C=25(3)+150(1)=225.$$
+
+Now count D at every level. The 225 C units already include those going into B.
+
+| Where D is installed | D units required |
+|---|---:|
+| Directly in A | $25(2)=50$ |
+| Directly in B | $150(6)=900$ |
+| In all C units | $225(3)=675$ |
+
+::: {.wd-result}
+**Answer A** · The gross requirements are 225 units of C and $50+900+675=1{,}625$ units of D.
+:::
+
+These are requirements before subtracting any usable stock or scheduled receipts. Counting the C units inside B again would duplicate their D requirements.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Count paths from one finished assembly.** C appears directly in A and indirectly through B. The per-assembly requirement is $3+6(1)=9$.
+
+For D, multiply the quantities along each path and add across paths.
+
+| Path | D units per finished assembly |
+|---|---:|
+| A → D | 2 |
+| A → B → D | $6(6)=36$ |
+| A → C → D | $3(3)=9$ |
+| A → B → C → D | $6(1)(3)=18$ |
+
+The four paths give $2+36+9+18=65$ units of D per assembly.
+
+::: {.wd-result}
+**Answer A** · Multiplying by 25 gives $25(9)=225$ units of C and $25(65)=1{,}625$ units of D.
+:::
+
+</details>
+
+[Back to question numbers](#choose)

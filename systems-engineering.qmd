@@ -1,0 +1,544 @@
+---
+title: "Systems Engineering"
+subtitle: "PE Industrial and Systems · Questions 1–16"
+author: "Christopher Burger"
+toc: true
+toc-title: "Questions"
+toc-depth: 2
+number-sections: false
+search: false
+---
+
+<style>
+:is(main,body:not(:has(main))):has(nav.wd-nav) {--wd-accent:#126b67;--wd-answer:#205c9e;--wd-note:#725391;--wd-rev:#93600b;--wd-rule:#8495a959}
+body.quarto-dark main:has(nav.wd-nav) {--wd-accent:#89d9cf;--wd-answer:#a2c9f8;--wd-note:#d2b5ee;--wd-rev:#f4c87a}
+:is(main,body:not(:has(main))):has(nav.wd-nav) h2 {font-size:1.32rem;margin:1.7rem 0 .55rem;border:0;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(h2,section):target {border-inline-start:3px solid var(--wd-accent);padding-inline-start:.75rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details {margin:.55rem 0;border:1px solid var(--wd-rule);border-radius:.48rem;padding:0 1rem;min-width:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary {color:var(--wd-accent);cursor:pointer;font-weight:600;padding:.7rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) summary:hover {text-decoration:underline}
+:is(main,body:not(:has(main))):has(nav.wd-nav) details[open]>summary {border-bottom:1px solid var(--wd-rule);margin-bottom:1rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-result,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note,:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-answer);border-left:.24rem solid var(--tone);padding:.7rem 1rem;margin:1rem 0;background:color-mix(in srgb,var(--tone) 7%,transparent)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-note {--tone:var(--wd-note)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-rev {--tone:var(--wd-rev)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) strong {color:var(--tone)}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :is(.wd-result,.wd-note,.wd-rev) p:last-child {margin-bottom:0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav {display:grid;grid-template-columns:repeat(auto-fit,minmax(2.8rem,1fr));gap:.35rem;scroll-margin-top:6rem}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a {border:1px solid var(--wd-rule);border-radius:.32rem;text-align:center;text-decoration:none;font-weight:600;color:var(--wd-answer);padding:.5rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav a:is(:hover,:focus-visible){background:#205c9e;color:white}
+:is(main,body:not(:has(main))):has(nav.wd-nav) .math.display,:is(main,body:not(:has(main))):has(nav.wd-nav) .katex-display,:is(main,body:not(:has(main))):has(nav.wd-nav) math[display="block"] {display:block;overflow-x:auto;padding:.35rem 0}
+:is(main,body:not(:has(main))):has(nav.wd-nav) table {width:100%;border-collapse:collapse;font-size:.96em}
+:is(main,body:not(:has(main))):has(nav.wd-nav) th,:is(main,body:not(:has(main))):has(nav.wd-nav) td {padding:.45rem;border-bottom:1px solid var(--wd-rule);vertical-align:top;text-align:left}
+:is(main,body:not(:has(main))):has(nav.wd-nav) :focus-visible {outline:2px solid var(--wd-accent);outline-offset:3px}
+@media(max-width:520px){:is(main,body:not(:has(main))):has(nav.wd-nav) details{padding:0 .65rem}:is(main,body:not(:has(main))):has(nav.wd-nav) .wd-nav{grid-template-columns:repeat(6,1fr)}}
+</style>
+
+
+Use the numbering in the 2020 NCEES practice exam. Try each problem before opening the explanation. For Questions 2, 7 and 12, keep the diagrams in your copy at hand. These entries give guidance for reading the figures.
+
+<nav class="wd-nav" id="choose" aria-label="Jump to a question">
+<a href="#q1">1</a>
+<a href="#q2">2</a>
+<a href="#q3">3</a>
+<a href="#q4">4</a>
+<a href="#q5">5</a>
+<a href="#q6">6</a>
+<a href="#q7">7</a>
+<a href="#q8">8</a>
+<a href="#q9">9</a>
+<a href="#q10">10</a>
+<a href="#q11">11</a>
+<a href="#q12">12</a>
+<a href="#q13">13</a>
+<a href="#q14">14</a>
+<a href="#q15">15</a>
+<a href="#q16">16</a>
+</nav>
+
+The [May 2023 errata](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf) affect Questions 8, 11 and 15. This independent guide omits the original questions.
+
+## Question 1 {#q1}
+
+<details>
+<summary>Show solution</summary>
+
+A subsystem can work perfectly on its own and still fail when installed. Imagine a temperature sensor that reports degrees Celsius to a controller expecting degrees Fahrenheit. Both devices may pass their individual tests. The combined system will act on the wrong temperature.
+
+The missing requirement lies at the boundary. The two devices must agree on units, message format, timing and the meaning of the data exchanged.
+
+::: {.wd-result}
+**Answer D** · Interoperability requirements specify how the constituent systems must work together.
+:::
+
+The mission describes the purpose of the larger system. A preliminary design suggests an implementation, and market share measures commercial performance. None of those establishes what the receiving device can do with the sensor's output.
+
+</details>
+
+## Question 2 {#q2}
+
+<details>
+<summary>Capacity check and diagram guidance</summary>
+
+Start by separating **processing time** from **changeover time**. A fast machine can still fall behind if it must change setups frequently. Suppose a run contains $B$ identical parts and incurs one setup. If processing takes $t$ seconds per part and setup takes $S$ seconds, then the average machine time per part is
+
+$$t_{\mathrm{eff}}=\frac{S+Bt}{B}=t+\frac{S}{B}.$$
+
+As a first check, assume each resource is available full time and there are no other losses. Compare each station separately with the 45-second takt.
+
+| Operation | Seconds per part including setup | Smallest run meeting takt |
+|---|---:|---:|
+| Stamping | $5+3600/B$ | $3600/(45-5)=90$ |
+| Welding | $30+600/B$ | $600/(45-30)=40$ |
+
+At 90 parts, stamping consumes every available second. That leaves no time for the other work on the shared machine. If a fraction $f$ of its time is available to this family, the capacity constraint becomes
+
+$$5+\frac{3600}{B}\le 45f.$$
+
+For example, at $f=0.5$ the minimum whole run rises to $\lceil3600/17.5\rceil=206$ parts. This example illustrates the effect of sharing. The actual allocation must come from the production schedule.
+
+**Applying this to the map.** Locate the shared operation and the downstream point that sets the production pace. Consider a replenishment supermarket between them if stamping must run in batches while welding draws by variant. Look for a material path toward welding and a signal back to stamping when stock is withdrawn. Check that every variant can be replenished before its stock runs out.
+
+::: {.wd-note}
+**Scope of the check.** These are capacity bounds under one changeover per run. They do not determine the required buffer sizes or a unique arrangement of symbols. The original manual omitted this item, and the diagram and symbol bank were unavailable for verification.
+:::
+
+</details>
+
+## Question 3 {#q3}
+
+<details>
+<summary>Show solution</summary>
+
+Trace a requirement from the complete system to its parts. Suppose a monitoring system must alert an operator within two seconds. The design team allocates part of that time to sensing, part to communication and the remainder to display. We now have two levels of technical requirements.
+
+| Level | What the specification records |
+|---|---|
+| Business | Why the organization needs the capability |
+| Stakeholder | What users and other interested parties need to accomplish |
+| System | Required behavior, performance and external interfaces of the integrated system |
+| System element | Constraints, interfaces and performance allocated to individual elements |
+
+The whole-system requirement provides the budget. The element requirements explain what each part must contribute. Reading them together makes the allocation visible.
+
+::: {.wd-result}
+**Answer C** · Use the system and system element requirements specifications together.
+:::
+
+::: {.wd-note}
+**Terminology.** Requirements can record architectural constraints and allocations. A full architecture description also shows the elements, relationships and design decisions that explain those allocations. The distinction matters when interpreting what a requirements document should contain.
+:::
+
+</details>
+
+## Question 4 {#q4}
+
+<details>
+<summary>Approach 1</summary>
+
+**Compare capacities.** If $m$ workers can each process a unit independently in $t$ minutes, the workstation can complete $60m/t$ units per hour. The parallel workers add capacity within a station. Each unit must still pass through all three stations.
+
+| Station | Capacity per hour | Utilization at 8 units/hour |
+|---|---:|---:|
+| 1 | $60(2)/10=12$ | 66.7% |
+| 2 | $60(1)/6=10$ | 80.0% |
+| 3 | $60(3)/16=11.25$ | 71.1% |
+
+Station 2 limits the line to 10 units per hour. At the stated demand, we use $8/10=0.80$ of that capacity.
+
+::: {.wd-result}
+**Answer C** · Station 2 operates at 80% utilization.
+:::
+
+The largest processing time belongs to station 3. Its parallel workers explain why it has more capacity than station 2.
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**Compare time budgets.** At eight units per hour, the line must deliver one unit every $60/8=7.5$ minutes on average. Divide the processing time at each station by its number of independent workers to get the average interval between completions at capacity.
+
+$$\frac{10}{2}=5,\qquad\frac{6}{1}=6,\qquad\frac{16}{3}\approx5.33.$$
+
+The longest interval is six minutes. That station uses six of the available 7.5 minutes per unit.
+
+::: {.wd-result}
+**Answer C** · $6/7.5=0.80$, or 80%.
+:::
+
+This compares long-run rates. An individual unit still spends 16 minutes in processing at station 3.
+
+</details>
+
+## Question 5 {#q5}
+
+<details>
+<summary>Show solution</summary>
+
+Imagine verifying several requirements for a portable instrument. Ask what evidence would establish compliance in each case.
+
+| Method | Example evidence |
+|---|---|
+| Analysis | A calculation shows that the battery can supply the required energy. |
+| Demonstration | An operator completes the required startup sequence. |
+| Inspection | An examiner confirms the correct connector is installed. |
+| Test | A controlled trial measures operating time under a prescribed load. |
+
+A simulation of the battery under a range of loads can supply evidence for an analysis. A model can also help design a test. The question uses the four conventional verification categories.
+
+::: {.wd-result}
+**Answers A, B, C and F** · Analysis, demonstration, inspection and test.
+:::
+
+See the [NASA Systems Engineering Handbook](https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf), §5.3, for the verification framework.
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 6 {#q6}
+
+<details>
+<summary>Show solution</summary>
+
+Keep the units in view. The specified measure is **units produced per dollar spent on electricity**. Annual electricity expense equals energy consumed times price per unit of energy.
+
+Let $X$ be initial output, $M$ initial consumption and $P$ the initial price per kWh. Write each percentage change as a multiplier.
+
+$$
+\begin{aligned}
+R_{2016}&=\frac{X}{MP},\\
+R_{2017}&=\frac{1.1672X}{(1.2273M)(0.9277P)}.
+\end{aligned}
+$$
+
+Taking the ratio cancels all three unknown baseline values.
+
+$$
+\frac{R_{2017}}{R_{2016}}
+=\frac{1.1672}{1.2273(0.9277)}
+\approx1.025149.
+$$
+
+Subtract 1 and multiply by 100 to report the percentage change.
+
+::: {.wd-result}
+**Answer A** · Output per electricity dollar increased by approximately 2.51%.
+:::
+
+::: {.wd-note}
+**A different denominator changes the conclusion.** Output per kWh changed by a factor of $1.1672/1.2273\approx0.9510$, a decrease of about 4.90%. A lower price can improve the cost measure even when physical energy efficiency declines.
+:::
+
+</details>
+
+## Question 7 {#q7}
+
+<details>
+<summary>How to evaluate the evidence</summary>
+
+Start with the outcome the team is trying to improve. For each display in the exam, identify the unit being counted and the comparison it supports. A chart of incident counts and a chart of incidents per order can point in different directions.
+
+For example, suppose one shift records 12 errors in 600 orders and another records 6 in 100. The first contributes more errors, while the second has the higher rate, 6% versus 2%. Which comparison matters depends on the improvement goal.
+
+Then trace the proposed countermeasure back to the observations.
+
+1. Identify where the problem concentrates. Look for a particular operation, period or group.
+2. Check whether the data account for differences in workload or opportunity.
+3. Ask which proposed change directly addresses the supported cause. Decide what you would measure afterward to see whether it worked.
+
+A pattern tied to one preparation step could motivate a targeted training trial. A pattern that follows a particular machine across operators would call for a different investigation.
+
+::: {.wd-note}
+**Evidence needed.** The original manual omitted this solution. The source has placeholders for the charts. Without them, there is no basis for selecting a particular countermeasure. The numerical example above is illustrative.
+:::
+
+</details>
+
+## Question 8 {#q8}
+
+<details>
+<summary>2023 replacement · Show solution</summary>
+
+The two ratios use separate variables, and their constraints are independent. This means we can maximize the two contributions separately and attain both maxima at the same time.
+
+**First term.** Both quantities are positive. Choose the largest numerator and the smallest denominator.
+
+$$5\frac{C_1}{C_2}\le 5\frac{12}{15}=4.$$
+
+**Second term.** The denominator is negative throughout its allowed interval. Replace $C_4$ by $-d$ with $d>0$. Then
+
+$$-3\frac{C_3}{C_4}=3\frac{C_3}{d}.$$
+
+Now the same reasoning applies. The smallest possible magnitude of the denominator is 3, attained at $C_4=-3$. The largest numerator is 4. The second contribution is therefore at most $3(4/3)=4$.
+
+::: {.wd-result}
+**Maximum $Y=8$** · Use $(C_1,C_2,C_3,C_4)=(12,15,4,-3)$.
+:::
+
+::: {.wd-rev}
+**Version check.** The [revised item](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=1) asks for the inputs as well as the maximum. Each term is bounded above by 4, and the displayed inputs attain both bounds. This proves optimality.
+:::
+
+</details>
+
+## Question 9 {#q9}
+
+<details>
+<summary>Show solution</summary>
+
+In a process layout, similar equipment is grouped together. Different jobs may need different sequences of departments. A job can therefore arrive at the next department while several unrelated jobs are already waiting for the same machine.
+
+Those queues, transfers and setup delays add to the time a job spends in the system. Little's law makes the inventory consequence explicit. For a stable operation,
+
+$$\text{average WIP}=\text{throughput}\times\text{average flow time}.$$
+
+At ten jobs per hour, an extra two hours of average waiting corresponds to twenty additional jobs in process if throughput stays fixed.
+
+::: {.wd-result}
+**Answer A** · Relatively high work-in-process inventory is the expected tendency.
+:::
+
+Flexible routing helps accommodate variety. It does not by itself ensure low variable cost or high throughput. Release controls and scheduling can change the amount of inventory substantially.
+
+</details>
+
+## Question 10 {#q10}
+
+<details>
+<summary>Approach 1</summary>
+
+**Work backward through the tree.** Add cash flows along a path. At a chance node, weight each continuation by its conditional probability. Finally, weight the value of each branch by the probability of reaching it.
+
+| Branch | Expected net amount given branch | Contribution at A |
+|---|---:|---:|
+| Upper | $5{,}000-1{,}000=4{,}000$ | $0.25(4{,}000)=1{,}000$ |
+| Middle | $20{,}000-2{,}000=18{,}000$ | $0.30(18{,}000)=5{,}400$ |
+| Lower | $-10{,}000$ | $0.45(-10{,}000)=-4{,}500$ |
+
+The middle continuation has expected value $0.5(-5{,}000)+0.5(1{,}000)=-2{,}000$. The upper continuation is a certain loss once the upper branch is reached. Only that later cash flow carries a minus sign.
+
+::: {.wd-result}
+**Answer C** · The expected value is $1{,}000+5{,}400-4{,}500=1{,}900$ dollars.
+:::
+
+</details>
+
+<details>
+<summary>Approach 2</summary>
+
+**List the terminal outcomes.** Multiply probabilities along each path and add the payments on that path. The two possible middle paths each have probability $0.30(0.50)=0.15$.
+
+| Net amount in dollars | Path probability | Weighted amount |
+|---:|---:|---:|
+| 4,000 | 0.25 | 1,000 |
+| 15,000 | 0.15 | 2,250 |
+| 21,000 | 0.15 | 3,150 |
+| −10,000 | 0.45 | −4,500 |
+
+The path probabilities sum to 1. Adding the final column gives the expectation directly.
+
+::: {.wd-result}
+**Answer C** · \$1,900. None of the individual paths has to pay exactly this amount.
+:::
+
+</details>
+
+## Question 11 {#q11}
+
+<details>
+<summary>2023 correction · Show solution</summary>
+
+The three-point PERT estimate gives the most likely duration four times the weight of either endpoint. Let $a$, $m$ and $b$ denote the optimistic, most likely and pessimistic estimates.
+
+$$\widehat{t}=\frac{a+4m+b}{6}.$$
+
+For example, activity C has estimated duration $(2+4\cdot3+5)/6=19/6$ days. Keep the fractions until the path totals are known.
+
+| Activity | Estimated duration in days | Earliest finish in days |
+|---|---:|---:|
+| B | $3$ | $3$ |
+| C | $19/6$ | $19/6$ |
+| D | $13/6$ | $3+13/6=31/6$ |
+| E | $4$ | $3+4=7$ |
+
+Both D and E can start when B finishes. C proceeds independently. A project that requires all three terminal activities must wait for the last one.
+
+$$\max\left\{\frac{19}{6},\frac{31}{6},7\right\}=7.$$
+
+::: {.wd-result}
+**Answer A** · The estimated duration is 7 days along B → E.
+:::
+
+::: {.wd-rev}
+**Errata.** The [corrected NCEES solution](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=6) identifies B → E as the critical path. Adding all four durations would incorrectly serialize work that can proceed in parallel.
+:::
+
+</details>
+
+<details>
+<summary>Extension · Estimating deadline probability</summary>
+
+The exam calculation uses estimated durations. To see what uncertainty adds, consider a separate planning question. How likely is the project to finish within ten days?
+
+Under the usual PERT approximation, an activity's standard deviation is $(b-a)/6$. Along B → E these estimates are $2/3$ and $1/3$ day. If the durations are independent, **add the variances** and take the square root.
+
+$$
+\begin{aligned}
+\operatorname{Var}(T_B+T_E)&\approx(2/3)^2+(1/3)^2=5/9,\\
+\sigma_{B+E}&\approx\sqrt5/3=0.7454\ \text{day}.
+\end{aligned}
+$$
+
+A normal approximation for that path gives $z=(10-7)/(\sqrt5/3)\approx4.02$ and $\Phi(z)\approx0.99997$.
+
+::: {.wd-result}
+**Interpretation** · About 99.997% for the selected path under the normal approximation. This is an illustrative model calculation, not a precise project forecast.
+:::
+
+There are two useful checks.
+
+- **Bounds.** If the upper estimates are hard maxima, B and E together cannot exceed ten days. Neither of the other paths can exceed ten days either. Under those bounds the probability is exactly 1. The normal approximation assigns a tiny probability to impossible durations.
+- **Path changes.** With random durations, a different path may finish last. In general, the expected maximum of path times can exceed the maximum of their expectations. Seven days is the conventional PERT estimate.
+
+If activities share delays, add $2\operatorname{Cov}(T_B,T_E)$ to the variance sum. Adding their standard deviations directly corresponds to perfect positive correlation.
+
+</details>
+
+[Back to question numbers](#choose)
+
+## Question 12 {#q12}
+
+<details>
+<summary>Diagram identification guide</summary>
+
+Start with the meaning of a line or arrow. Several project tools use boxes connected by lines, but the relationship between boxes can be quite different.
+
+| What the figure emphasizes | Tool to consider |
+|---|---|
+| Horizontal bars against calendar dates or elapsed time | Gantt chart |
+| A project divided into progressively smaller pieces of scope | Work breakdown structure (WBS) |
+| Activities in boxes, with arrows showing prerequisites | Activity-on-node (AON) network |
+| Durations, float or a highlighted sequence that controls completion | Critical path method (CPM) applied to a schedule network |
+| Process steps and decisions, often with a diamond for a branch | Flowchart |
+| Actions, guarded transitions, forks and joins in a behavioral model | UML activity diagram |
+
+**An example using the same project three ways.** Suppose we are preparing a small exhibit. We spend two days drafting the text. Editing then takes one day while layout takes two days. Both must finish before release.
+
+~~~{=html}
+<svg viewBox="0 0 590 414" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Three exhibit plans. A work breakdown groups scope, a network shows editing and layout after drafting, and a Gantt chart shows their overlap on day three." style="background:#f5f8fb;border-radius:8px;font:16px system-ui;fill:#183450">
+<defs><marker id="se-tip" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#355976"/></marker></defs>
+<g font-weight="bold"><text x="18" y="25">Scope · What belongs to the project?</text><text x="18" y="157">Dependencies · What must finish first?</text><text x="18" y="289">Schedule · When does each activity run?</text></g>
+<g stroke="#355976" stroke-width="1.8" fill="none"><path d="M295 65V78H105V89M295 78V89M295 78H485V89"/>
+<g marker-end="url(#se-tip)"><path d="M150 215H192V190H225"/><path d="M150 215H192V240H225"/><path d="M365 190H404V215H449"/><path d="M365 240H404V215H449"/></g></g>
+<g fill="#deecef" stroke="#8eb3bf"><rect x="215" y="35" width="160" height="30" rx="5"/><rect x="20" y="89" width="170" height="30" rx="5"/><rect x="210" y="89" width="170" height="30" rx="5"/><rect x="400" y="89" width="170" height="30" rx="5"/><rect x="20" y="200" width="130" height="30" rx="5"/><rect x="226" y="175" width="138" height="30" rx="5"/><rect x="226" y="225" width="138" height="30" rx="5"/><rect x="450" y="200" width="120" height="30" rx="5"/></g>
+<g text-anchor="middle"><text x="295" y="56">Exhibit</text><text x="105" y="110">Draft text</text><text x="295" y="110">Editorial review</text><text x="485" y="110">Page layout</text>
+<text x="85" y="221">Draft</text><text x="295" y="196">Edit</text><text x="295" y="246">Lay out</text><text x="510" y="221">Release</text>
+<text x="185" y="317">Day 1</text><text x="295" y="317">Day 2</text><text x="405" y="317">Day 3</text><text x="515" y="317">Day 4</text></g>
+<path stroke="#a8bdcd" d="M130 323V405M240 323V405M350 323V405M460 323V405M570 323V405"/>
+<text x="20" y="343">Draft</text><text x="20" y="370">Edit</text><text x="20" y="397">Lay out</text>
+<path stroke="#205c9e" stroke-width="16" d="M130 337H350M350 391H570"/><path stroke="#126b67" stroke-width="16" d="M350 364H460"/>
+</svg>
+~~~
+
+The top view groups the work. The middle view explains why editing and layout must wait for the draft. The bottom view shows that editing can slip by one day without changing the release date. Drafting and layout form the critical path.
+
+::: {.wd-result}
+**Matching rule** · Look for decomposition, precedence or elapsed time before relying on the shapes. The exam figures were unavailable, so the illustration is an independent example and the exact matching order remains unverified.
+:::
+
+::: {.wd-note}
+**Overlapping labels.** AON describes the network notation. CPM is an analysis we can perform on that network. The same diagram may legitimately show both. Use duration or float annotations and the available labels to decide how specific the match should be.
+:::
+
+</details>
+
+## Question 13 {#q13}
+
+<details>
+<summary>Show solution</summary>
+
+At concept definition, there may still be several plausible ways to meet the need. The team has limited evidence about performance, interfaces, cost and schedule. Even a small change in the assumed need can eliminate an entire design direction.
+
+As requirements are refined, prototypes tested and interfaces verified, some of that uncertainty can be retired. This is the basis for choosing the earliest phase in the conventional project life-cycle model.
+
+::: {.wd-result}
+**Answer D** · Concept definition.
+:::
+
+::: {.wd-note}
+**Risk and cost of change.** The greatest uncertainty and the most expensive correction can occur at different times. A change to a sketch may take minutes, while the same change after tooling and installation may require extensive rework. Individual risks can still emerge late.
+:::
+
+</details>
+
+## Question 14 {#q14}
+
+<details>
+<summary>Show solution</summary>
+
+Value engineering asks what function must be delivered and what it costs to provide that function over the life of the product or process. A useful shorthand is
+
+$$\text{Value}=\frac{\text{required function delivered}}{\text{life-cycle cost}}.$$
+
+Suppose a fixture locates a part without requiring the operator to hold and reposition it repeatedly. The revised method preserves the required alignment, removes handling steps and can reduce awkward reaches. That is a plausible improvement in both job design and safety.
+
+::: {.wd-result}
+**Answer C** · Simplifying how a required function is performed can improve the work itself.
+:::
+
+A proposal that saves money by sacrificing required performance fails the functional test. Added complexity and longer development are possible costs of a change. Eliminating every emission would require a separate environmental objective and evidence that the design meets it.
+
+</details>
+
+## Question 15 {#q15}
+
+<details>
+<summary>2023 revision · Show solution</summary>
+
+Read the likelihood and impact axes independently. The marked cell in the [revised risk matrix](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf#page=2) gives probability 0.30 and a high cost impact of \$50,000.
+
+If the event does not occur, its incremental cost is zero. Let $L$ be the additional cost due to this risk. Its expected monetary value is
+
+$$
+E[L]=0.30(50{,}000)+0.70(0)=15{,}000.
+$$
+
+::: {.wd-result}
+**Cost contingency** · \$15,000 using the expected-value convention.
+:::
+
+::: {.wd-rev}
+**Version check.** The 2023 correction revises the item. Use the amount calculated from the revised matrix even if the choices in an earlier printing do not include it.
+:::
+
+If the event would delay the critical path by the full six weeks, the same calculation gives an expected delay of $0.30(6)=1.8$ weeks. This is a mean over possible outcomes. In this two-outcome model a two-week buffer covers only the 70% of cases in which the event never happens. A reserve chosen for a specified confidence level answers a different question.
+
+Compare [Question 10](#q10), where each path contributes its net amount weighted by its probability.
+
+</details>
+
+## Question 16 {#q16}
+
+<details>
+<summary>Show solution</summary>
+
+Look for activities that require both a technical plan and a plan for managing the work. Consider a project to replace a sensor while keeping an existing controller.
+
+| Shared activity | Systems engineering contribution | Project management contribution |
+|---|---|---|
+| Project planning | Sequence interface design, integration and verification | Coordinate resources, dates and dependencies |
+| Risk management | Identify incompatible signals and test a proposed remedy | Assign ownership, budget the response and track progress |
+| Task definition | Specify the work and evidence needed to demonstrate compatibility | Define assignments, estimates and completion criteria |
+
+The same interface test can appear in an engineering verification plan and in a project schedule. The engineer specifies what the test must demonstrate. The project manager makes sure the people, equipment and time are available.
+
+::: {.wd-result}
+**Answers C, D and G** · Project planning, risk management and task definition.
+:::
+
+Customer contact can involve both groups too. The intended distinction is between formal shared management activities and broader interactions. Architecture and technical integration are primarily engineering responsibilities even when project management coordinates their delivery.
+
+</details>
+
+[Back to question numbers](#choose)
