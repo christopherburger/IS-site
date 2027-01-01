@@ -14,7 +14,7 @@ This free educational guide may contain errors or omissions. Use it at your own 
 <!-- [Open the complete PDF](PE_I_S_Guide.pdf) Mention about old PDF -->
 [How to use the manual](#using) · [Preparation notes](#preparation)
 
-## Question index {#questions}
+<!-- ## Question index {#questions}
 
 Choose a number to open its solution in the PDF. 
 
@@ -22,14 +22,11 @@ Choose a number to open its solution in the PDF.
 
 Dashed numbers have **no solution** in this guide. These questions were image or diagram focused and have official solutions that I feel already offer a substantive explanation.
 
-<!-- A dagger (†) marks a number covered by the [errata](#versions). -->
+A dagger (†) marks a number covered by the [errata](#versions).
 
-A double dagger (‡) marks a number covered by the [errata](#versions).
+The grouping below is based on my personal interpretation of the question content.  -->
 
-
-The grouping below is based on my personal interpretation of the question content. 
-
-### Systems Engineering · 1–16
+<!-- ### Systems Engineering · 1–16
 
 ```{=html}
 <nav class="pe-grid" aria-label="Systems Engineering">
@@ -50,9 +47,9 @@ The grouping below is based on my personal interpretation of the question conten
 <a href="PE_I_S_Guide.pdf#page=17" aria-label="Question 15, see errata, PDF page 17" title="PDF page 17">15<sup>†</sup></a>
 <a href="PE_I_S_Guide.pdf#page=18" aria-label="Question 16, PDF page 18" title="PDF page 18">16</a>
 </nav>
-```
+``` -->
 
-### Facilities Engineering and Planning · 17–34
+<!-- ### Facilities Engineering and Planning · 17–34
 
 ```{=html}
 <nav class="pe-grid" aria-label="Facilities Engineering and Planning">
@@ -75,9 +72,9 @@ The grouping below is based on my personal interpretation of the question conten
 <a href="PE_I_S_Guide.pdf#page=36" aria-label="Question 33, PDF page 36" title="PDF page 36">33</a>
 <a href="PE_I_S_Guide.pdf#page=37" aria-label="Question 34, PDF page 37" title="PDF page 37">34</a>
 </nav>
-```
+``` -->
 
-### Operations Engineering · 35–51
+<!-- ### Operations Engineering · 35–51
 
 ```{=html}
 <nav class="pe-grid" aria-label="Operations Engineering">
@@ -99,9 +96,9 @@ The grouping below is based on my personal interpretation of the question conten
 <a href="PE_I_S_Guide.pdf#page=53" aria-label="Question 50, PDF page 53" title="PDF page 53">50</a>
 <a href="PE_I_S_Guide.pdf#page=54" aria-label="Question 51, PDF page 54" title="PDF page 54">51</a>
 </nav>
-```
+``` -->
 
-### Work Design · 52–68
+<!-- ### Work Design · 52–68
 
 ```{=html}
 <nav class="pe-grid" aria-label="Work Design">
@@ -123,9 +120,9 @@ The grouping below is based on my personal interpretation of the question conten
 <a href="PE_I_S_Guide.pdf#page=70" aria-label="Question 67, PDF page 70" title="PDF page 70">67</a>
 <a href="PE_I_S_Guide.pdf#page=71" aria-label="Question 68, PDF page 71" title="PDF page 71">68</a>
 </nav>
-```
+``` -->
 
-### Quality Engineering · 69–85
+<!-- ### Quality Engineering · 69–85
 
 ```{=html}
 <nav class="pe-grid" aria-label="Quality Engineering">
@@ -147,7 +144,7 @@ The grouping below is based on my personal interpretation of the question conten
 <a href="PE_I_S_Guide.pdf#page=90" aria-label="Question 84, PDF page 90" title="PDF page 90">84</a>
 <a href="PE_I_S_Guide.pdf#page=91" aria-label="Question 85, PDF page 91" title="PDF page 91">85</a>
 </nav>
-```
+``` -->
 
 ## Using the manual {#using}
 
