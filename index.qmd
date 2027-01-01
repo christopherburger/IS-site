@@ -20,11 +20,14 @@ Choose a number to open its solution in the PDF.
 
 **Adjacent answers may be visible.** 
 
-Dashed numbers have **no solution** in this guide. These questions were image or diagram focused and have offical solutions that I feel already offer a substantive explanation.
+Dashed numbers have **no solution** in this guide. These questions were image or diagram focused and have official solutions that I feel already offer a substantive explanation.
 
-A dagger (†) marks a number covered by the [errata](#versions).
+<!-- A dagger (†) marks a number covered by the [errata](#versions). -->
 
-The grouping below is based off my personal interpretation of the question content. 
+A double dagger (‡) marks a number covered by the [errata](#versions).
+
+
+The grouping below is based on my personal interpretation of the question content. 
 
 ### Systems Engineering · 1–16
 
