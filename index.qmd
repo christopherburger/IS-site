@@ -156,9 +156,9 @@ The guide has solutions for 83 of 85 numbers. Questions 2 and 7 are omitted. Han
 
 ## Corrections and versions {#versions}
 
-::: pe-note
+<!-- ::: pe-note
 **Question 79 has two versions.** The index opens the [replacement on page 84](PE_I_S_Guide.pdf#page=84). Use [page 83](PE_I_S_Guide.pdf#page=83) if you are working from the original printing. The replacement continues on page 85.
-:::
+::: -->
 
 The [NCEES correction sheet dated May 1, 2023](https://ncees.org/wp-content/uploads/2023/04/Industrial_and_Systems_05-9_ERRATA-1.pdf) covers the April 2020 first printing, ISBN 978-1-947801-05-9. Check your copy before applying a correction.
 
@@ -168,13 +168,16 @@ The [NCEES correction sheet dated May 1, 2023](https://ncees.org/wp-content/uplo
 | Question only                  | 15, 52                    |
 | Official solution only         | 11, 38, 55                |
 
-Comments in this guide about the wording of a question or the merits of an official answer are my own. The dagger indicates an entry in the NCEES correction sheet. It does not guarantee that every change has been incorporated into this guide.
+Question 79 has two versions, one for the original question and one for the official replacement. 
+
+Comments in this guide about the wording of a question or the merits of an official answer are my own. 
+<!-- The dagger indicates an entry in the NCEES correction sheet. It does not guarantee that every change has been incorporated into this guide. -->
 
 ## Exam preparation {#preparation}
 
 I compiled these solutions while preparing for the 2025 exam. I had taken the FE in Other Disciplines and had no formal education in Industrial and Systems Engineering. The practice exam was the foundation of my preparation, and I passed on my first attempt.
 
-I used Robert Wayne Atkins’s *Introduction to Industrial and Systems Engineering* for a broad overview and the PE practice guide from the Institute of Industrial and Systems Engineers. Together with the NCEES practice exam, these resources cost me about \$200 at the time. I finished the exam in approximately six hours and encountered veryfew unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.
+I used Robert Wayne Atkins’s *Introduction to Industrial and Systems Engineering* for a broad overview and the PE practice guide from the Institute of Industrial and Systems Engineers. Together with the NCEES practice exam, these resources cost me about \$200 at the time. I finished the exam in approximately six hours and encountered very few unfamiliar problems. These figures describe my experience in 2025. Your preparation needs may differ.
 
 For current requirements and permitted references, consult the [NCEES exam page](https://ncees.org/exams/pe-exam/industrial-and-systems/).
 
